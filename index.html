@@ -1765,7 +1765,8 @@ function aplicarTema(t){
   document.documentElement.classList.toggle("claro",t==="claro");
   try{ localStorage.setItem("sed-tema",t); }catch(e){}
   try{ if(window.AndroidTheme) AndroidTheme.setLight(t==="claro"); }catch(e){}
-  if(actual==="ajustes") mostrar("ajustes");
+  /* v1.54: con scroll preservado, como ya hacía aplicarLetra. */
+  if(actual==="ajustes") mostrar("ajustes",true);
 }
 const JORNADA_EMBEBIDA={titulo:"Jornada 16",actualizado:"datos embebidos · 19 dic 2026",partidos:[
  {local:"UD Sanse",centro:"1 - 2",visitante:"CD Guadalajara",meta:"sáb 19 dic · 17:00 · final"},
@@ -2492,16 +2493,25 @@ function estadoNotifPartido(){
   return null;
 }
 window.__notifEstado=function(json){
-  if(actual==="ajustes") mostrar("ajustes");
+  /* v1.54: antes re-renderizaba Ajustes entero (mostrar) y la página
+     saltaba al principio; ahora solo repinta los interruptores. */
+  if(actual==="ajustes") repintarInterruptoresNotif();
 };
 function activarNotifPartido(on){
   try{ if(window.AndroidNotif&&AndroidNotif.setActivada) AndroidNotif.setActivada(on); }catch(e){}
-  setTimeout(()=>{ if(actual==="ajustes") mostrar("ajustes"); },400);
+  /* v1.54: el estado final depende del permiso (puede quedar denegado),
+     así que se relee el nativo a los 400 ms, pero repintando SOLO las
+     filas-interruptor en el sitio, sin reconstruir la vista ni tocar
+     el scroll (antes: mostrar("ajustes") y salto al principio). */
+  setTimeout(()=>{ if(actual==="ajustes") repintarInterruptoresNotif(); },400);
 }
 function alternarAvisoPartido(tipo){
   const e=estadoNotifPartido(); if(!e||!e.avisos) return;
   try{ if(window.AndroidNotif&&AndroidNotif.setAviso) AndroidNotif.setAviso(tipo,!e.avisos[tipo]); }catch(err){}
-  setTimeout(()=>{ if(actual==="ajustes") mostrar("ajustes"); },400);
+  /* v1.54: respuesta inmediata en el sitio y confirmación a los
+     400 ms con el estado nativo real; sin re-render ni salto. */
+  pintarInterruptor(tipo,!!(e.permiso&&!e.avisos[tipo]));
+  setTimeout(()=>{ if(actual==="ajustes") repintarInterruptoresNotif(); },400);
 }
 /* v1.53: iconos monocromáticos de las filas-interruptor de Ajustes
    (trazo en currentColor, como los del menú lateral). */
@@ -2524,6 +2534,39 @@ function filaInterruptor(clave,icono,etiqueta,sub,on,onclick){
     <span class="interruptor"><span class="perilla">${on?"✓":"✕"}</span></span>
   </button>`;
 }
+/* v1.54: repintado EN EL SITIO de una fila-interruptor de Ajustes.
+   Cambia solo su clase, su perilla (✓/✕), su aria-pressed y, en las
+   filas cuyo onclick lleva el valor contrario (bloqueo y sonido),
+   también el onclick y el icono del sonido. La vista no se
+   reconstruye y el scroll no se mueve: es la corrección del salto
+   al principio al marcar/desmarcar los avisos en v1.53. */
+function pintarInterruptor(clave,on){
+  const b=document.querySelector(`[data-interruptor="${clave}"]`);
+  if(!b) return false;
+  b.classList.toggle("on",!!on);
+  b.setAttribute("aria-pressed",on?"true":"false");
+  const p=b.querySelector(".perilla"); if(p) p.textContent=on?"✓":"✕";
+  if(clave==="bloqueo") b.setAttribute("onclick",`activarNotifPartido(${on?"false":"true"})`);
+  else if(clave==="sonido-intro"){
+    b.setAttribute("onclick",`aplicarSonidoIntro(${on?"false":"true"})`);
+    const ic=b.querySelector(".fi-icono");
+    if(ic) ic.innerHTML=on?ICONO_INTERRUPTOR.altavozOn:ICONO_INTERRUPTOR.altavozOff;
+  }
+  return true;
+}
+/* v1.54: relee el estado nativo de notificaciones y repinta en el
+   sitio las cinco filas de la tarjeta del partido, con las mismas
+   reglas del render (bloqueo = activada y permiso; cada aviso =
+   permiso y su valor). Si el permiso acaba de concederse, la nota
+   de «falta el permiso» se oculta sin re-renderizar. */
+function repintarInterruptoresNotif(){
+  const e=estadoNotifPartido(); if(!e) return;
+  pintarInterruptor("bloqueo",!!(e.activada&&e.permiso));
+  ["previo","inicio","goles","final"].forEach(t=>
+    pintarInterruptor(t,!!(e.permiso&&e.avisos&&e.avisos[t])));
+  if(e.permiso){ const n=document.getElementById("nota-permiso-notif");
+    if(n) n.style.display="none"; }
+}
 function tarjetaNotifPartido(){
   const e=estadoNotifPartido();
   if(!e) return "";
@@ -2544,7 +2587,7 @@ function tarjetaNotifPartido(){
       ${filaAviso("goles",ICONO_INTERRUPTOR.goles,"Goles","")}
       ${filaAviso("final",ICONO_INTERRUPTOR.final,"Final del partido","")}
     </div>
-    ${!e.permiso?`<p class="nota" style="margin:10px 0 0">Falta el permiso de notificaciones de Android: se pide al activar la opción o al empezar el primer partido con la app abierta. Si lo deniegas, estas opciones quedan desactivadas y no se vuelve a pedir.</p>`:""}
+    ${!e.permiso?`<p class="nota" id="nota-permiso-notif" style="margin:10px 0 0">Falta el permiso de notificaciones de Android: se pide al activar la opción o al empezar el primer partido con la app abierta. Si lo deniegas, estas opciones quedan desactivadas y no se vuelve a pedir.</p>`:""}
   </div>`;
 }
 function secAjustes(){
@@ -2878,7 +2921,9 @@ function aplicarSonidoIntro(on){
   try{ localStorage.setItem("sed-intro-sonido",on?"si":"no"); }catch(e){}
   pintarMuteIntro();
   if(!on) pararSonidoIntro(); else reanudarAudioIntro();
-  if(actual==="ajustes") mostrar("ajustes");
+  /* v1.54: antes re-renderizaba Ajustes (mostrar) y la página saltaba
+     al principio; ahora la fila se repinta en el sitio, sin scroll. */
+  if(actual==="ajustes") pintarInterruptor("sonido-intro",on);
 }
 function alternarMuteIntro(){ aplicarSonidoIntro(!sonidoIntro()); }
 function puenteAudio(){ try{ return window.AndroidIntroAudio||null; }catch(e){ return null; } }
