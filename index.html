@@ -382,13 +382,13 @@ html:not(.claro) .ficha.pizarra .ficha-cuerpo .nota{color:var(--suave)}
 /* Depor Lifestyle · versión web instalable para iPhone (PWA).
    Puentes web que sustituyen a los nativos de Android
    (AndroidJornada / AndroidPizarra / AndroidCmm / AndroidIntroAudio /
-   AndroidTheme) reutilizando la misma página de la v1.44.
+   AndroidTheme) reutilizando la misma página de la v1.45.
    Sin actualización APK ni widget: la web se actualiza sola al abrir
    con conexión (service worker) y funciona sin conexión tras la
    primera carga. */
 (function(){
 "use strict";
-var VERSION_WEB="1.44 · web iPhone";
+var VERSION_WEB="1.45 · web iPhone";
 function lsGet(k){ try{ return localStorage.getItem(k); }catch(e){ return null; } }
 function lsSet(k,v){ try{ localStorage.setItem(k,v); }catch(e){} }
 function lsDel(k){ try{ localStorage.removeItem(k); }catch(e){} }
@@ -834,7 +834,7 @@ window.AndroidActualizacion={
   buscar:function(){
     if(window.__actualizacion)
       window.__actualizacion(JSON.stringify(
-        {estado:"actualizada",versionName:"1.44"}));
+        {estado:"actualizada",versionName:"1.45"}));
   },
   descargar:function(){ location.reload(); }
 };
@@ -1561,7 +1561,12 @@ function metaJornada(meta,centro){
   else if(/\d+\s*-\s*\d+/.test(centro||"")&&
     (fechaPasada||(esHoy&&ahoraMin>=inicio+120))) estado="final";
   if(!estado) return base;
-  const conEstado=base?base+" · "+estado:estado;
+  // v1.45: si está en juego pero futbolme aún no publica marcador,
+  // la hora va arriba en la meta y el centro muestra «—» (sin inventar 0-0).
+  let baseHora=base;
+  if(estado==="● en juego"&&hora&&!base.includes(hora))
+    baseHora=base?base+" · "+hora:hora;
+  const conEstado=baseHora?baseHora+" · "+estado:estado;
   return estado==="● en juego"?
     conEstado.replace("● en juego",'<span class="en-juego">● en juego</span>'):
     conEstado;
@@ -1571,10 +1576,12 @@ function contenidoJornada(eq){ eq=eq||"primer";
   const filas=j.partidos.map(m=>{
     const yo=esYo(m.local,eq)||esYo(m.visitante,eq);
     const jugado=/\d+\s*-\s*\d+/.test(m.centro);
-    return `<div class="bloque-partido${yo?" partido-yo":""}"><div class="meta">${metaJornada(m.meta,m.centro)}</div>
+    const metaHtml=metaJornada(m.meta,m.centro);
+    const centroVisible=(!jugado&&metaHtml.includes("en juego")&&/^\d{1,2}:\d{2}$/.test(m.centro||""))?"—":m.centro;
+    return `<div class="bloque-partido${yo?" partido-yo":""}"><div class="meta">${metaHtml}</div>
       <div class="partido">
       <span class="eq ${esYo(m.local,eq)?"yo":""}">${escudoHTML(m.local)}<span>${m.localCorto||nombreCorto(m.local)}</span></span>
-      <span class="marcador${jugado?"":" futuro"}">${m.centro}</span>
+      <span class="marcador${jugado?"":" futuro"}">${centroVisible}</span>
       <span class="eq der ${esYo(m.visitante,eq)?"yo":""}"><span>${m.visitanteCorto||nombreCorto(m.visitante)}</span>${escudoHTML(m.visitante)}</span></div></div>`;
   }).join("");
   return `${filas}
