@@ -1209,7 +1209,7 @@
  },
  "fechaCorta": "20 dic 2026",
  "fechaDatos": "20 de diciembre de 2026",
- "generadoEl": "2026-12-20T20:46:27+00:00",
+ "generadoEl": "2026-12-20T21:21:32+00:00",
  "primer": {
   "calendario": [
    {
@@ -3437,6 +3437,952 @@
     ]
    }
   },
+  "historico": [
+   {
+    "n": 1,
+    "partidos": [
+     {
+      "gl": 2,
+      "gv": 1,
+      "l": "Atlético C",
+      "v": "Real Ávila"
+     },
+     {
+      "gl": 0,
+      "gv": 0,
+      "l": "Real Madrid C",
+      "v": "Atlético Albacete"
+     },
+     {
+      "gl": 0,
+      "gv": 2,
+      "l": "CD Atlético Paso",
+      "v": "Numancia"
+     },
+     {
+      "gl": 3,
+      "gv": 0,
+      "l": "RSD Alcalá",
+      "v": "CF Talavera"
+     },
+     {
+      "gl": 1,
+      "gv": 0,
+      "l": "Real Valladolid Promesas",
+      "v": "CDA Navalcarnero"
+     },
+     {
+      "gl": 1,
+      "gv": 3,
+      "l": "Atlético Tordesillas",
+      "v": "UD Sanse"
+     },
+     {
+      "gl": 0,
+      "gv": 3,
+      "l": "CS Puertollano",
+      "v": "Gimnástica Segoviana"
+     },
+     {
+      "gl": 2,
+      "gv": 2,
+      "l": "UB Conquense",
+      "v": "Getafe B"
+     },
+     {
+      "gl": 2,
+      "gv": 3,
+      "l": "CD Guadalajara",
+      "v": "Salamanca UDS"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "partidos": [
+     {
+      "gl": 1,
+      "gv": 0,
+      "l": "UD Sanse",
+      "v": "Real Valladolid Promesas"
+     },
+     {
+      "gl": 4,
+      "gv": 3,
+      "l": "Atlético Albacete",
+      "v": "Atlético Tordesillas"
+     },
+     {
+      "gl": 1,
+      "gv": 0,
+      "l": "Salamanca UDS",
+      "v": "Getafe B"
+     },
+     {
+      "gl": 0,
+      "gv": 0,
+      "l": "CS Puertollano",
+      "v": "CD Atlético Paso"
+     },
+     {
+      "gl": 0,
+      "gv": 0,
+      "l": "CF Talavera",
+      "v": "Real Madrid C"
+     },
+     {
+      "gl": 2,
+      "gv": 0,
+      "l": "Numancia",
+      "v": "Atlético C"
+     },
+     {
+      "gl": 2,
+      "gv": 1,
+      "l": "CDA Navalcarnero",
+      "v": "Real Ávila"
+     },
+     {
+      "gl": 2,
+      "gv": 1,
+      "l": "CD Guadalajara",
+      "v": "RSD Alcalá"
+     },
+     {
+      "gl": 1,
+      "gv": 2,
+      "l": "Gimnástica Segoviana",
+      "v": "UB Conquense"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "partidos": [
+     {
+      "gl": 0,
+      "gv": 0,
+      "l": "UD Sanse",
+      "v": "Numancia"
+     },
+     {
+      "gl": 0,
+      "gv": 1,
+      "l": "CD Atlético Paso",
+      "v": "Atlético C"
+     },
+     {
+      "gl": 1,
+      "gv": 1,
+      "l": "Getafe B",
+      "v": "CF Talavera"
+     },
+     {
+      "gl": 5,
+      "gv": 2,
+      "l": "RSD Alcalá",
+      "v": "Gimnástica Segoviana"
+     },
+     {
+      "gl": 6,
+      "gv": 1,
+      "l": "Real Valladolid Promesas",
+      "v": "Atlético Albacete"
+     },
+     {
+      "gl": 1,
+      "gv": 0,
+      "l": "UB Conquense",
+      "v": "Salamanca UDS"
+     },
+     {
+      "gl": 2,
+      "gv": 2,
+      "l": "Atlético Tordesillas",
+      "v": "CDA Navalcarnero"
+     },
+     {
+      "gl": 2,
+      "gv": 1,
+      "l": "Real Ávila",
+      "v": "CS Puertollano"
+     },
+     {
+      "gl": 1,
+      "gv": 1,
+      "l": "Real Madrid C",
+      "v": "CD Guadalajara"
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "partidos": [
+     {
+      "gl": 2,
+      "gv": 0,
+      "l": "Gimnástica Segoviana",
+      "v": "UD Sanse"
+     },
+     {
+      "gl": 2,
+      "gv": 0,
+      "l": "Atlético C",
+      "v": "Real Madrid C"
+     },
+     {
+      "gl": 2,
+      "gv": 2,
+      "l": "Atlético Albacete",
+      "v": "CD Atlético Paso"
+     },
+     {
+      "gl": 1,
+      "gv": 0,
+      "l": "Real Ávila",
+      "v": "Getafe B"
+     },
+     {
+      "gl": 3,
+      "gv": 0,
+      "l": "Salamanca UDS",
+      "v": "RSD Alcalá"
+     },
+     {
+      "gl": 2,
+      "gv": 1,
+      "l": "CF Talavera",
+      "v": "Real Valladolid Promesas"
+     },
+     {
+      "gl": 1,
+      "gv": 0,
+      "l": "Numancia",
+      "v": "CD Guadalajara"
+     },
+     {
+      "gl": 1,
+      "gv": 3,
+      "l": "CDA Navalcarnero",
+      "v": "UB Conquense"
+     },
+     {
+      "gl": 1,
+      "gv": 0,
+      "l": "CS Puertollano",
+      "v": "Atlético Tordesillas"
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "partidos": [
+     {
+      "gl": 0,
+      "gv": 4,
+      "l": "Atlético Albacete",
+      "v": "CF Talavera"
+     },
+     {
+      "gl": 3,
+      "gv": 3,
+      "l": "CD Guadalajara",
+      "v": "Gimnástica Segoviana"
+     },
+     {
+      "gl": 1,
+      "gv": 0,
+      "l": "CD Atlético Paso",
+      "v": "Real Madrid C"
+     },
+     {
+      "gl": 0,
+      "gv": 0,
+      "l": "Getafe B",
+      "v": "Numancia"
+     },
+     {
+      "gl": 1,
+      "gv": 3,
+      "l": "RSD Alcalá",
+      "v": "CDA Navalcarnero"
+     },
+     {
+      "gl": 3,
+      "gv": 0,
+      "l": "Real Valladolid Promesas",
+      "v": "CS Puertollano"
+     },
+     {
+      "gl": 3,
+      "gv": 0,
+      "l": "UD Sanse",
+      "v": "Real Ávila"
+     },
+     {
+      "gl": 3,
+      "gv": 2,
+      "l": "Atlético C",
+      "v": "UB Conquense"
+     },
+     {
+      "gl": 2,
+      "gv": 0,
+      "l": "Atlético Tordesillas",
+      "v": "Salamanca UDS"
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "partidos": [
+     {
+      "gl": 3,
+      "gv": 2,
+      "l": "Salamanca UDS",
+      "v": "UD Sanse"
+     },
+     {
+      "gl": 2,
+      "gv": 1,
+      "l": "CF Talavera",
+      "v": "CD Atlético Paso"
+     },
+     {
+      "gl": 0,
+      "gv": 0,
+      "l": "Real Madrid C",
+      "v": "Atlético Tordesillas"
+     },
+     {
+      "gl": 1,
+      "gv": 1,
+      "l": "Real Ávila",
+      "v": "Numancia"
+     },
+     {
+      "gl": 1,
+      "gv": 1,
+      "l": "CDA Navalcarnero",
+      "v": "Atlético C"
+     },
+     {
+      "gl": 4,
+      "gv": 1,
+      "l": "CD Guadalajara",
+      "v": "Getafe B"
+     },
+     {
+      "gl": 0,
+      "gv": 0,
+      "l": "CS Puertollano",
+      "v": "RSD Alcalá"
+     },
+     {
+      "gl": 1,
+      "gv": 1,
+      "l": "Gimnástica Segoviana",
+      "v": "Real Valladolid Promesas"
+     },
+     {
+      "gl": 4,
+      "gv": 0,
+      "l": "UB Conquense",
+      "v": "Atlético Albacete"
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "partidos": [
+     {
+      "gl": 1,
+      "gv": 1,
+      "l": "Atlético C",
+      "v": "Gimnástica Segoviana"
+     },
+     {
+      "gl": 2,
+      "gv": 2,
+      "l": "Getafe B",
+      "v": "Atlético Albacete"
+     },
+     {
+      "gl": 2,
+      "gv": 1,
+      "l": "Real Valladolid Promesas",
+      "v": "Real Ávila"
+     },
+     {
+      "gl": 0,
+      "gv": 0,
+      "l": "RSD Alcalá",
+      "v": "Real Madrid C"
+     },
+     {
+      "gl": 2,
+      "gv": 1,
+      "l": "UD Sanse",
+      "v": "CS Puertollano"
+     },
+     {
+      "gl": 3,
+      "gv": 0,
+      "l": "Atlético Tordesillas",
+      "v": "CD Guadalajara"
+     },
+     {
+      "gl": 2,
+      "gv": 2,
+      "l": "UB Conquense",
+      "v": "CD Atlético Paso"
+     },
+     {
+      "gl": 0,
+      "gv": 0,
+      "l": "Numancia",
+      "v": "CF Talavera"
+     },
+     {
+      "gl": 1,
+      "gv": 1,
+      "l": "Salamanca UDS",
+      "v": "CDA Navalcarnero"
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "partidos": [
+     {
+      "gl": 2,
+      "gv": 3,
+      "l": "Numancia",
+      "v": "CDA Navalcarnero"
+     },
+     {
+      "gl": 1,
+      "gv": 2,
+      "l": "RSD Alcalá",
+      "v": "UD Sanse"
+     },
+     {
+      "gl": 1,
+      "gv": 1,
+      "l": "Gimnástica Segoviana",
+      "v": "Atlético Tordesillas"
+     },
+     {
+      "gl": 3,
+      "gv": 0,
+      "l": "CD Atlético Paso",
+      "v": "Real Ávila"
+     },
+     {
+      "gl": 2,
+      "gv": 2,
+      "l": "Getafe B",
+      "v": "CS Puertollano"
+     },
+     {
+      "gl": 2,
+      "gv": 1,
+      "l": "Atlético Albacete",
+      "v": "Atlético C"
+     },
+     {
+      "gl": 0,
+      "gv": 2,
+      "l": "Real Madrid C",
+      "v": "UB Conquense"
+     },
+     {
+      "gl": 4,
+      "gv": 4,
+      "l": "CD Guadalajara",
+      "v": "Real Valladolid Promesas"
+     },
+     {
+      "gl": 2,
+      "gv": 1,
+      "l": "CF Talavera",
+      "v": "Salamanca UDS"
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "partidos": [
+     {
+      "gl": 1,
+      "gv": 0,
+      "l": "Atlético C",
+      "v": "CF Talavera"
+     },
+     {
+      "gl": 3,
+      "gv": 1,
+      "l": "CDA Navalcarnero",
+      "v": "CD Atlético Paso"
+     },
+     {
+      "gl": 4,
+      "gv": 3,
+      "l": "Real Valladolid Promesas",
+      "v": "Getafe B"
+     },
+     {
+      "gl": 1,
+      "gv": 2,
+      "l": "Atlético Tordesillas",
+      "v": "Numancia"
+     },
+     {
+      "gl": 0,
+      "gv": 1,
+      "l": "Real Ávila",
+      "v": "Real Madrid C"
+     },
+     {
+      "gl": 1,
+      "gv": 2,
+      "l": "CS Puertollano",
+      "v": "CD Guadalajara"
+     },
+     {
+      "gl": 1,
+      "gv": 0,
+      "l": "Salamanca UDS",
+      "v": "Gimnástica Segoviana"
+     },
+     {
+      "gl": 2,
+      "gv": 1,
+      "l": "UD Sanse",
+      "v": "Atlético Albacete"
+     },
+     {
+      "gl": 2,
+      "gv": 2,
+      "l": "UB Conquense",
+      "v": "RSD Alcalá"
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "partidos": [
+     {
+      "gl": 3,
+      "gv": 0,
+      "l": "Real Madrid C",
+      "v": "Real Valladolid Promesas"
+     },
+     {
+      "gl": 2,
+      "gv": 0,
+      "l": "Getafe B",
+      "v": "UD Sanse"
+     },
+     {
+      "gl": 2,
+      "gv": 2,
+      "l": "CD Guadalajara",
+      "v": "CDA Navalcarnero"
+     },
+     {
+      "gl": 6,
+      "gv": 0,
+      "l": "Numancia",
+      "v": "CS Puertollano"
+     },
+     {
+      "gl": 1,
+      "gv": 1,
+      "l": "CD Atlético Paso",
+      "v": "RSD Alcalá"
+     },
+     {
+      "gl": 1,
+      "gv": 0,
+      "l": "Atlético Albacete",
+      "v": "Gimnástica Segoviana"
+     },
+     {
+      "gl": 3,
+      "gv": 3,
+      "l": "Atlético C",
+      "v": "Atlético Tordesillas"
+     },
+     {
+      "gl": 1,
+      "gv": 3,
+      "l": "Real Ávila",
+      "v": "Salamanca UDS"
+     },
+     {
+      "gl": 1,
+      "gv": 0,
+      "l": "CF Talavera",
+      "v": "UB Conquense"
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "partidos": [
+     {
+      "gl": 2,
+      "gv": 5,
+      "l": "RSD Alcalá",
+      "v": "Atlético C"
+     },
+     {
+      "gl": 1,
+      "gv": 1,
+      "l": "Real Valladolid Promesas",
+      "v": "Numancia"
+     },
+     {
+      "gl": 0,
+      "gv": 0,
+      "l": "UD Sanse",
+      "v": "Real Madrid C"
+     },
+     {
+      "gl": 3,
+      "gv": 2,
+      "l": "Atlético Tordesillas",
+      "v": "CD Atlético Paso"
+     },
+     {
+      "gl": 1,
+      "gv": 1,
+      "l": "CDA Navalcarnero",
+      "v": "Getafe B"
+     },
+     {
+      "gl": 4,
+      "gv": 1,
+      "l": "CS Puertollano",
+      "v": "CF Talavera"
+     },
+     {
+      "gl": 1,
+      "gv": 0,
+      "l": "Gimnástica Segoviana",
+      "v": "Real Ávila"
+     },
+     {
+      "gl": 3,
+      "gv": 1,
+      "l": "UB Conquense",
+      "v": "CD Guadalajara"
+     },
+     {
+      "gl": 0,
+      "gv": 0,
+      "l": "Salamanca UDS",
+      "v": "Atlético Albacete"
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "partidos": [
+     {
+      "gl": 1,
+      "gv": 2,
+      "l": "Real Madrid C",
+      "v": "Numancia"
+     },
+     {
+      "gl": 1,
+      "gv": 3,
+      "l": "Getafe B",
+      "v": "RSD Alcalá"
+     },
+     {
+      "gl": 2,
+      "gv": 1,
+      "l": "CD Atlético Paso",
+      "v": "Real Valladolid Promesas"
+     },
+     {
+      "gl": 0,
+      "gv": 4,
+      "l": "Atlético Albacete",
+      "v": "CD Guadalajara"
+     },
+     {
+      "gl": 1,
+      "gv": 3,
+      "l": "CDA Navalcarnero",
+      "v": "Gimnástica Segoviana"
+     },
+     {
+      "gl": 2,
+      "gv": 1,
+      "l": "Real Ávila",
+      "v": "UB Conquense"
+     },
+     {
+      "gl": 2,
+      "gv": 2,
+      "l": "Salamanca UDS",
+      "v": "CS Puertollano"
+     },
+     {
+      "gl": 2,
+      "gv": 1,
+      "l": "CF Talavera",
+      "v": "Atlético Tordesillas"
+     },
+     {
+      "gl": 1,
+      "gv": 2,
+      "l": "Atlético C",
+      "v": "UD Sanse"
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "partidos": [
+     {
+      "gl": 2,
+      "gv": 1,
+      "l": "Atlético Tordesillas",
+      "v": "Getafe B"
+     },
+     {
+      "gl": 3,
+      "gv": 1,
+      "l": "CS Puertollano",
+      "v": "Atlético C"
+     },
+     {
+      "gl": 3,
+      "gv": 0,
+      "l": "RSD Alcalá",
+      "v": "Real Ávila"
+     },
+     {
+      "gl": 1,
+      "gv": 1,
+      "l": "UD Sanse",
+      "v": "CDA Navalcarnero"
+     },
+     {
+      "gl": 2,
+      "gv": 2,
+      "l": "Real Madrid C",
+      "v": "Salamanca UDS"
+     },
+     {
+      "gl": 2,
+      "gv": 1,
+      "l": "Numancia",
+      "v": "Atlético Albacete"
+     },
+     {
+      "gl": 3,
+      "gv": 1,
+      "l": "Gimnástica Segoviana",
+      "v": "CF Talavera"
+     },
+     {
+      "gl": 2,
+      "gv": 2,
+      "l": "CD Guadalajara",
+      "v": "CD Atlético Paso"
+     },
+     {
+      "gl": 2,
+      "gv": 2,
+      "l": "Real Valladolid Promesas",
+      "v": "UB Conquense"
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "partidos": [
+     {
+      "gl": 1,
+      "gv": 2,
+      "l": "Salamanca UDS",
+      "v": "Numancia"
+     },
+     {
+      "gl": 1,
+      "gv": 0,
+      "l": "Getafe B",
+      "v": "Real Madrid C"
+     },
+     {
+      "gl": 1,
+      "gv": 0,
+      "l": "Atlético Albacete",
+      "v": "RSD Alcalá"
+     },
+     {
+      "gl": 0,
+      "gv": 1,
+      "l": "Atlético C",
+      "v": "Real Valladolid Promesas"
+     },
+     {
+      "gl": 3,
+      "gv": 0,
+      "l": "CDA Navalcarnero",
+      "v": "CS Puertollano"
+     },
+     {
+      "gl": 1,
+      "gv": 1,
+      "l": "CD Atlético Paso",
+      "v": "Gimnástica Segoviana"
+     },
+     {
+      "gl": 1,
+      "gv": 0,
+      "l": "Real Ávila",
+      "v": "Atlético Tordesillas"
+     },
+     {
+      "gl": 0,
+      "gv": 0,
+      "l": "CF Talavera",
+      "v": "CD Guadalajara"
+     },
+     {
+      "gl": 1,
+      "gv": 0,
+      "l": "UB Conquense",
+      "v": "UD Sanse"
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "partidos": [
+     {
+      "gl": 2,
+      "gv": 2,
+      "l": "Getafe B",
+      "v": "Atlético C"
+     },
+     {
+      "gl": 2,
+      "gv": 2,
+      "l": "UD Sanse",
+      "v": "CD Atlético Paso"
+     },
+     {
+      "gl": 2,
+      "gv": 0,
+      "l": "Numancia",
+      "v": "UB Conquense"
+     },
+     {
+      "gl": 3,
+      "gv": 1,
+      "l": "Real Valladolid Promesas",
+      "v": "Salamanca UDS"
+     },
+     {
+      "gl": 1,
+      "gv": 2,
+      "l": "Atlético Tordesillas",
+      "v": "RSD Alcalá"
+     },
+     {
+      "gl": 3,
+      "gv": 3,
+      "l": "CD Guadalajara",
+      "v": "Real Ávila"
+     },
+     {
+      "gl": 4,
+      "gv": 2,
+      "l": "CS Puertollano",
+      "v": "Atlético Albacete"
+     },
+     {
+      "gl": 3,
+      "gv": 3,
+      "l": "Gimnástica Segoviana",
+      "v": "Real Madrid C"
+     },
+     {
+      "gl": 3,
+      "gv": 2,
+      "l": "CF Talavera",
+      "v": "CDA Navalcarnero"
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "partidos": [
+     {
+      "gl": 1,
+      "gv": 2,
+      "l": "UD Sanse",
+      "v": "CD Guadalajara"
+     },
+     {
+      "gl": 4,
+      "gv": 0,
+      "l": "Real Madrid C",
+      "v": "CS Puertollano"
+     },
+     {
+      "gl": 1,
+      "gv": 0,
+      "l": "UB Conquense",
+      "v": "Atlético Tordesillas"
+     },
+     {
+      "gl": null,
+      "gv": null,
+      "l": "CDA Navalcarnero",
+      "v": "Atlético Albacete"
+     },
+     {
+      "gl": null,
+      "gv": null,
+      "l": "RSD Alcalá",
+      "v": "Real Valladolid Promesas"
+     },
+     {
+      "gl": null,
+      "gv": null,
+      "l": "CD Atlético Paso",
+      "v": "Getafe B"
+     },
+     {
+      "gl": null,
+      "gv": null,
+      "l": "Real Ávila",
+      "v": "CF Talavera"
+     },
+     {
+      "gl": null,
+      "gv": null,
+      "l": "Gimnástica Segoviana",
+      "v": "Numancia"
+     },
+     {
+      "gl": null,
+      "gv": null,
+      "l": "Atlético C",
+      "v": "Salamanca UDS"
+     }
+    ]
+   }
+  ],
   "jornadaEmbebida": {
    "actualizado": "datos embebidos · 19 dic 2026",
    "partidos": [
@@ -3905,5 +4851,5 @@
   ]
  },
  "schema": 1,
- "versionDatos": 2
+ "versionDatos": 3
 }
