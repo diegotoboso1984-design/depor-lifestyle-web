@@ -1,0 +1,3909 @@
+{
+ "cantera": {
+  "calendario": [
+   {
+    "fecha": "2026-09-05",
+    "golesLocal": 0,
+    "golesVisitante": 1,
+    "hora": "16:30",
+    "jornada": 1,
+    "local": "Guadalajara Promesas",
+    "visitante": "Torrijos"
+   },
+   {
+    "fecha": "2026-09-13",
+    "golesLocal": 1,
+    "golesVisitante": 0,
+    "hora": null,
+    "jornada": 2,
+    "local": "Villa",
+    "visitante": "Guadalajara Promesas"
+   },
+   {
+    "fecha": "2026-09-19",
+    "golesLocal": 2,
+    "golesVisitante": 2,
+    "hora": null,
+    "jornada": 3,
+    "local": "Marchamalo",
+    "visitante": "Guadalajara Promesas"
+   },
+   {
+    "fecha": "2026-09-26",
+    "golesLocal": 2,
+    "golesVisitante": 6,
+    "hora": null,
+    "jornada": 4,
+    "local": "Guadalajara Promesas",
+    "visitante": "Tarancón"
+   },
+   {
+    "fecha": "2026-10-04",
+    "golesLocal": 2,
+    "golesVisitante": 2,
+    "hora": null,
+    "jornada": 5,
+    "local": "Socuéllamos",
+    "visitante": "Guadalajara Promesas"
+   },
+   {
+    "fecha": "2026-10-11",
+    "golesLocal": 0,
+    "golesVisitante": 1,
+    "hora": null,
+    "jornada": 6,
+    "local": "Guadalajara Promesas",
+    "visitante": "Quintanar del Rey"
+   },
+   {
+    "fecha": "2026-10-17",
+    "golesLocal": 4,
+    "golesVisitante": 0,
+    "hora": null,
+    "jornada": 7,
+    "local": "Villarrubia",
+    "visitante": "Guadalajara Promesas"
+   },
+   {
+    "fecha": "2026-10-24",
+    "golesLocal": 1,
+    "golesVisitante": 4,
+    "hora": "16:00",
+    "jornada": 8,
+    "local": "Guadalajara Promesas",
+    "visitante": "Noblejas"
+   },
+   {
+    "fecha": "2026-10-31",
+    "golesLocal": 1,
+    "golesVisitante": 0,
+    "hora": null,
+    "jornada": 9,
+    "local": "La Solana",
+    "visitante": "Guadalajara Promesas"
+   },
+   {
+    "fecha": "2026-11-07",
+    "golesLocal": 2,
+    "golesVisitante": 2,
+    "hora": null,
+    "jornada": 10,
+    "local": "Guadalajara Promesas",
+    "visitante": "Villacañas"
+   },
+   {
+    "fecha": "2026-11-15",
+    "golesLocal": 3,
+    "golesVisitante": 0,
+    "hora": null,
+    "jornada": 11,
+    "local": "Huracán de Balazote",
+    "visitante": "Guadalajara Promesas"
+   },
+   {
+    "fecha": "2026-11-21",
+    "golesLocal": 0,
+    "golesVisitante": 2,
+    "hora": "16:00",
+    "jornada": 12,
+    "local": "Guadalajara Promesas",
+    "visitante": "Manchego Ciudad Real"
+   },
+   {
+    "fecha": "2026-11-29",
+    "golesLocal": 2,
+    "golesVisitante": 3,
+    "hora": "12:00",
+    "jornada": 13,
+    "local": "Almansa",
+    "visitante": "Guadalajara Promesas"
+   },
+   {
+    "fecha": "2026-12-05",
+    "golesLocal": 0,
+    "golesVisitante": 1,
+    "hora": "16:00",
+    "jornada": 14,
+    "local": "Guadalajara Promesas",
+    "visitante": "San Clemente"
+   },
+   {
+    "fecha": "2026-12-13",
+    "golesLocal": 4,
+    "golesVisitante": 2,
+    "hora": "12:00",
+    "jornada": 15,
+    "local": "Toledo",
+    "visitante": "Guadalajara Promesas"
+   },
+   {
+    "fecha": "2026-12-20",
+    "golesLocal": null,
+    "golesVisitante": null,
+    "hora": "16:00",
+    "jornada": 16,
+    "local": "Guadalajara Promesas",
+    "visitante": "Villarrobledo"
+   },
+   {
+    "fecha": "2027-01-10",
+    "golesLocal": null,
+    "golesVisitante": null,
+    "hora": null,
+    "jornada": 17,
+    "local": "Illescas",
+    "visitante": "Guadalajara Promesas"
+   },
+   {
+    "fecha": "2027-01-17",
+    "golesLocal": null,
+    "golesVisitante": null,
+    "hora": null,
+    "jornada": 18,
+    "local": "Torrijos",
+    "visitante": "Guadalajara Promesas"
+   },
+   {
+    "fecha": "2027-01-24",
+    "golesLocal": null,
+    "golesVisitante": null,
+    "hora": null,
+    "jornada": 19,
+    "local": "Guadalajara Promesas",
+    "visitante": "Villa"
+   },
+   {
+    "fecha": "2027-01-31",
+    "golesLocal": null,
+    "golesVisitante": null,
+    "hora": null,
+    "jornada": 20,
+    "local": "Guadalajara Promesas",
+    "visitante": "Marchamalo"
+   },
+   {
+    "fecha": "2027-02-07",
+    "golesLocal": null,
+    "golesVisitante": null,
+    "hora": null,
+    "jornada": 21,
+    "local": "Tarancón",
+    "visitante": "Guadalajara Promesas"
+   },
+   {
+    "fecha": "2027-02-14",
+    "golesLocal": null,
+    "golesVisitante": null,
+    "hora": null,
+    "jornada": 22,
+    "local": "Guadalajara Promesas",
+    "visitante": "Socuéllamos"
+   },
+   {
+    "fecha": "2027-02-21",
+    "golesLocal": null,
+    "golesVisitante": null,
+    "hora": null,
+    "jornada": 23,
+    "local": "Quintanar del Rey",
+    "visitante": "Guadalajara Promesas"
+   },
+   {
+    "fecha": "2027-02-28",
+    "golesLocal": null,
+    "golesVisitante": null,
+    "hora": null,
+    "jornada": 24,
+    "local": "Guadalajara Promesas",
+    "visitante": "Villarrubia"
+   },
+   {
+    "fecha": "2027-03-07",
+    "golesLocal": null,
+    "golesVisitante": null,
+    "hora": null,
+    "jornada": 25,
+    "local": "Noblejas",
+    "visitante": "Guadalajara Promesas"
+   },
+   {
+    "fecha": "2027-03-14",
+    "golesLocal": null,
+    "golesVisitante": null,
+    "hora": null,
+    "jornada": 26,
+    "local": "Guadalajara Promesas",
+    "visitante": "La Solana"
+   },
+   {
+    "fecha": "2027-03-21",
+    "golesLocal": null,
+    "golesVisitante": null,
+    "hora": null,
+    "jornada": 27,
+    "local": "Villacañas",
+    "visitante": "Guadalajara Promesas"
+   },
+   {
+    "fecha": "2027-03-28",
+    "golesLocal": null,
+    "golesVisitante": null,
+    "hora": null,
+    "jornada": 28,
+    "local": "Guadalajara Promesas",
+    "visitante": "Huracán de Balazote"
+   },
+   {
+    "fecha": "2027-04-04",
+    "golesLocal": null,
+    "golesVisitante": null,
+    "hora": null,
+    "jornada": 29,
+    "local": "Manchego Ciudad Real",
+    "visitante": "Guadalajara Promesas"
+   },
+   {
+    "fecha": "2027-04-11",
+    "golesLocal": null,
+    "golesVisitante": null,
+    "hora": null,
+    "jornada": 30,
+    "local": "Guadalajara Promesas",
+    "visitante": "Almansa"
+   },
+   {
+    "fecha": "2027-04-18",
+    "golesLocal": null,
+    "golesVisitante": null,
+    "hora": null,
+    "jornada": 31,
+    "local": "San Clemente",
+    "visitante": "Guadalajara Promesas"
+   },
+   {
+    "fecha": "2027-04-25",
+    "golesLocal": null,
+    "golesVisitante": null,
+    "hora": null,
+    "jornada": 32,
+    "local": "Guadalajara Promesas",
+    "visitante": "Toledo"
+   },
+   {
+    "fecha": "2027-05-02",
+    "golesLocal": null,
+    "golesVisitante": null,
+    "hora": null,
+    "jornada": 33,
+    "local": "Villarrobledo",
+    "visitante": "Guadalajara Promesas"
+   },
+   {
+    "fecha": "2027-05-09",
+    "golesLocal": null,
+    "golesVisitante": null,
+    "hora": null,
+    "jornada": 34,
+    "local": "Guadalajara Promesas",
+    "visitante": "Illescas"
+   }
+  ],
+  "clasificacion": [
+   {
+    "e": 4,
+    "equipo": "Toledo",
+    "g": 10,
+    "gc": 16,
+    "gf": 34,
+    "p": 2,
+    "pj": 16,
+    "pos": 1,
+    "pts": 34
+   },
+   {
+    "e": 1,
+    "equipo": "Manchego Ciudad Real",
+    "g": 11,
+    "gc": 11,
+    "gf": 27,
+    "p": 3,
+    "pj": 15,
+    "pos": 2,
+    "pts": 34
+   },
+   {
+    "e": 4,
+    "equipo": "Illescas",
+    "g": 8,
+    "gc": 17,
+    "gf": 22,
+    "p": 4,
+    "pj": 16,
+    "pos": 3,
+    "pts": 28
+   },
+   {
+    "e": 3,
+    "equipo": "Tarancón",
+    "g": 7,
+    "gc": 24,
+    "gf": 25,
+    "p": 6,
+    "pj": 16,
+    "pos": 4,
+    "pts": 24
+   },
+   {
+    "e": 3,
+    "equipo": "Villa",
+    "g": 7,
+    "gc": 20,
+    "gf": 20,
+    "p": 6,
+    "pj": 16,
+    "pos": 5,
+    "pts": 24
+   },
+   {
+    "e": 5,
+    "equipo": "Villarrubia",
+    "g": 6,
+    "gc": 18,
+    "gf": 22,
+    "p": 4,
+    "pj": 15,
+    "pos": 6,
+    "pts": 23
+   },
+   {
+    "e": 4,
+    "equipo": "Villacañas",
+    "g": 6,
+    "gc": 20,
+    "gf": 24,
+    "p": 6,
+    "pj": 16,
+    "pos": 7,
+    "pts": 22
+   },
+   {
+    "e": 4,
+    "equipo": "San Clemente",
+    "g": 6,
+    "gc": 22,
+    "gf": 22,
+    "p": 5,
+    "pj": 15,
+    "pos": 8,
+    "pts": 22
+   },
+   {
+    "e": 4,
+    "equipo": "Noblejas",
+    "g": 6,
+    "gc": 28,
+    "gf": 26,
+    "p": 6,
+    "pj": 16,
+    "pos": 9,
+    "pts": 22
+   },
+   {
+    "e": 8,
+    "equipo": "Villarrobledo",
+    "g": 4,
+    "gc": 13,
+    "gf": 16,
+    "p": 3,
+    "pj": 15,
+    "pos": 10,
+    "pts": 20
+   },
+   {
+    "e": 5,
+    "equipo": "Marchamalo",
+    "g": 5,
+    "gc": 31,
+    "gf": 27,
+    "p": 6,
+    "pj": 16,
+    "pos": 11,
+    "pts": 20
+   },
+   {
+    "e": 7,
+    "equipo": "Socuéllamos",
+    "g": 4,
+    "gc": 12,
+    "gf": 12,
+    "p": 4,
+    "pj": 15,
+    "pos": 12,
+    "pts": 19
+   },
+   {
+    "e": 4,
+    "equipo": "Torrijos",
+    "g": 5,
+    "gc": 22,
+    "gf": 19,
+    "p": 7,
+    "pj": 16,
+    "pos": 13,
+    "pts": 19
+   },
+   {
+    "e": 3,
+    "equipo": "Huracán de Balazote",
+    "g": 5,
+    "gc": 27,
+    "gf": 21,
+    "p": 8,
+    "pj": 16,
+    "pos": 14,
+    "pts": 18
+   },
+   {
+    "e": 5,
+    "equipo": "Almansa",
+    "g": 4,
+    "gc": 21,
+    "gf": 21,
+    "p": 6,
+    "pj": 15,
+    "pos": 15,
+    "pts": 17
+   },
+   {
+    "e": 4,
+    "equipo": "Quintanar del Rey",
+    "g": 4,
+    "gc": 27,
+    "gf": 20,
+    "p": 7,
+    "pj": 15,
+    "pos": 16,
+    "pts": 16
+   },
+   {
+    "e": 1,
+    "equipo": "La Solana",
+    "g": 5,
+    "gc": 21,
+    "gf": 14,
+    "p": 10,
+    "pj": 16,
+    "pos": 17,
+    "pts": 16
+   },
+   {
+    "e": 3,
+    "equipo": "Guadalajara Promesas",
+    "g": 1,
+    "gc": 36,
+    "gf": 14,
+    "p": 11,
+    "pj": 15,
+    "pos": 18,
+    "pts": 6
+   }
+  ],
+  "equipo": {
+   "campoCasa": "En Fuente de la Niña",
+   "competicion": "Tercera Federación · Grupo XVIII",
+   "e": 3,
+   "estadio": "Fuente de la Niña",
+   "g": 1,
+   "gc": 36,
+   "gf": 14,
+   "nombre": "Guadalajara Promesas",
+   "p": 11,
+   "pj": 15,
+   "posicion": 18,
+   "puntos": 6,
+   "temporada": "2026/27"
+  },
+  "fichas": {
+   "adri-cruz": {
+    "foto": null,
+    "fuenteFicha": "https://www.lapreferente.com/E4749C19033/cd-guadalajara-sad-b",
+    "nombreCompleto": "Adrián Cruz Muñoz",
+    "trayectoria": []
+   },
+   "alejandro-anes": {
+    "foto": null,
+    "fuenteFicha": "https://www.lapreferente.com/E4749C19033/cd-guadalajara-sad-b",
+    "nombreCompleto": "Alejandro Anes Rodriguez",
+    "trayectoria": []
+   },
+   "alex": {
+    "foto": null,
+    "fuenteFicha": "https://www.lapreferente.com/E4749C19033/cd-guadalajara-sad-b",
+    "nombreCompleto": "Álex Galán Morea",
+    "trayectoria": []
+   },
+   "angel": {
+    "foto": null,
+    "fuenteFicha": "https://www.lapreferente.com/E4749C19033/cd-guadalajara-sad-b",
+    "nombreCompleto": "Ángel Blanco Garcés",
+    "trayectoria": []
+   },
+   "asier-ruiz": {
+    "foto": null,
+    "fuenteFicha": "https://www.lapreferente.com/E4749C19033/cd-guadalajara-sad-b",
+    "nombreCompleto": "Asier Ruíz Benito",
+    "trayectoria": []
+   },
+   "batan": {
+    "foto": null,
+    "fuenteFicha": "https://www.lapreferente.com/E4749C19033/cd-guadalajara-sad-b",
+    "nombreCompleto": "Álvaro Batán Suárez",
+    "trayectoria": []
+   },
+   "david": {
+    "foto": null,
+    "fuenteFicha": "https://www.lapreferente.com/E4749C19033/cd-guadalajara-sad-b",
+    "nombreCompleto": "David Chamizo Marugán",
+    "trayectoria": []
+   },
+   "diego": {
+    "foto": null,
+    "fuenteFicha": "https://www.lapreferente.com/E4749C19033/cd-guadalajara-sad-b",
+    "nombreCompleto": "Diego Vizan Peralta",
+    "trayectoria": []
+   },
+   "diego-lorenzo": {
+    "foto": null,
+    "fuenteFicha": "https://www.lapreferente.com/E4749C19033/cd-guadalajara-sad-b",
+    "nombreCompleto": "Diego Sánchez Lorenzo",
+    "trayectoria": []
+   },
+   "gorka": {
+    "foto": null,
+    "fuenteFicha": "https://www.lapreferente.com/E4749C19033/cd-guadalajara-sad-b",
+    "nombreCompleto": "Gorka Sádaba Llorente",
+    "trayectoria": []
+   },
+   "guillermo": {
+    "foto": null,
+    "fuenteFicha": "https://www.lapreferente.com/E4749C19033/cd-guadalajara-sad-b",
+    "nombreCompleto": "Guillermo Moreno Durán",
+    "trayectoria": []
+   },
+   "hector": {
+    "foto": null,
+    "fuenteFicha": "https://www.lapreferente.com/E4749C19033/cd-guadalajara-sad-b",
+    "nombreCompleto": "Héctor Sanz de Lucas",
+    "trayectoria": []
+   },
+   "hugo-antequera": {
+    "foto": null,
+    "fuenteFicha": "https://www.lapreferente.com/E4749C19033/cd-guadalajara-sad-b",
+    "nombreCompleto": "Hugo Antequera Villanueva",
+    "trayectoria": []
+   },
+   "hugo-porcel": {
+    "foto": null,
+    "fuenteFicha": "https://www.lapreferente.com/E4749C19033/cd-guadalajara-sad-b",
+    "nombreCompleto": "Hugo Porcel Polo",
+    "trayectoria": []
+   },
+   "jorge": {
+    "foto": null,
+    "fuenteFicha": "https://www.lapreferente.com/E4749C19033/cd-guadalajara-sad-b",
+    "nombreCompleto": "Jorge Martinez Ballesteros",
+    "trayectoria": []
+   },
+   "manu-briones": {
+    "foto": null,
+    "fuenteFicha": "https://www.lapreferente.com/E4749C19033/cd-guadalajara-sad-b",
+    "nombreCompleto": "Manuel Briones Alfaro",
+    "trayectoria": []
+   },
+   "manu-roman": {
+    "foto": null,
+    "fuenteFicha": "https://www.lapreferente.com/E4749C19033/cd-guadalajara-sad-b",
+    "nombreCompleto": "Manuel Román Calderero",
+    "trayectoria": []
+   },
+   "nacho-castillo": {
+    "foto": null,
+    "fuenteFicha": "https://www.lapreferente.com/E4749C19033/cd-guadalajara-sad-b",
+    "nombreCompleto": "Ignacio Castillo Barjau",
+    "trayectoria": []
+   },
+   "nete": {
+    "foto": null,
+    "fuenteFicha": "https://www.lapreferente.com/E4749C19033/cd-guadalajara-sad-b",
+    "nombreCompleto": "Antonio Celada Arevalillo",
+    "trayectoria": []
+   },
+   "nico": {
+    "foto": null,
+    "fuenteFicha": "https://www.lapreferente.com/E4749C19033/cd-guadalajara-sad-b",
+    "nombreCompleto": "Nicolas de la Torre Hernández",
+    "trayectoria": []
+   },
+   "pablo": {
+    "foto": null,
+    "fuenteFicha": "https://www.lapreferente.com/E4749C19033/cd-guadalajara-sad-b",
+    "nombreCompleto": "Pablo Faundez Álvaro",
+    "trayectoria": []
+   },
+   "petricevic": {
+    "foto": null,
+    "fuenteFicha": "https://www.lapreferente.com/E4749C19033/cd-guadalajara-sad-b",
+    "nombreCompleto": "Andrija Petricevic",
+    "trayectoria": []
+   },
+   "raul": {
+    "foto": null,
+    "fuenteFicha": "https://www.lapreferente.com/E4749C19033/cd-guadalajara-sad-b",
+    "nombreCompleto": "Raúl Muñoz Yelamos",
+    "trayectoria": []
+   },
+   "rivas": {
+    "foto": null,
+    "fuenteFicha": "https://www.lapreferente.com/E4749C19033/cd-guadalajara-sad-b",
+    "nombreCompleto": "Raúl Rivas Herrero",
+    "trayectoria": []
+   },
+   "ruben-buedo": {
+    "foto": null,
+    "fuenteFicha": "https://www.lapreferente.com/E4749C19033/cd-guadalajara-sad-b",
+    "nombreCompleto": "Rubén Buedo Cobo",
+    "trayectoria": []
+   },
+   "samurosu": {
+    "foto": null,
+    "fuenteFicha": "https://www.lapreferente.com/E4749C19033/cd-guadalajara-sad-b",
+    "nombreCompleto": "Samuel Rozas Susilla",
+    "trayectoria": []
+   },
+   "santi": {
+    "foto": null,
+    "fuenteFicha": "https://www.lapreferente.com/E4749C19033/cd-guadalajara-sad-b",
+    "nombreCompleto": "Santiago Rúblico Colminas",
+    "trayectoria": []
+   },
+   "sergio-espejo": {
+    "foto": null,
+    "fuenteFicha": "https://www.lapreferente.com/E4749C19033/cd-guadalajara-sad-b",
+    "nombreCompleto": "Sergio Espejo López Lorenzo",
+    "trayectoria": []
+   },
+   "sergio-rico": {
+    "foto": null,
+    "fuenteFicha": "https://www.lapreferente.com/E4749C19033/cd-guadalajara-sad-b",
+    "nombreCompleto": "Sergio Jose Rico Cardona",
+    "trayectoria": []
+   },
+   "viti": {
+    "foto": null,
+    "fuenteFicha": "https://www.lapreferente.com/E4749C19033/cd-guadalajara-sad-b",
+    "nombreCompleto": "Victor Gordo Pérez",
+    "trayectoria": []
+   }
+  },
+  "jornadaEmbebida": {
+   "actualizado": "datos embebidos · 20 dic 2026",
+   "partidos": [
+    {
+     "centro": "1 - 1",
+     "local": "Villa",
+     "meta": "sáb 19 dic · final",
+     "visitante": "Illescas"
+    },
+    {
+     "centro": "2 - 0",
+     "local": "La Solana",
+     "meta": "sáb 19 dic · final",
+     "visitante": "Villacañas"
+    },
+    {
+     "centro": "1 - 1",
+     "local": "Noblejas",
+     "meta": "sáb 19 dic · final",
+     "visitante": "Huracán de Balazote"
+    },
+    {
+     "centro": "1 - 3",
+     "local": "Tarancón",
+     "meta": "sáb 19 dic · final",
+     "visitante": "Toledo"
+    },
+    {
+     "centro": "3 - 1",
+     "local": "Marchamalo",
+     "meta": "sáb 19 dic · final",
+     "visitante": "Torrijos"
+    },
+    {
+     "centro": "12:00",
+     "local": "Socuéllamos",
+     "meta": "dom 20 dic · 12:00",
+     "visitante": "San Clemente"
+    },
+    {
+     "centro": "16:00",
+     "local": "Guadalajara Promesas",
+     "meta": "dom 20 dic · 16:00",
+     "visitante": "Villarrobledo"
+    },
+    {
+     "centro": "16:30",
+     "local": "Quintanar del Rey",
+     "meta": "dom 20 dic · 16:30",
+     "visitante": "Almansa"
+    },
+    {
+     "centro": "17:00",
+     "local": "Villarrubia",
+     "meta": "dom 20 dic · 17:00",
+     "visitante": "Manchego Ciudad Real"
+    }
+   ],
+   "titulo": "Jornada 16"
+  },
+  "meta": {
+   "fechaDatos": "20 de diciembre de 2026",
+   "fuentes": [
+    {
+     "nombre": "BeSoccer · Guadalajara Promesas",
+     "url": "https://es.besoccer.com/equipo/guadalajara-promesas"
+    },
+    {
+     "nombre": "LaPreferente · Tercera Federación Grupo XVIII",
+     "url": "https://www.lapreferente.com/C26760-7/tercera-federacion-grupo-18/calendario.html"
+    },
+    {
+     "nombre": "LaPreferente · Guadalajara Promesas",
+     "url": "https://www.lapreferente.com/E4749C19033/cd-guadalajara-sad-b"
+    },
+    {
+     "nombre": "futbolme · Tercera Grupo 18",
+     "url": "https://futbolme.com/resultados-directo/torneo/tercera-federacion-grupo-18/3066/"
+    }
+   ],
+   "grupo": "Grupo XVIII",
+   "jornada": 16,
+   "nombrePartidos": "Guadalajara Promesas",
+   "nota": "Clasificación provisional de la jornada 16: el sábado 19 se jugaron 5 partidos y el resto se completa hoy domingo 20 (Guadalajara Promesas–Villarrobledo, 16:00).",
+   "notaPlantilla": "Plantilla de LaPreferente (30 jugadores); partidos, minutos y tarjetas hasta la jornada 14, goles actualizados a la 15. Sin fotos ni dorsales con fuente fiable: se muestran las iniciales.",
+   "notaStats": "Goles del Promesas actualizados a la jornada 15 (Petricevic 6, Manu Román 3, Samuel Rozas 3, Ángel Blanco 1, más un gol en propia meta rival); minutos y tarjetas hasta la 14. Casa/fuera, solo liga.",
+   "urlClasificacion": "https://www.lapreferente.com/C26760-7/tercera-federacion-grupo-18/calendario.html",
+   "urlJornada": "https://futbolme.com/resultados-directo/torneo/tercera-federacion-grupo-18/3066/"
+  },
+  "plantilla": [
+   {
+    "grupo": "Porteros",
+    "jugadores": [
+     {
+      "dorsal": null,
+      "edad": 19,
+      "goles": 0,
+      "min": 1170,
+      "nombre": "Diego",
+      "pj": 13,
+      "puesto": "Portero",
+      "slug": "diego",
+      "ta": 0,
+      "titular": 13,
+      "tr": 0
+     },
+     {
+      "dorsal": null,
+      "edad": null,
+      "goles": 0,
+      "min": 0,
+      "nombre": "Gorka",
+      "pj": 0,
+      "puesto": "Portero",
+      "slug": "gorka",
+      "ta": 0,
+      "titular": 0,
+      "tr": 0
+     },
+     {
+      "dorsal": null,
+      "edad": 24,
+      "goles": 0,
+      "min": 0,
+      "nombre": "Ñete",
+      "pj": 0,
+      "puesto": "Portero",
+      "slug": "nete",
+      "ta": 0,
+      "titular": 0,
+      "tr": 0
+     },
+     {
+      "dorsal": null,
+      "edad": 19,
+      "goles": 0,
+      "min": 90,
+      "nombre": "Nico",
+      "pj": 1,
+      "puesto": "Portero",
+      "slug": "nico",
+      "ta": 0,
+      "titular": 1,
+      "tr": 0
+     }
+    ]
+   },
+   {
+    "grupo": "Defensas",
+    "jugadores": [
+     {
+      "dorsal": null,
+      "edad": 20,
+      "goles": 0,
+      "min": 810,
+      "nombre": "Adri Cruz",
+      "pj": 9,
+      "puesto": "Defensa",
+      "slug": "adri-cruz",
+      "ta": 0,
+      "titular": 9,
+      "tr": 0
+     },
+     {
+      "dorsal": null,
+      "edad": 19,
+      "goles": 0,
+      "min": 566,
+      "nombre": "Asier Ruíz",
+      "pj": 11,
+      "puesto": "Defensa",
+      "slug": "asier-ruiz",
+      "ta": 2,
+      "titular": 5,
+      "tr": 0
+     },
+     {
+      "dorsal": null,
+      "edad": 19,
+      "goles": 0,
+      "min": 687,
+      "nombre": "Diego Lorenzo",
+      "pj": 12,
+      "puesto": "Central",
+      "slug": "diego-lorenzo",
+      "ta": 0,
+      "titular": 7,
+      "tr": 1
+     },
+     {
+      "dorsal": null,
+      "edad": null,
+      "goles": 0,
+      "min": 10,
+      "nombre": "Héctor",
+      "pj": 2,
+      "puesto": "Central",
+      "slug": "hector",
+      "ta": 0,
+      "titular": 1,
+      "tr": 0
+     },
+     {
+      "dorsal": null,
+      "edad": 19,
+      "goles": 0,
+      "min": 132,
+      "nombre": "Hugo Porcel",
+      "pj": 2,
+      "puesto": "Defensa",
+      "slug": "hugo-porcel",
+      "ta": 1,
+      "titular": 2,
+      "tr": 0
+     },
+     {
+      "dorsal": null,
+      "edad": 19,
+      "goles": 0,
+      "min": 570,
+      "nombre": "Manu Briones",
+      "pj": 9,
+      "puesto": "Lateral Izquierdo",
+      "slug": "manu-briones",
+      "ta": 1,
+      "titular": 7,
+      "tr": 0
+     },
+     {
+      "dorsal": null,
+      "edad": null,
+      "goles": 0,
+      "min": 644,
+      "nombre": "Raúl",
+      "pj": 8,
+      "puesto": "Lateral Derecho",
+      "slug": "raul",
+      "ta": 1,
+      "titular": 8,
+      "tr": 0
+     },
+     {
+      "dorsal": null,
+      "edad": 21,
+      "goles": 0,
+      "min": 530,
+      "nombre": "Santi",
+      "pj": 6,
+      "puesto": "Defensa",
+      "slug": "santi",
+      "ta": 2,
+      "titular": 6,
+      "tr": 0
+     },
+     {
+      "dorsal": null,
+      "edad": null,
+      "goles": 0,
+      "min": 0,
+      "nombre": "Sergio Espejo",
+      "pj": 0,
+      "puesto": "Lateral Izquierdo",
+      "slug": "sergio-espejo",
+      "ta": 0,
+      "titular": 0,
+      "tr": 0
+     },
+     {
+      "dorsal": null,
+      "edad": 21,
+      "goles": 0,
+      "min": 270,
+      "nombre": "Viti",
+      "pj": 3,
+      "puesto": "Defensa",
+      "slug": "viti",
+      "ta": 1,
+      "titular": 3,
+      "tr": 0
+     }
+    ]
+   },
+   {
+    "grupo": "Centrocampistas",
+    "jugadores": [
+     {
+      "dorsal": null,
+      "edad": 19,
+      "goles": 0,
+      "min": 0,
+      "nombre": "Álex",
+      "pj": 0,
+      "puesto": "Centrocampista",
+      "slug": "alex",
+      "ta": 0,
+      "titular": 0,
+      "tr": 0
+     },
+     {
+      "dorsal": null,
+      "edad": 22,
+      "goles": 1,
+      "min": 1011,
+      "nombre": "Ángel",
+      "pj": 13,
+      "puesto": "Centrocampista",
+      "slug": "angel",
+      "ta": 5,
+      "titular": 11,
+      "tr": 0
+     },
+     {
+      "dorsal": null,
+      "edad": 21,
+      "goles": 0,
+      "min": 219,
+      "nombre": "Batán",
+      "pj": 3,
+      "puesto": "Centrocampista",
+      "slug": "batan",
+      "ta": 1,
+      "titular": 2,
+      "tr": 0
+     },
+     {
+      "dorsal": null,
+      "edad": null,
+      "goles": 0,
+      "min": 829,
+      "nombre": "Jorge",
+      "pj": 12,
+      "puesto": "Medio Centro",
+      "slug": "jorge",
+      "ta": 4,
+      "titular": 10,
+      "tr": 0
+     },
+     {
+      "dorsal": null,
+      "edad": 20,
+      "goles": 3,
+      "min": 924,
+      "nombre": "Manu Román",
+      "pj": 14,
+      "puesto": "Centrocampista",
+      "slug": "manu-roman",
+      "ta": 2,
+      "titular": 11,
+      "tr": 0
+     },
+     {
+      "dorsal": null,
+      "edad": null,
+      "goles": 0,
+      "min": 418,
+      "nombre": "Nacho Castillo",
+      "pj": 12,
+      "puesto": "Media punta",
+      "slug": "nacho-castillo",
+      "ta": 2,
+      "titular": 3,
+      "tr": 0
+     },
+     {
+      "dorsal": null,
+      "edad": null,
+      "goles": 0,
+      "min": 146,
+      "nombre": "Pablo",
+      "pj": 6,
+      "puesto": "Centrocampista",
+      "slug": "pablo",
+      "ta": 2,
+      "titular": 2,
+      "tr": 0
+     },
+     {
+      "dorsal": null,
+      "edad": 22,
+      "goles": 0,
+      "min": 955,
+      "nombre": "Rubén Buedo",
+      "pj": 12,
+      "puesto": "Centrocampista",
+      "slug": "ruben-buedo",
+      "ta": 2,
+      "titular": 11,
+      "tr": 1
+     },
+     {
+      "dorsal": null,
+      "edad": 21,
+      "goles": 0,
+      "min": 235,
+      "nombre": "Sergio Rico",
+      "pj": 4,
+      "puesto": "Medio Centro",
+      "slug": "sergio-rico",
+      "ta": 0,
+      "titular": 1,
+      "tr": 0
+     }
+    ]
+   },
+   {
+    "grupo": "Delanteros",
+    "jugadores": [
+     {
+      "dorsal": null,
+      "edad": 19,
+      "goles": 0,
+      "min": 1081,
+      "nombre": "Alejandro Anes",
+      "pj": 14,
+      "puesto": "Delantero",
+      "slug": "alejandro-anes",
+      "ta": 0,
+      "titular": 14,
+      "tr": 0
+     },
+     {
+      "dorsal": null,
+      "edad": null,
+      "goles": 0,
+      "min": 52,
+      "nombre": "David",
+      "pj": 6,
+      "puesto": "Delantero",
+      "slug": "david",
+      "ta": 1,
+      "titular": 0,
+      "tr": 0
+     },
+     {
+      "dorsal": null,
+      "edad": null,
+      "goles": 0,
+      "min": 463,
+      "nombre": "Guillermo",
+      "pj": 12,
+      "puesto": "Delantero",
+      "slug": "guillermo",
+      "ta": 2,
+      "titular": 5,
+      "tr": 0
+     },
+     {
+      "dorsal": null,
+      "edad": null,
+      "goles": 0,
+      "min": 196,
+      "nombre": "Hugo Antequera",
+      "pj": 6,
+      "puesto": "Extremo",
+      "slug": "hugo-antequera",
+      "ta": 1,
+      "titular": 2,
+      "tr": 0
+     },
+     {
+      "dorsal": null,
+      "edad": 19,
+      "goles": 6,
+      "min": 1021,
+      "nombre": "Petricevic",
+      "pj": 13,
+      "puesto": "Delantero",
+      "slug": "petricevic",
+      "ta": 2,
+      "titular": 12,
+      "tr": 0
+     },
+     {
+      "dorsal": null,
+      "edad": null,
+      "goles": 0,
+      "min": 0,
+      "nombre": "Rivas",
+      "pj": 0,
+      "puesto": "Delantero",
+      "slug": "rivas",
+      "ta": 0,
+      "titular": 0,
+      "tr": 0
+     },
+     {
+      "dorsal": null,
+      "edad": 20,
+      "goles": 3,
+      "min": 704,
+      "nombre": "Samurosu",
+      "pj": 13,
+      "puesto": "Delantero Centro",
+      "slug": "samurosu",
+      "ta": 2,
+      "titular": 8,
+      "tr": 1
+     }
+    ]
+   }
+  ]
+ },
+ "fechaCorta": "20 dic 2026",
+ "fechaDatos": "20 de diciembre de 2026",
+ "generadoEl": "2026-12-20T18:26:36+00:00",
+ "primer": {
+  "calendario": [
+   {
+    "fecha": "2026-09-06",
+    "golesLocal": 2,
+    "golesVisitante": 3,
+    "hora": "19:00",
+    "jornada": 1,
+    "local": "CD Guadalajara",
+    "visitante": "Salamanca UDS"
+   },
+   {
+    "fecha": "2026-09-13",
+    "golesLocal": 2,
+    "golesVisitante": 1,
+    "hora": "18:00",
+    "jornada": 2,
+    "local": "CD Guadalajara",
+    "visitante": "RSD Alcalá"
+   },
+   {
+    "fecha": "2026-10-07",
+    "golesLocal": 1,
+    "golesVisitante": 1,
+    "hora": "12:00",
+    "jornada": 3,
+    "local": "Real Madrid C",
+    "visitante": "CD Guadalajara"
+   },
+   {
+    "fecha": "2026-09-27",
+    "golesLocal": 1,
+    "golesVisitante": 0,
+    "hora": "17:30",
+    "jornada": 4,
+    "local": "Numancia",
+    "visitante": "CD Guadalajara"
+   },
+   {
+    "fecha": "2026-10-03",
+    "golesLocal": 3,
+    "golesVisitante": 3,
+    "hora": "18:00",
+    "jornada": 5,
+    "local": "CD Guadalajara",
+    "visitante": "Gimnástica Segoviana"
+   },
+   {
+    "fecha": "2026-10-11",
+    "golesLocal": 4,
+    "golesVisitante": 1,
+    "hora": "18:00",
+    "jornada": 6,
+    "local": "CD Guadalajara",
+    "visitante": "Getafe B"
+   },
+   {
+    "fecha": "2026-10-18",
+    "golesLocal": 3,
+    "golesVisitante": 0,
+    "hora": "12:00",
+    "jornada": 7,
+    "local": "Atlético Tordesillas",
+    "visitante": "CD Guadalajara"
+   },
+   {
+    "fecha": "2026-10-25",
+    "golesLocal": 4,
+    "golesVisitante": 4,
+    "hora": "17:00",
+    "jornada": 8,
+    "local": "CD Guadalajara",
+    "visitante": "Real Valladolid Promesas"
+   },
+   {
+    "fecha": "2026-11-01",
+    "golesLocal": 1,
+    "golesVisitante": 2,
+    "hora": "17:00",
+    "jornada": 9,
+    "local": "CS Puertollano",
+    "visitante": "CD Guadalajara"
+   },
+   {
+    "fecha": "2026-11-08",
+    "golesLocal": 2,
+    "golesVisitante": 2,
+    "hora": "12:00",
+    "jornada": 10,
+    "local": "CD Guadalajara",
+    "visitante": "CDA Navalcarnero"
+   },
+   {
+    "fecha": "2026-11-15",
+    "golesLocal": 3,
+    "golesVisitante": 1,
+    "hora": "17:00",
+    "jornada": 11,
+    "local": "UB Conquense",
+    "visitante": "CD Guadalajara"
+   },
+   {
+    "fecha": "2026-11-22",
+    "golesLocal": 0,
+    "golesVisitante": 4,
+    "hora": "16:00",
+    "jornada": 12,
+    "local": "Atlético Albacete",
+    "visitante": "CD Guadalajara"
+   },
+   {
+    "fecha": "2026-11-29",
+    "golesLocal": 2,
+    "golesVisitante": 2,
+    "hora": "11:00",
+    "jornada": 13,
+    "local": "CD Guadalajara",
+    "visitante": "CD Atlético Paso"
+   },
+   {
+    "fecha": "2026-12-06",
+    "golesLocal": 0,
+    "golesVisitante": 0,
+    "hora": "17:00",
+    "jornada": 14,
+    "local": "CF Talavera",
+    "visitante": "CD Guadalajara"
+   },
+   {
+    "fecha": "2026-12-13",
+    "golesLocal": 3,
+    "golesVisitante": 3,
+    "hora": "17:00",
+    "jornada": 15,
+    "local": "CD Guadalajara",
+    "visitante": "Real Ávila"
+   },
+   {
+    "fecha": "2026-12-19",
+    "golesLocal": 1,
+    "golesVisitante": 2,
+    "hora": "17:00",
+    "jornada": 16,
+    "local": "UD Sanse",
+    "visitante": "CD Guadalajara"
+   },
+   {
+    "fecha": "2027-01-10",
+    "golesLocal": null,
+    "golesVisitante": null,
+    "hora": null,
+    "jornada": 17,
+    "local": "CD Guadalajara",
+    "visitante": "Atlético C"
+   },
+   {
+    "fecha": "2027-01-17",
+    "golesLocal": null,
+    "golesVisitante": null,
+    "hora": null,
+    "jornada": 18,
+    "local": "RSD Alcalá",
+    "visitante": "CD Guadalajara"
+   },
+   {
+    "fecha": "2027-01-24",
+    "golesLocal": null,
+    "golesVisitante": null,
+    "hora": null,
+    "jornada": 19,
+    "local": "CD Guadalajara",
+    "visitante": "UB Conquense"
+   },
+   {
+    "fecha": "2027-01-31",
+    "golesLocal": null,
+    "golesVisitante": null,
+    "hora": null,
+    "jornada": 20,
+    "local": "Gimnástica Segoviana",
+    "visitante": "CD Guadalajara"
+   },
+   {
+    "fecha": "2027-02-06",
+    "golesLocal": null,
+    "golesVisitante": null,
+    "hora": null,
+    "jornada": 21,
+    "local": "CD Guadalajara",
+    "visitante": "Atlético Albacete"
+   },
+   {
+    "fecha": "2027-02-14",
+    "golesLocal": null,
+    "golesVisitante": null,
+    "hora": null,
+    "jornada": 22,
+    "local": "Real Valladolid Promesas",
+    "visitante": "CD Guadalajara"
+   },
+   {
+    "fecha": "2027-02-21",
+    "golesLocal": null,
+    "golesVisitante": null,
+    "hora": null,
+    "jornada": 23,
+    "local": "CD Guadalajara",
+    "visitante": "CF Talavera"
+   },
+   {
+    "fecha": "2027-02-28",
+    "golesLocal": null,
+    "golesVisitante": null,
+    "hora": null,
+    "jornada": 24,
+    "local": "CDA Navalcarnero",
+    "visitante": "CD Guadalajara"
+   },
+   {
+    "fecha": "2027-03-07",
+    "golesLocal": null,
+    "golesVisitante": null,
+    "hora": null,
+    "jornada": 25,
+    "local": "CD Guadalajara",
+    "visitante": "CS Puertollano"
+   },
+   {
+    "fecha": "2027-03-14",
+    "golesLocal": null,
+    "golesVisitante": null,
+    "hora": null,
+    "jornada": 26,
+    "local": "Atlético C",
+    "visitante": "CD Guadalajara"
+   },
+   {
+    "fecha": "2027-03-21",
+    "golesLocal": null,
+    "golesVisitante": null,
+    "hora": null,
+    "jornada": 27,
+    "local": "CD Guadalajara",
+    "visitante": "Real Madrid C"
+   },
+   {
+    "fecha": "2027-03-28",
+    "golesLocal": null,
+    "golesVisitante": null,
+    "hora": null,
+    "jornada": 28,
+    "local": "Getafe B",
+    "visitante": "CD Guadalajara"
+   },
+   {
+    "fecha": "2027-04-04",
+    "golesLocal": null,
+    "golesVisitante": null,
+    "hora": null,
+    "jornada": 29,
+    "local": "CD Atlético Paso",
+    "visitante": "CD Guadalajara"
+   },
+   {
+    "fecha": "2027-04-11",
+    "golesLocal": null,
+    "golesVisitante": null,
+    "hora": null,
+    "jornada": 30,
+    "local": "CD Guadalajara",
+    "visitante": "UD Sanse"
+   },
+   {
+    "fecha": "2027-04-18",
+    "golesLocal": null,
+    "golesVisitante": null,
+    "hora": null,
+    "jornada": 31,
+    "local": "Real Ávila",
+    "visitante": "CD Guadalajara"
+   },
+   {
+    "fecha": "2027-04-25",
+    "golesLocal": null,
+    "golesVisitante": null,
+    "hora": null,
+    "jornada": 32,
+    "local": "CD Guadalajara",
+    "visitante": "Numancia"
+   },
+   {
+    "fecha": "2027-05-02",
+    "golesLocal": null,
+    "golesVisitante": null,
+    "hora": null,
+    "jornada": 33,
+    "local": "Salamanca UDS",
+    "visitante": "CD Guadalajara"
+   },
+   {
+    "fecha": "2027-05-09",
+    "golesLocal": null,
+    "golesVisitante": null,
+    "hora": null,
+    "jornada": 34,
+    "local": "CD Guadalajara",
+    "visitante": "Atlético Tordesillas"
+   }
+  ],
+  "clasificacion": [
+   {
+    "e": 5,
+    "equipo": "Numancia",
+    "g": 9,
+    "gc": 9,
+    "gf": 25,
+    "p": 1,
+    "pj": 15,
+    "pos": 1,
+    "pts": 32
+   },
+   {
+    "e": 4,
+    "equipo": "UB Conquense",
+    "g": 8,
+    "gc": 19,
+    "gf": 28,
+    "p": 4,
+    "pj": 16,
+    "pos": 2,
+    "pts": 28
+   },
+   {
+    "e": 4,
+    "equipo": "Real Valladolid Promesas",
+    "g": 7,
+    "gc": 22,
+    "gf": 30,
+    "p": 4,
+    "pj": 15,
+    "pos": 3,
+    "pts": 25
+   },
+   {
+    "e": 4,
+    "equipo": "UD Sanse",
+    "g": 7,
+    "gc": 18,
+    "gf": 21,
+    "p": 5,
+    "pj": 16,
+    "pos": 4,
+    "pts": 25
+   },
+   {
+    "e": 4,
+    "equipo": "CF Talavera",
+    "g": 7,
+    "gc": 18,
+    "gf": 19,
+    "p": 4,
+    "pj": 15,
+    "pos": 5,
+    "pts": 25
+   },
+   {
+    "e": 7,
+    "equipo": "CD Guadalajara",
+    "g": 5,
+    "gc": 29,
+    "gf": 32,
+    "p": 4,
+    "pj": 16,
+    "pos": 6,
+    "pts": 22
+   },
+   {
+    "e": 4,
+    "equipo": "Atlético C",
+    "g": 6,
+    "gc": 22,
+    "gf": 24,
+    "p": 5,
+    "pj": 15,
+    "pos": 7,
+    "pts": 22
+   },
+   {
+    "e": 4,
+    "equipo": "Salamanca UDS",
+    "g": 6,
+    "gc": 20,
+    "gf": 22,
+    "p": 5,
+    "pj": 15,
+    "pos": 8,
+    "pts": 22
+   },
+   {
+    "e": 6,
+    "equipo": "Gimnástica Segoviana",
+    "g": 5,
+    "gc": 21,
+    "gf": 25,
+    "p": 4,
+    "pj": 15,
+    "pos": 9,
+    "pts": 21
+   },
+   {
+    "e": 6,
+    "equipo": "CDA Navalcarnero",
+    "g": 5,
+    "gc": 23,
+    "gf": 26,
+    "p": 4,
+    "pj": 15,
+    "pos": 10,
+    "pts": 21
+   },
+   {
+    "e": 4,
+    "equipo": "RSD Alcalá",
+    "g": 5,
+    "gc": 23,
+    "gf": 24,
+    "p": 6,
+    "pj": 15,
+    "pos": 11,
+    "pts": 19
+   },
+   {
+    "e": 8,
+    "equipo": "Real Madrid C",
+    "g": 3,
+    "gc": 14,
+    "gf": 15,
+    "p": 5,
+    "pj": 16,
+    "pos": 12,
+    "pts": 17
+   },
+   {
+    "e": 4,
+    "equipo": "Atlético Tordesillas",
+    "g": 4,
+    "gc": 25,
+    "gf": 23,
+    "p": 8,
+    "pj": 16,
+    "pos": 13,
+    "pts": 16
+   },
+   {
+    "e": 7,
+    "equipo": "CD Atlético Paso",
+    "g": 3,
+    "gc": 22,
+    "gf": 20,
+    "p": 5,
+    "pj": 15,
+    "pos": 14,
+    "pts": 16
+   },
+   {
+    "e": 4,
+    "equipo": "CS Puertollano",
+    "g": 4,
+    "gc": 33,
+    "gf": 19,
+    "p": 8,
+    "pj": 16,
+    "pos": 15,
+    "pts": 16
+   },
+   {
+    "e": 4,
+    "equipo": "Atlético Albacete",
+    "g": 4,
+    "gc": 34,
+    "gf": 17,
+    "p": 7,
+    "pj": 15,
+    "pos": 16,
+    "pts": 16
+   },
+   {
+    "e": 2,
+    "equipo": "Real Ávila",
+    "g": 4,
+    "gc": 26,
+    "gf": 14,
+    "p": 9,
+    "pj": 15,
+    "pos": 17,
+    "pts": 14
+   },
+   {
+    "e": 7,
+    "equipo": "Getafe B",
+    "g": 2,
+    "gc": 25,
+    "gf": 19,
+    "p": 6,
+    "pj": 15,
+    "pos": 18,
+    "pts": 13
+   }
+  ],
+  "equipo": {
+   "campoCasa": "En el Pedro Escartín",
+   "competicion": "Segunda Federación · Grupo V",
+   "e": 7,
+   "estadio": "Pedro Escartín",
+   "fundado": 1947,
+   "g": 5,
+   "gc": 29,
+   "gf": 32,
+   "nombre": "C. D. Guadalajara",
+   "p": 4,
+   "pj": 16,
+   "posicion": 6,
+   "puntos": 22,
+   "temporada": "2026/27"
+  },
+  "fichas": {
+   "adri-cruz": {
+    "altura": "180 cm",
+    "fechaNacimiento": "08/04/2006",
+    "foto": null,
+    "fotoUrl": "https://www.lapreferente.com/imagenes/jugadores/20252026/403032.png",
+    "fuenteFicha": "https://www.lapreferente.com/J403032C26714/cd-guadalajara/adri-cruz.html",
+    "fuenteFoto": "https://www.lapreferente.com/J403032C26714/cd-guadalajara/adri-cruz.html",
+    "lugarNacimiento": "Madrid",
+    "nombreCompleto": "Adrián Cruz Muñoz",
+    "trayectoria": [
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2026/2027"
+     },
+     {
+      "club": "C. D. Guadalajara B",
+      "temporada": "2026/2027"
+     },
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "C. D. Guadalajara B",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "Rayo Vallecano Juvenil",
+      "temporada": "2024/2025"
+     },
+     {
+      "club": "Rayo Vallecano B Juvenil",
+      "temporada": "2023/2024"
+     },
+     {
+      "club": "Rayo Vallecano C Juvenil",
+      "temporada": "2022/2023"
+     },
+     {
+      "club": "Rayo Vallecano B Juvenil",
+      "temporada": "2021/2022"
+     }
+    ]
+   },
+   "alejandro-anes": {
+    "fechaNacimiento": "06/03/2007",
+    "foto": null,
+    "fotoUrl": "https://www.lapreferente.com/imagenes/jugadores/20262027/527599.png",
+    "fuenteFicha": "https://www.lapreferente.com/J527599C13134/cd-guadalajara/alejandro-anes.html",
+    "fuenteFoto": "https://www.lapreferente.com/J527599C13134/cd-guadalajara/alejandro-anes.html",
+    "lugarNacimiento": "Alcalá de Henares (Madrid)",
+    "nombreCompleto": "Alejandro Anes Rodriguez",
+    "trayectoria": [
+     {
+      "club": "C. D. Guadalajara B",
+      "temporada": "2026/2027"
+     },
+     {
+      "club": "C. D. Castellón Juvenil",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "C. D. Castellón B",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "C. D. Leganés Juvenil",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "C. D. Leganés B Juvenil",
+      "temporada": "2024/2025"
+     },
+     {
+      "club": "C. D. Leganés C Juvenil",
+      "temporada": "2023/2024"
+     },
+     {
+      "club": "C. D. Leganés B Juvenil",
+      "temporada": "2023/2024"
+     }
+    ]
+   },
+   "alvaro-batan": {
+    "altura": "172 cm",
+    "fechaNacimiento": "08/03/2005",
+    "foto": null,
+    "fotoUrl": "https://www.lapreferente.com/imagenes/jugadores/20252026/402257.png",
+    "fuenteFicha": "https://www.lapreferente.com/J402257C26714/cd-guadalajara/batan.html",
+    "fuenteFoto": "https://www.lapreferente.com/J402257C26714/cd-guadalajara/batan.html",
+    "fuentesExtra": [
+     "https://www.transfermarkt.mx/alvaro-batan/profil/spieler/1321687"
+    ],
+    "lugarNacimiento": "Madrid",
+    "nacionalidad": "España",
+    "nombreCompleto": "Álvaro Batán Suárez",
+    "trayectoria": [
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2026/2027"
+     },
+     {
+      "club": "C. D. Guadalajara B",
+      "temporada": "2026/2027"
+     },
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "C. D. Guadalajara B",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "Rayo Majadahonda",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "A. D. Cala Pozuelo",
+      "temporada": "2024/2025"
+     },
+     {
+      "club": "Rayo Majadahonda",
+      "temporada": "2024/2025"
+     },
+     {
+      "club": "Collado Villalba",
+      "temporada": "2023/2024"
+     },
+     {
+      "club": "Rayo Majadahonda Juvenil",
+      "temporada": "2023/2024"
+     },
+     {
+      "club": "Atlético Madrileño B Juvenil",
+      "temporada": "2022/2023"
+     },
+     {
+      "club": "Atlético de Madrid C Juvenil",
+      "temporada": "2021/2022"
+     }
+    ]
+   },
+   "angel-blanco": {
+    "foto": null,
+    "fotoUrl": "https://www.lapreferente.com/imagenes/jugadores/20262027/334002.png",
+    "fuenteFicha": "https://www.lapreferente.com/J334002C26714/cd-guadalajara/angel.html",
+    "fuenteFoto": "https://www.lapreferente.com/J334002C26714/cd-guadalajara/angel.html",
+    "nombreCompleto": "Ángel Blanco Garcés",
+    "trayectoria": [
+     {
+      "club": "C. D. Guadalajara B",
+      "temporada": "2026/2027"
+     },
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2026/2027"
+     },
+     {
+      "club": "R. S. D. Alcalá",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "R. S. D. Alcalá",
+      "temporada": "2024/2025"
+     },
+     {
+      "club": "C. D. E. Madrid 2021",
+      "temporada": "2023/2024"
+     },
+     {
+      "club": "Getafe C. F. Juvenil",
+      "temporada": "2022/2023"
+     },
+     {
+      "club": "Getafe C. F. B Juvenil",
+      "temporada": "2021/2022"
+     },
+     {
+      "club": "Getafe C. F. C Juvenil",
+      "temporada": "2020/2021"
+     },
+     {
+      "club": "Getafe C. F. B Juvenil",
+      "temporada": "2020/2021"
+     }
+    ]
+   },
+   "babin": {
+    "altura": "183 cm",
+    "fechaNacimiento": "14/10/1986",
+    "foto": null,
+    "fotoUrl": "https://www.lapreferente.com/imagenes/jugadores/20252026/25753.png",
+    "fuenteFicha": "https://www.lapreferente.com/J25753C26714/cd-guadalajara/babin.html",
+    "fuenteFoto": "https://www.lapreferente.com/J25753C26714/cd-guadalajara/babin.html",
+    "fuentesExtra": [
+     "https://www.transfermarkt.mx/jean-sylvain-babin/profil/spieler/45256",
+     "https://es.wikipedia.org/wiki/Jean-Sylvain_Babin"
+    ],
+    "lugarNacimiento": "Corbeil Essonnes (Francia)",
+    "nacionalidad": "Martinica / Francia",
+    "nombreCompleto": "Jean Sylvain Babin Claude Emmanuel",
+    "peso": "88 kg",
+    "pie": "Derecho",
+    "trayectoria": [
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2026–"
+     },
+     {
+      "club": "Real Avilés Industrial C. F.",
+      "temporada": "2024–2026"
+     },
+     {
+      "club": "A. D. Alcorcón",
+      "temporada": "2022–2024"
+     },
+     {
+      "club": "Real Sporting de Gijón",
+      "temporada": "2018–2022"
+     },
+     {
+      "club": "Maccabi Tel Aviv",
+      "temporada": "2017–2018"
+     },
+     {
+      "club": "Real Sporting de Gijón",
+      "temporada": "2016–2017"
+     },
+     {
+      "club": "Granada C. F.",
+      "temporada": "2014–2016"
+     },
+     {
+      "club": "A. D. Alcorcón",
+      "temporada": "2010–2014"
+     },
+     {
+      "club": "Lucena C. F.",
+      "temporada": "2008–2010"
+     },
+     {
+      "club": "F. C. Martigues",
+      "temporada": "2007–2008"
+     },
+     {
+      "club": "L. B. Châteauroux",
+      "temporada": "2006–2007"
+     }
+    ]
+   },
+   "boubakar-barry": {
+    "altura": "167 cm",
+    "fechaNacimiento": "24/11/2002",
+    "foto": null,
+    "fotoUrl": "https://www.lapreferente.com/imagenes/jugadores/20252026/307473.png",
+    "fuenteFicha": "https://www.lapreferente.com/J307473C26714/cd-guadalajara/barry.html",
+    "fuenteFoto": "https://www.lapreferente.com/J307473C26714/cd-guadalajara/barry.html",
+    "fuentesExtra": [
+     "https://www.transfermarkt.mx/bouba-barry/profil/spieler/715813"
+    ],
+    "lugarNacimiento": "Conakry (Guinea)",
+    "nacionalidad": "Guinea",
+    "nombreCompleto": "Boubakar Barry",
+    "pie": "Izquierdo",
+    "trayectoria": [
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2026/2027"
+     },
+     {
+      "club": "U. E. Sant Andreu",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "Utebo F. C.",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "U. E. Cornellà",
+      "temporada": "2024/2025"
+     },
+     {
+      "club": "Cádiz C. F. Mirandilla",
+      "temporada": "2023/2024"
+     },
+     {
+      "club": "Vélez C. F.",
+      "temporada": "2022/2023"
+     },
+     {
+      "club": "R. C. Recreativo",
+      "temporada": "2021/2022"
+     },
+     {
+      "club": "Salamanca UDS",
+      "temporada": "2021/2022"
+     },
+     {
+      "club": "U. D. Los Barrios",
+      "temporada": "2020/2021"
+     },
+     {
+      "club": "Cádiz C. F. Juvenil",
+      "temporada": "2019/2020"
+     }
+    ]
+   },
+   "cesar-gutierrez": {
+    "fechaNacimiento": "13/05/2005",
+    "foto": null,
+    "fotoUrl": "https://www.lapreferente.com/imagenes/jugadores/20262027/410528.jpg",
+    "fuenteFicha": "https://www.lapreferente.com/J410528C26714/cd-guadalajara/cesar.html",
+    "fuenteFoto": "https://www.lapreferente.com/J410528C26714/cd-guadalajara/cesar.html",
+    "fuentesExtra": [
+     "https://www.transfermarkt.mx/cesar-gutierrez/profil/spieler/1277899"
+    ],
+    "nacionalidad": "España",
+    "nombreCompleto": "César Gutiérrez Varas",
+    "trayectoria": [
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2026/2027"
+     },
+     {
+      "club": "Palencia Cristo Atlético",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "Palencia Cristo Atlético",
+      "temporada": "2024/2025"
+     },
+     {
+      "club": "A. D. Alcorcón Juvenil",
+      "temporada": "2023/2024"
+     },
+     {
+      "club": "C. D. Becerril",
+      "temporada": "2022/2023"
+     },
+     {
+      "club": "Cultural Leonesa B Juvenil",
+      "temporada": "2021/2022"
+     },
+     {
+      "club": "Cultural Leonesa Juvenil",
+      "temporada": "2021/2022"
+     }
+    ]
+   },
+   "curro-bonilla": {
+    "altura": "173 cm",
+    "fechaNacimiento": "13/10/2003",
+    "foto": null,
+    "fotoUrl": "https://www.lapreferente.com/imagenes/jugadores/20262027/394830.jpg",
+    "fuenteFicha": "https://www.lapreferente.com/J394830C26714/cd-guadalajara/curro-bonilla.html",
+    "fuenteFoto": "https://www.lapreferente.com/J394830C26714/cd-guadalajara/curro-bonilla.html",
+    "fuentesExtra": [
+     "https://www.transfermarkt.mx/curro-bonilla/profil/spieler/976159"
+    ],
+    "lugarNacimiento": "Tudela (Navarra)",
+    "nacionalidad": "España",
+    "nombreCompleto": "Francisco Bonilla Martínez",
+    "peso": "68 kg",
+    "trayectoria": [
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2026/2027"
+     },
+     {
+      "club": "C. D. Tudelano",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "U. D. Logroñés",
+      "temporada": "2024/2025"
+     },
+     {
+      "club": "U. D. Logroñés B",
+      "temporada": "2023/2024"
+     },
+     {
+      "club": "U. D. Logroñés B",
+      "temporada": "2022/2023"
+     },
+     {
+      "club": "U. D. Logroñés",
+      "temporada": "2022/2023"
+     },
+     {
+      "club": "U. D. Logroñés",
+      "temporada": "2021/2022"
+     },
+     {
+      "club": "U. D. Logroñés B",
+      "temporada": "2021/2022"
+     },
+     {
+      "club": "U. D. Logroñés Juvenil",
+      "temporada": "2021/2022"
+     }
+    ]
+   },
+   "dani-martinez": {
+    "altura": "187 cm",
+    "fechaNacimiento": "22/03/2007",
+    "foto": null,
+    "fuenteFicha": "https://www.lapreferente.com/J403860C26714/cd-guadalajara/dani.html",
+    "fuenteFoto": "https://www.instagram.com/p/DVQ5K-iCEf1/",
+    "fuentesExtra": [
+     "https://www.transfermarkt.mx/dani-martinez/profil/spieler/1510368"
+    ],
+    "lugarNacimiento": "Madrid",
+    "nacionalidad": "España",
+    "nombreCompleto": "Daniel Martínez García",
+    "pie": "Derecho",
+    "trayectoria": [
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2026/2027"
+     },
+     {
+      "club": "Colonia Moscardó",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "A. D. Alcorcón B",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "A. D. Alcorcón B Juvenil",
+      "temporada": "2024/2025"
+     },
+     {
+      "club": "A. D. Alcorcón Juvenil",
+      "temporada": "2024/2025"
+     },
+     {
+      "club": "Rayo Vallecano C Juvenil",
+      "temporada": "2023/2024"
+     }
+    ]
+   },
+   "diego-mendez": {
+    "altura": "182 cm",
+    "fechaNacimiento": "29/08/2003",
+    "foto": null,
+    "fotoUrl": "https://www.lapreferente.com/imagenes/jugadores/20242025/299027.png",
+    "fuenteFicha": "https://www.lapreferente.com/J299027C26714/cd-guadalajara/diego-mendez.html",
+    "fuenteFoto": "https://www.lapreferente.com/J299027C26714/cd-guadalajara/diego-mendez.html",
+    "fuentesExtra": [
+     "https://www.transfermarkt.mx/diego-mendez/profil/spieler/932349"
+    ],
+    "lugarNacimiento": "Móstoles (Madrid)",
+    "nacionalidad": "España",
+    "nombreCompleto": "Diego Méndez Molero",
+    "pie": "Derecho",
+    "trayectoria": [
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2026/2027"
+     },
+     {
+      "club": "C. D. Eldense B",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "C. D. Eldense",
+      "temporada": "2024/2025"
+     },
+     {
+      "club": "Rayo Vallecano",
+      "temporada": "2024/2025"
+     },
+     {
+      "club": "Rayo Vallecano B",
+      "temporada": "2024/2025"
+     },
+     {
+      "club": "Rayo Vallecano B",
+      "temporada": "2023/2024"
+     },
+     {
+      "club": "Rayo Vallecano",
+      "temporada": "2023/2024"
+     },
+     {
+      "club": "Rayo Vallecano B",
+      "temporada": "2022/2023"
+     },
+     {
+      "club": "Rayo Vallecano",
+      "temporada": "2022/2023"
+     },
+     {
+      "club": "Rayo Vallecano B",
+      "temporada": "2021/2022"
+     },
+     {
+      "club": "Rayo Vallecano Juvenil",
+      "temporada": "2020/2021"
+     },
+     {
+      "club": "Rayo Vallecano C Juvenil",
+      "temporada": "2019/2020"
+     }
+    ]
+   },
+   "diego-vizan": {
+    "fechaNacimiento": "01/01/2007",
+    "foto": null,
+    "fotoUrl": "https://www.lapreferente.com/imagenes/jugadores/20262027/469596.png",
+    "fuenteFicha": "https://www.lapreferente.com/J469596C26714/cd-guadalajara/diego.html",
+    "fuenteFoto": "https://www.lapreferente.com/J469596C26714/cd-guadalajara/diego.html",
+    "nombreCompleto": "Diego Vizan Peralta",
+    "trayectoria": [
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2026/2027"
+     },
+     {
+      "club": "C. D. Guadalajara B",
+      "temporada": "2026/2027"
+     },
+     {
+      "club": "R. S. D. Alcalá Juvenil",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "Rayo Alcobendas Juvenil",
+      "temporada": "2024/2025"
+     },
+     {
+      "club": "Atlético Madrileño B Juvenil",
+      "temporada": "2023/2024"
+     },
+     {
+      "club": "C. D. Leganés C Juvenil",
+      "temporada": "2022/2023"
+     }
+    ]
+   },
+   "edu-san-miguel": {
+    "fechaNacimiento": "11/04/2007",
+    "foto": null,
+    "fotoUrl": "https://www.lapreferente.com/imagenes/jugadores/20242025/472109.png",
+    "fuenteFicha": "https://www.lapreferente.com/J472109C26714/cd-guadalajara/san-miguel.html",
+    "fuenteFoto": "https://www.lapreferente.com/J472109C26714/cd-guadalajara/san-miguel.html",
+    "fuentesExtra": [
+     "https://www.transfermarkt.mx/eduardo-san-miguel/profil/spieler/1540911"
+    ],
+    "lugarNacimiento": "Pamplona",
+    "nacionalidad": "España",
+    "nombreCompleto": "Eduardo San Miguel Mina",
+    "trayectoria": [
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2026/2027"
+     },
+     {
+      "club": "C. D. Subiza",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "C. A. Osasuna Juvenil",
+      "temporada": "2024/2025"
+     },
+     {
+      "club": "C. A. Osasuna B Juvenil",
+      "temporada": "2023/2024"
+     },
+     {
+      "club": "C. A. Osasuna Juvenil",
+      "temporada": "2023/2024"
+     },
+     {
+      "club": "C. A. Osasuna B Juvenil",
+      "temporada": "2022/2023"
+     }
+    ]
+   },
+   "isaac-gonzalez": {
+    "fechaNacimiento": "07/10/2003",
+    "foto": null,
+    "fotoUrl": "https://www.lapreferente.com/imagenes/jugadores/20252026/220950.png",
+    "fuenteFicha": "https://www.lapreferente.com/J220950C26714/cd-guadalajara/isaac.html",
+    "fuenteFoto": "https://www.lapreferente.com/J220950C26714/cd-guadalajara/isaac.html",
+    "fuentesExtra": [
+     "https://www.transfermarkt.mx/isaac-gonzalez/profil/spieler/1019380"
+    ],
+    "lugarNacimiento": "Narón (A Coruña)",
+    "nacionalidad": "España",
+    "nombreCompleto": "Isaac González Sabio",
+    "trayectoria": [
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2026/2027"
+     },
+     {
+      "club": "Juventud Torremolinos",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "Antequera C. F.",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "Antequera C. F.",
+      "temporada": "2024/2025"
+     },
+     {
+      "club": "Utebo F. C.",
+      "temporada": "2024/2025"
+     },
+     {
+      "club": "Racing Villalbés",
+      "temporada": "2023/2024"
+     },
+     {
+      "club": "Silva S. D.",
+      "temporada": "2022/2023"
+     },
+     {
+      "club": "Racing Club Ferrol",
+      "temporada": "2021/2022"
+     },
+     {
+      "club": "Racing Ferrol Juvenil",
+      "temporada": "2021/2022"
+     },
+     {
+      "club": "Racing Ferrol Juvenil",
+      "temporada": "2020/2021"
+     },
+     {
+      "club": "Racing de Ferrol B Juvenil",
+      "temporada": "2019/2020"
+     }
+    ]
+   },
+   "javi-robles": {
+    "altura": "188 cm",
+    "fechaNacimiento": "03/10/2000",
+    "foto": null,
+    "fotoUrl": "https://www.lapreferente.com/imagenes/jugadores/20232024/130438.png",
+    "fuenteFicha": "https://www.lapreferente.com/J130438C26714/cd-guadalajara/javi-robles.html",
+    "fuenteFoto": "https://www.lapreferente.com/J130438C26714/cd-guadalajara/javi-robles.html",
+    "fuentesExtra": [
+     "https://www.transfermarkt.mx/javi-robles/profil/spieler/635332"
+    ],
+    "lugarNacimiento": "Almería",
+    "nacionalidad": "España",
+    "nombreCompleto": "José Javier Robles Belmonte",
+    "peso": "71 kg",
+    "pie": "Derecho",
+    "trayectoria": [
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2026/2027"
+     },
+     {
+      "club": "San Sebastián Reyes",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "C. D. Illescas",
+      "temporada": "2024/2025"
+     },
+     {
+      "club": "Lleida Esportiu",
+      "temporada": "2023/2024"
+     },
+     {
+      "club": "Pontevedra C. F.",
+      "temporada": "2022/2023"
+     },
+     {
+      "club": "C. F. Fuenlabrada",
+      "temporada": "2022/2023"
+     },
+     {
+      "club": "U. D. Almería",
+      "temporada": "2021/2022"
+     },
+     {
+      "club": "U. D. Almería B",
+      "temporada": "2020/2021"
+     },
+     {
+      "club": "U. D. Almería B",
+      "temporada": "2019/2020"
+     },
+     {
+      "club": "U. D. Almería B",
+      "temporada": "2018/2019"
+     },
+     {
+      "club": "U. D. Almería Juvenil",
+      "temporada": "2018/2019"
+     },
+     {
+      "club": "U. D. Almería Juvenil",
+      "temporada": "2017/2018"
+     },
+     {
+      "club": "U. D. Almería B",
+      "temporada": "2017/2018"
+     },
+     {
+      "club": "Real Madrid C Juvenil",
+      "temporada": "2016/2017"
+     }
+    ]
+   },
+   "javier-ablanque": {
+    "altura": "180 cm",
+    "fechaNacimiento": "05/07/1996",
+    "foto": null,
+    "fotoUrl": "https://www.lapreferente.com/imagenes/jugadores/20252026/44747.png",
+    "fuenteFicha": "https://www.lapreferente.com/J44747C26714/cd-guadalajara/ablanque.html",
+    "fuenteFoto": "https://www.lapreferente.com/J44747C26714/cd-guadalajara/ablanque.html",
+    "fuentesExtra": [
+     "https://www.transfermarkt.mx/javier-ablanque/profil/spieler/391271"
+    ],
+    "lugarNacimiento": "Guadalajara",
+    "nacionalidad": "España",
+    "nombreCompleto": "Javier Ablanque Albarrán",
+    "peso": "72 kg",
+    "pie": "Derecho",
+    "trayectoria": [
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2026/2027"
+     },
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2024/2025"
+     },
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2023/2024"
+     },
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2022/2023"
+     },
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2021/2022"
+     },
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2020/2021"
+     },
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2019/2020"
+     },
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2018/2019"
+     },
+     {
+      "club": "Jerez C. F.",
+      "temporada": "2018/2019"
+     },
+     {
+      "club": "A. D. Alcorcón B",
+      "temporada": "2017/2018"
+     },
+     {
+      "club": "A. D. Alcorcón B",
+      "temporada": "2016/2017"
+     },
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2015/2016"
+     },
+     {
+      "club": "C. D. Guadalajara B",
+      "temporada": "2014/2015"
+     },
+     {
+      "club": "C. D. Guadalajara B",
+      "temporada": "2013/2014"
+     }
+    ]
+   },
+   "juancho": {
+    "altura": "167 cm",
+    "fechaNacimiento": "24/01/1996",
+    "foto": null,
+    "fotoUrl": "https://www.lapreferente.com/imagenes/jugadores/20262027/157849.jpg",
+    "fuenteFicha": "https://www.lapreferente.com/J157849C26714/cd-guadalajara/juancho.html",
+    "fuenteFoto": "https://www.lapreferente.com/J157849C26714/cd-guadalajara/juancho.html",
+    "fuentesExtra": [
+     "https://www.transfermarkt.mx/juancho-victoria/profil/spieler/368635"
+    ],
+    "lugarNacimiento": "Palmira (Colombia)",
+    "nacionalidad": "Colombia / España",
+    "nombreCompleto": "Juan David Victoria López",
+    "peso": "66 kg",
+    "pie": "Derecho",
+    "trayectoria": [
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2026/2027"
+     },
+     {
+      "club": "C. D. Numancia",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "Salamanca UDS",
+      "temporada": "2024/2025"
+     },
+     {
+      "club": "San Sebastián Reyes",
+      "temporada": "2023/2024"
+     },
+     {
+      "club": "Polideportivo El Ejido 1969",
+      "temporada": "2022/2023"
+     },
+     {
+      "club": "Salamanca UDS",
+      "temporada": "2021/2022"
+     },
+     {
+      "club": "Salamanca UDS",
+      "temporada": "2020/2021"
+     },
+     {
+      "club": "Peña Deportiva",
+      "temporada": "2020/2021"
+     },
+     {
+      "club": "Las Rozas C. F.",
+      "temporada": "2019/2020"
+     },
+     {
+      "club": "Recreativo Granada",
+      "temporada": "2018/2019"
+     },
+     {
+      "club": "Granada C. F.",
+      "temporada": "2018/2019"
+     },
+     {
+      "club": "Granada C. F. B",
+      "temporada": "2017/2018"
+     },
+     {
+      "club": "Rayo Vallecano B",
+      "temporada": "2016/2017"
+     },
+     {
+      "club": "Rayo Vallecano B",
+      "temporada": "2015/2016"
+     },
+     {
+      "club": "Rayo Vallecano B",
+      "temporada": "2014/2015"
+     }
+    ]
+   },
+   "marcos-bautista": {
+    "altura": "183 cm",
+    "fechaNacimiento": "30/09/1997",
+    "foto": null,
+    "fotoUrl": "https://www.lapreferente.com/imagenes/jugadores/20232024/350666.png",
+    "fuenteFicha": "https://es.besoccer.com/jugador/marcos-bautista-687575",
+    "fuenteFoto": "https://www.lapreferente.com/J350666C11511/cd-guadalajara/bautista.html",
+    "fuentesExtra": [
+     "https://www.lapreferente.com/J350666C11511/cd-guadalajara/bautista.html",
+     "https://www.transfermarkt.mx/marcos-bautista/profil/spieler/625338"
+    ],
+    "lugarNacimiento": "Albacete",
+    "nacionalidad": "España",
+    "nombreCompleto": "Marcos Bautista Piqueras",
+    "peso": "80 kg",
+    "trayectoria": [
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2026/2027"
+     },
+     {
+      "club": "C. D. Coria",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "Torrent C. F.",
+      "temporada": "2024/2025"
+     },
+     {
+      "club": "Penya Independent",
+      "temporada": "2023/2024"
+     },
+     {
+      "club": "Yeclano Deportivo",
+      "temporada": "2022/2023"
+     },
+     {
+      "club": "Yeclano Deportivo",
+      "temporada": "2021/2022"
+     }
+    ]
+   },
+   "maxi-lopez": {
+    "fechaNacimiento": "07/01/2006",
+    "foto": null,
+    "fotoUrl": "https://www.lapreferente.com/imagenes/jugadores/20252026/466589.png",
+    "fuenteFicha": "https://www.lapreferente.com/J466589C26714/cd-guadalajara/maxi-lopez.html",
+    "fuenteFoto": "https://www.lapreferente.com/J466589C26714/cd-guadalajara/maxi-lopez.html",
+    "fuentesExtra": [
+     "https://www.transfermarkt.mx/maxi-lopez/profil/spieler/1533823"
+    ],
+    "lugarNacimiento": "Madrid",
+    "nacionalidad": "España",
+    "nombreCompleto": "Máximo Antonio López Contreras",
+    "trayectoria": [
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2026/2027"
+     },
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "C. D. Guadalajara B",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "Getafe C. F. Juvenil",
+      "temporada": "2024/2025"
+     },
+     {
+      "club": "Getafe C. F. Juvenil",
+      "temporada": "2023/2024"
+     },
+     {
+      "club": "Getafe C. F. B Juvenil",
+      "temporada": "2023/2024"
+     },
+     {
+      "club": "A. D. Alcorcón C",
+      "temporada": "2022/2023"
+     },
+     {
+      "club": "A. D. Alcorcón B Juvenil",
+      "temporada": "2022/2023"
+     }
+    ]
+   },
+   "miki-munoz": {
+    "altura": "181 cm",
+    "fechaNacimiento": "28/04/1997",
+    "foto": null,
+    "fotoUrl": "https://www.lapreferente.com/imagenes/jugadores/20252026/189756.png",
+    "fuenteFicha": "https://www.lapreferente.com/J189756C26714/cd-guadalajara/miki-mu%C3%B1oz.html",
+    "fuenteFoto": "https://www.lapreferente.com/J189756C26714/cd-guadalajara/miki-mu%C3%B1oz.html",
+    "fuentesExtra": [
+     "https://www.transfermarkt.mx/miki-munoz/profil/spieler/396172"
+    ],
+    "lugarNacimiento": "Madrid",
+    "nacionalidad": "España",
+    "nombreCompleto": "Miguel Muñoz Bellas",
+    "peso": "67 kg",
+    "pie": "Izquierdo",
+    "trayectoria": [
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2026/2027"
+     },
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "Mérida A. D.",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "Mérida A. D.",
+      "temporada": "2024/2025"
+     },
+     {
+      "club": "San Sebastián Reyes",
+      "temporada": "2023/2024"
+     },
+     {
+      "club": "C. D. A. Navalcarnero",
+      "temporada": "2022/2023"
+     },
+     {
+      "club": "C. D. A. Navalcarnero",
+      "temporada": "2021/2022"
+     },
+     {
+      "club": "C. D. Izarra",
+      "temporada": "2020/2021"
+     },
+     {
+      "club": "Unionistas Salamanca",
+      "temporada": "2020/2021"
+     },
+     {
+      "club": "A. D. Alcorcón B",
+      "temporada": "2019/2020"
+     },
+     {
+      "club": "San Sebastián Reyes",
+      "temporada": "2018/2019"
+     },
+     {
+      "club": "San Sebastián Reyes B",
+      "temporada": "2017/2018"
+     },
+     {
+      "club": "Las Rozas C. F.",
+      "temporada": "2016/2017"
+     },
+     {
+      "club": "Real Madrid Juvenil",
+      "temporada": "2015/2016"
+     }
+    ]
+   },
+   "nacho-mayo": {
+    "altura": "169 cm",
+    "fechaNacimiento": "08/06/2005",
+    "foto": null,
+    "fotoUrl": "https://www.lapreferente.com/imagenes/jugadores/20252026/332630.png",
+    "fuenteFicha": "https://www.lapreferente.com/J332630C26714/cd-guadalajara/nacho-mayo.html",
+    "fuenteFoto": "https://www.lapreferente.com/J332630C26714/cd-guadalajara/nacho-mayo.html",
+    "fuentesExtra": [
+     "https://www.transfermarkt.mx/nacho-mayo/profil/spieler/1471077"
+    ],
+    "lugarNacimiento": "Illescas (Toledo)",
+    "nacionalidad": "España",
+    "nombreCompleto": "Ignacio Mayo Barroso",
+    "peso": "61 kg",
+    "trayectoria": [
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2026/2027"
+     },
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "C. D. Guadalajara B",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "Manchego Ciudad Real",
+      "temporada": "2024/2025"
+     },
+     {
+      "club": "C. D. Leganés Juvenil",
+      "temporada": "2023/2024"
+     },
+     {
+      "club": "C. D. Leganés B Juvenil",
+      "temporada": "2022/2023"
+     },
+     {
+      "club": "A. D. Alcorcón Juvenil",
+      "temporada": "2021/2022"
+     },
+     {
+      "club": "A. D. Alcorcón B Juvenil",
+      "temporada": "2021/2022"
+     }
+    ]
+   },
+   "pablo-valencia": {
+    "altura": "188 cm",
+    "fechaNacimiento": "16/03/2001",
+    "foto": null,
+    "fotoUrl": "https://www.lapreferente.com/imagenes/jugadores/20242025/241297.png",
+    "fuenteFicha": "https://www.lapreferente.com/J241297C26714/cd-guadalajara/valencia.html",
+    "fuenteFoto": "https://www.lapreferente.com/J241297C26714/cd-guadalajara/valencia.html",
+    "fuentesExtra": [
+     "https://www.transfermarkt.mx/pablo-valencia/profil/spieler/634117"
+    ],
+    "lugarNacimiento": "Pamplona (Navarra)",
+    "nacionalidad": "España",
+    "nombreCompleto": "Pablo Valencia García",
+    "pie": "Derecho",
+    "trayectoria": [
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2026/2027"
+     },
+     {
+      "club": "C. D. Eldense",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "C. A. Osasuna",
+      "temporada": "2024/2025"
+     },
+     {
+      "club": "C. A. Osasuna Promesas",
+      "temporada": "2024/2025"
+     },
+     {
+      "club": "C. A. Osasuna Promesas",
+      "temporada": "2023/2024"
+     },
+     {
+      "club": "C. A. Osasuna",
+      "temporada": "2023/2024"
+     },
+     {
+      "club": "C. A. Osasuna",
+      "temporada": "2022/2023"
+     },
+     {
+      "club": "C. A. Osasuna Promesas",
+      "temporada": "2022/2023"
+     },
+     {
+      "club": "Atlético Osasuna B",
+      "temporada": "2021/2022"
+     },
+     {
+      "club": "U. D. Mutilvera",
+      "temporada": "2020/2021"
+     },
+     {
+      "club": "C. A. Osasuna Juvenil",
+      "temporada": "2019/2020"
+     },
+     {
+      "club": "Atlético Osasuna B",
+      "temporada": "2019/2020"
+     },
+     {
+      "club": "C. A. Osasuna Promesas Juvenil",
+      "temporada": "2018/2019"
+     }
+    ]
+   },
+   "pedro-fernandez": {
+    "fechaNacimiento": "17/03/2003",
+    "foto": null,
+    "fotoUrl": "https://www.lapreferente.com/imagenes/jugadores/20242025/169266.png",
+    "fuenteFicha": "https://www.lapreferente.com/J169266C26714/cd-guadalajara/pedro.html",
+    "fuenteFoto": "https://www.lapreferente.com/J169266C26714/cd-guadalajara/pedro.html",
+    "fuentesExtra": [
+     "https://www.transfermarkt.mx/pedro-fernandez/profil/spieler/1332058"
+    ],
+    "lugarNacimiento": "Mancha Real (Jaén)",
+    "nacionalidad": "España",
+    "nombreCompleto": "Pedro Fernández Fuentes",
+    "trayectoria": [
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2026/2027"
+     },
+     {
+      "club": "Real Jaén C. F.",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "Real Jaén C. F.",
+      "temporada": "2024/2025"
+     },
+     {
+      "club": "Atlético Mancha Real",
+      "temporada": "2023/2024"
+     },
+     {
+      "club": "A. D. Mancha Real",
+      "temporada": "2022/2023"
+     },
+     {
+      "club": "Atlético Jaén",
+      "temporada": "2022/2023"
+     },
+     {
+      "club": "Atlético Jaén Juvenil",
+      "temporada": "2021/2022"
+     },
+     {
+      "club": "Real Jaén C. F.",
+      "temporada": "2020/2021"
+     },
+     {
+      "club": "Real Jaén C. F. Juvenil",
+      "temporada": "2020/2021"
+     }
+    ]
+   },
+   "roni": {
+    "altura": "183 cm",
+    "fechaNacimiento": "02/08/1993",
+    "foto": null,
+    "fotoUrl": "https://www.lapreferente.com/imagenes/jugadores/20252026/101306.png",
+    "fuenteFicha": "https://www.lapreferente.com/J101306C26714/cd-guadalajara/roni.html",
+    "fuenteFoto": "https://www.lapreferente.com/J101306C26714/cd-guadalajara/roni.html",
+    "fuentesExtra": [
+     "https://www.transfermarkt.mx/roni/profil/spieler/348552"
+    ],
+    "lugarNacimiento": "Oviedo (Asturias)",
+    "nacionalidad": "España",
+    "nombreCompleto": "David González Gómez",
+    "pie": "Derecho",
+    "trayectoria": [
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2026/2027"
+     },
+     {
+      "club": "R. C. Recreativo",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "Zamora C. F.",
+      "temporada": "2024/2025"
+     },
+     {
+      "club": "Algeciras C. F.",
+      "temporada": "2022/2023"
+     },
+     {
+      "club": "Algeciras C. F.",
+      "temporada": "2021/2022"
+     },
+     {
+      "club": "U. D. Logroñés",
+      "temporada": "2020/2021"
+     },
+     {
+      "club": "U. D. Logroñés",
+      "temporada": "2019/2020"
+     },
+     {
+      "club": "U. P. Langreo",
+      "temporada": "2018/2019"
+     },
+     {
+      "club": "Real Oviedo Vetusta",
+      "temporada": "2018/2019"
+     },
+     {
+      "club": "Real Oviedo Vetusta",
+      "temporada": "2017/2018"
+     },
+     {
+      "club": "Caudal Deportivo",
+      "temporada": "2016/2017"
+     },
+     {
+      "club": "C. D. Lealtad",
+      "temporada": "2015/2016"
+     },
+     {
+      "club": "Real Oviedo Vetusta",
+      "temporada": "2015/2016"
+     },
+     {
+      "club": "Real Oviedo Vetusta",
+      "temporada": "2014/2015"
+     },
+     {
+      "club": "C. D. Covadonga",
+      "temporada": "2013/2014"
+     },
+     {
+      "club": "C. D. Covadonga",
+      "temporada": "2012/2013"
+     },
+     {
+      "club": "C. D. Covadonga",
+      "temporada": "2011/2012"
+     },
+     {
+      "club": "Real Oviedo B",
+      "temporada": "2010/2011"
+     },
+     {
+      "club": "Real Oviedo Juvenil",
+      "temporada": "2010/2011"
+     },
+     {
+      "club": "Real Oviedo Juvenil",
+      "temporada": "2009/2010"
+     }
+    ]
+   },
+   "ruben-exposito": {
+    "fechaNacimiento": "23/07/2004",
+    "foto": null,
+    "fotoUrl": "https://www.lapreferente.com/imagenes/jugadores/20252026/527326.png",
+    "fuenteFicha": "https://www.lapreferente.com/J527326C26714/cd-guadalajara/ruben-exposito.html",
+    "fuenteFoto": "https://www.lapreferente.com/J527326C26714/cd-guadalajara/ruben-exposito.html",
+    "fuentesExtra": [
+     "https://www.transfermarkt.mx/ruben-exposito/profil/spieler/1498908"
+    ],
+    "nacionalidad": "España",
+    "nombreCompleto": "Rubén Expósito Rodríguez",
+    "trayectoria": [
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2026/2027"
+     },
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "C. D. Guadalajara B",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "A. D. Alcorcón B",
+      "temporada": "2024/2025"
+     },
+     {
+      "club": "R. S. D. Alcalá",
+      "temporada": "2023/2024"
+     },
+     {
+      "club": "Henares Distrito IV",
+      "temporada": "2023/2024"
+     }
+    ]
+   },
+   "samuel-rozas": {
+    "fechaNacimiento": "17/02/2006",
+    "foto": null,
+    "fotoUrl": "https://www.lapreferente.com/imagenes/jugadores/20262027/424944.jpg",
+    "fuenteFicha": "https://www.lapreferente.com/J424944C26714/cd-guadalajara/samurosu.html",
+    "fuenteFoto": "https://www.lapreferente.com/J424944C26714/cd-guadalajara/samurosu.html",
+    "nombreCompleto": "Samuel Rozas Susilla",
+    "trayectoria": [
+     {
+      "club": "C. D. Guadalajara B",
+      "temporada": "2026/2027"
+     },
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "C. D. Guadalajara B",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "C. D. Lugo B",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "C. D. Tenerife C",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "C. D. Tenerife Juvenil",
+      "temporada": "2024/2025"
+     },
+     {
+      "club": "C. D. Roda Juvenil",
+      "temporada": "2023/2024"
+     },
+     {
+      "club": "Villarreal C. F. B Juvenil",
+      "temporada": "2022/2023"
+     }
+    ]
+   },
+   "santi-miguelez": {
+    "fechaNacimiento": "11/08/2002",
+    "foto": null,
+    "fotoUrl": "https://www.lapreferente.com/imagenes/jugadores/20252026/265633.png",
+    "fuenteFicha": "https://www.lapreferente.com/J265633C26714/cd-guadalajara/santi-miguelez.html",
+    "fuenteFoto": "https://www.lapreferente.com/J265633C26714/cd-guadalajara/santi-miguelez.html",
+    "fuentesExtra": [
+     "https://www.transfermarkt.mx/santi-miguelez/profil/spieler/719728"
+    ],
+    "lugarNacimiento": "Gijón (Asturias)",
+    "nacionalidad": "España",
+    "nombreCompleto": "Santiago Miguélez Sánchez",
+    "trayectoria": [
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2026/2027"
+     },
+     {
+      "club": "Real Unión",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "Real Oviedo",
+      "temporada": "2024/2025"
+     },
+     {
+      "club": "Real Oviedo Vetusta",
+      "temporada": "2024/2025"
+     },
+     {
+      "club": "Real Oviedo B",
+      "temporada": "2023/2024"
+     },
+     {
+      "club": "Atlético de Madrid B",
+      "temporada": "2022/2023"
+     },
+     {
+      "club": "Atlético de Madrid B",
+      "temporada": "2021/2022"
+     },
+     {
+      "club": "Burgos C. F.",
+      "temporada": "2020/2021"
+     },
+     {
+      "club": "Burgos C. F. Juvenil",
+      "temporada": "2020/2021"
+     },
+     {
+      "club": "C. D. Covadonga Juvenil",
+      "temporada": "2019/2020"
+     },
+     {
+      "club": "Real Sporting Juvenil",
+      "temporada": "2019/2020"
+     },
+     {
+      "club": "Real Sporting Juvenil",
+      "temporada": "2018/2019"
+     },
+     {
+      "club": "Real Sporting B Juvenil",
+      "temporada": "2018/2019"
+     }
+    ]
+   },
+   "sergi-segura": {
+    "altura": "180 cm",
+    "fechaNacimiento": "30/08/1995",
+    "foto": null,
+    "fotoUrl": "https://www.lapreferente.com/imagenes/jugadores/20242025/201989.png",
+    "fuenteFicha": "https://www.lapreferente.com/J201989C26714/cd-guadalajara/sergi-segura.html",
+    "fuenteFoto": "https://www.lapreferente.com/J201989C26714/cd-guadalajara/sergi-segura.html",
+    "fuentesExtra": [
+     "https://www.transfermarkt.mx/sergi-segura/profil/spieler/476101"
+    ],
+    "lugarNacimiento": "Villarreal (Castellón)",
+    "nacionalidad": "España",
+    "nombreCompleto": "Sergio Segura García",
+    "pie": "Izquierdo",
+    "trayectoria": [
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2026/2027"
+     },
+     {
+      "club": "C. E. Sabadell",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "C. E. Sabadell",
+      "temporada": "2024/2025"
+     },
+     {
+      "club": "Mérida A. D.",
+      "temporada": "2024/2025"
+     },
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2023/2024"
+     },
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2022/2023"
+     },
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2021/2022"
+     },
+     {
+      "club": "Pozuelo de Alarcón",
+      "temporada": "2020/2021"
+     },
+     {
+      "club": "Pozuelo de Alarcón",
+      "temporada": "2019/2020"
+     },
+     {
+      "club": "C. D. A. Navalcarnero",
+      "temporada": "2018/2019"
+     },
+     {
+      "club": "C. D. A. Navalcarnero",
+      "temporada": "2017/2018"
+     },
+     {
+      "club": "C. D. Leganés B",
+      "temporada": "2016/2017"
+     },
+     {
+      "club": "C. D. Leganés B",
+      "temporada": "2015/2016"
+     }
+    ]
+   },
+   "victor-eimil": {
+    "altura": "173 cm",
+    "fechaNacimiento": "18/01/1999",
+    "foto": null,
+    "fotoUrl": "https://www.lapreferente.com/imagenes/jugadores/20252026/178250.png",
+    "fuenteFicha": "https://www.lapreferente.com/J178250C26714/cd-guadalajara/victor-eimil.html",
+    "fuenteFoto": "https://www.lapreferente.com/J178250C26714/cd-guadalajara/victor-eimil.html",
+    "fuentesExtra": [
+     "https://www.transfermarkt.mx/victor-eimil/profil/spieler/639387"
+    ],
+    "lugarNacimiento": "Vilalba (Lugo)",
+    "nacionalidad": "España",
+    "nombreCompleto": "Víctor Manuel Eimil García",
+    "pie": "Derecho",
+    "trayectoria": [
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2026/2027"
+     },
+     {
+      "club": "Pontevedra C. F.",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "Real Unión",
+      "temporada": "2024/2025"
+     },
+     {
+      "club": "Real Unión",
+      "temporada": "2023/2024"
+     },
+     {
+      "club": "Hércules C. F.",
+      "temporada": "2022/2023"
+     },
+     {
+      "club": "C. D. Arenteiro",
+      "temporada": "2021/2022"
+     },
+     {
+      "club": "C. D. Arenteiro",
+      "temporada": "2020/2021"
+     },
+     {
+      "club": "Deportivo Fabril",
+      "temporada": "2019/2020"
+     },
+     {
+      "club": "Deportivo Fabril",
+      "temporada": "2018/2019"
+     },
+     {
+      "club": "Laracha C. F.",
+      "temporada": "2018/2019"
+     },
+     {
+      "club": "Laracha C. F.",
+      "temporada": "2017/2018"
+     },
+     {
+      "club": "R. C. Deportivo Juvenil",
+      "temporada": "2016/2017"
+     },
+     {
+      "club": "R. C. Deportivo B Juvenil",
+      "temporada": "2015/2016"
+     }
+    ]
+   },
+   "victor-morillo": {
+    "altura": "176 cm",
+    "fechaNacimiento": "17/04/1997",
+    "foto": null,
+    "fotoUrl": "https://www.lapreferente.com/imagenes/jugadores/20252026/175364.png",
+    "fuenteFicha": "https://www.lapreferente.com/J175364C26714/cd-guadalajara/victor-morillo.html",
+    "fuenteFoto": "https://www.lapreferente.com/J175364C26714/cd-guadalajara/victor-morillo.html",
+    "fuentesExtra": [
+     "https://www.transfermarkt.mx/victor-morillo/profil/spieler/396114"
+    ],
+    "lugarNacimiento": "Pedrera (Sevilla)",
+    "nacionalidad": "España",
+    "nombreCompleto": "Víctor Manuel Morillo Gómez",
+    "peso": "72 kg",
+    "pie": "Izquierdo",
+    "trayectoria": [
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2026/2027"
+     },
+     {
+      "club": "Atlético Baleares",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "U. D. Melilla",
+      "temporada": "2024/2025"
+     },
+     {
+      "club": "R. C. Recreativo",
+      "temporada": "2023/2024"
+     },
+     {
+      "club": "R. C. Recreativo",
+      "temporada": "2022/2023"
+     },
+     {
+      "club": "San Roque de Lepe",
+      "temporada": "2021/2022"
+     },
+     {
+      "club": "Ciudad de Lucena",
+      "temporada": "2020/2021"
+     },
+     {
+      "club": "Cádiz C. F. Mirandilla",
+      "temporada": "2019/2020"
+     },
+     {
+      "club": "Recreativo Granada",
+      "temporada": "2018/2019"
+     },
+     {
+      "club": "Recreativo Granada",
+      "temporada": "2017/2018"
+     }
+    ]
+   },
+   "yago-paredes": {
+    "altura": "187 cm",
+    "fechaNacimiento": "01/11/2004",
+    "foto": null,
+    "fotoUrl": "https://www.lapreferente.com/imagenes/jugadores/20252026/334004.png",
+    "fuenteFicha": "https://www.lapreferente.com/J334004C26714/cd-guadalajara/yago-paredes.html",
+    "fuenteFoto": "https://www.lapreferente.com/J334004C26714/cd-guadalajara/yago-paredes.html",
+    "fuentesExtra": [
+     "https://www.transfermarkt.mx/yago-paredes/profil/spieler/991538"
+    ],
+    "lugarNacimiento": "Madrid",
+    "nacionalidad": "España",
+    "nombreCompleto": "Yago Paredes Rivera",
+    "peso": "80 kg",
+    "pie": "Ambidiestro",
+    "trayectoria": [
+     {
+      "club": "C. D. Guadalajara",
+      "temporada": "2026/2027"
+     },
+     {
+      "club": "U. D. Almería B",
+      "temporada": "2025/2026"
+     },
+     {
+      "club": "U. D. Almería B",
+      "temporada": "2024/2025"
+     },
+     {
+      "club": "Real Valladolid B",
+      "temporada": "2023/2024"
+     },
+     {
+      "club": "A. D. Alcorcón",
+      "temporada": "2022/2023"
+     },
+     {
+      "club": "A. D. Alcorcón B",
+      "temporada": "2022/2023"
+     },
+     {
+      "club": "A. D. Alcorcón",
+      "temporada": "2021/2022"
+     },
+     {
+      "club": "A. D. Alcorcón Juvenil",
+      "temporada": "2021/2022"
+     },
+     {
+      "club": "A. D. Alcorcón B",
+      "temporada": "2021/2022"
+     },
+     {
+      "club": "A. D. Alcorcón B",
+      "temporada": "2020/2021"
+     }
+    ]
+   }
+  },
+  "jornadaEmbebida": {
+   "actualizado": "datos embebidos · 19 dic 2026",
+   "partidos": [
+    {
+     "centro": "1 - 2",
+     "local": "UD Sanse",
+     "meta": "sáb 19 dic · 17:00 · final",
+     "visitante": "CD Guadalajara"
+    },
+    {
+     "centro": "4 - 0",
+     "local": "Real Madrid C",
+     "meta": "sáb 19 dic · 18:00 · final",
+     "visitante": "CS Puertollano"
+    },
+    {
+     "centro": "1 - 0",
+     "local": "UB Conquense",
+     "meta": "sáb 19 dic · 19:00 · final",
+     "visitante": "Atlético Tordesillas"
+    },
+    {
+     "centro": "12:00",
+     "local": "CDA Navalcarnero",
+     "meta": "dom 20 dic · 12:00",
+     "visitante": "Atlético Albacete"
+    },
+    {
+     "centro": "12:00",
+     "local": "RSD Alcalá",
+     "meta": "dom 20 dic · 12:00",
+     "visitante": "Real Valladolid Promesas"
+    },
+    {
+     "centro": "13:00",
+     "local": "CD Atlético Paso",
+     "meta": "dom 20 dic · 13:00",
+     "visitante": "Getafe B"
+    },
+    {
+     "centro": "17:00",
+     "local": "Real Ávila",
+     "meta": "dom 20 dic · 17:00",
+     "visitante": "CF Talavera"
+    },
+    {
+     "centro": "17:00",
+     "local": "Gimnástica Segoviana",
+     "meta": "dom 20 dic · 17:00",
+     "visitante": "Numancia"
+    },
+    {
+     "centro": "18:00",
+     "local": "Atlético C",
+     "meta": "dom 20 dic · 18:00",
+     "visitante": "Salamanca UDS"
+    }
+   ],
+   "titulo": "Jornada 16"
+  },
+  "meta": {
+   "fechaDatos": "19 de diciembre de 2026",
+   "fuentes": [
+    {
+     "nombre": "BeSoccer · C. D. Guadalajara",
+     "url": "https://es.besoccer.com/equipo/cd-guadalajara"
+    },
+    {
+     "nombre": "BeSoccer · Segunda Federación",
+     "url": "https://es.besoccer.com/competicion/segunda_division_rfef"
+    },
+    {
+     "nombre": "LaPreferente · C. D. Guadalajara",
+     "url": "https://www.lapreferente.com/E667C26714-7/cd-guadalajara"
+    }
+   ],
+   "grupo": "Grupo V",
+   "jornada": 16,
+   "nombrePartidos": "CD Guadalajara",
+   "nota": "Clasificación provisional de la jornada 16: el Guadalajara ya ha jugado su partido (victoria en San Sebastián de los Reyes) y el resto de la jornada se completa el domingo 20.",
+   "urlClasificacion": "https://es.besoccer.com/competicion/clasificacion/segunda_division_rfef/grupo5",
+   "urlJornada": "https://futbolme.com/resultados-directo/torneo/segunda-federacion-grupo-5/3061/",
+   "versionDatos": 1
+  },
+  "plantilla": [
+   {
+    "grupo": "Porteros",
+    "jugadores": [
+     {
+      "dorsal": null,
+      "edad": 19,
+      "goles": 0,
+      "min": 0,
+      "nombre": "Diego Vizán",
+      "pj": 0,
+      "puesto": "Portero",
+      "slug": "diego-vizan",
+      "ta": 0,
+      "tr": 0
+     },
+     {
+      "dorsal": 13,
+      "edad": 20,
+      "goles": 0,
+      "min": 90,
+      "nombre": "Maxi López",
+      "pj": 1,
+      "puesto": "Portero",
+      "slug": "maxi-lopez",
+      "ta": 0,
+      "tr": 0
+     },
+     {
+      "dorsal": null,
+      "edad": 25,
+      "goles": 0,
+      "min": 810,
+      "nombre": "Pablo Valencia",
+      "pj": 9,
+      "puesto": "Portero",
+      "slug": "pablo-valencia",
+      "ta": 0,
+      "tr": 0
+     }
+    ]
+   },
+   {
+    "grupo": "Defensas",
+    "jugadores": [
+     {
+      "dorsal": 4,
+      "edad": 30,
+      "goles": 0,
+      "min": 691,
+      "nombre": "Javier Ablanque",
+      "pj": 10,
+      "puesto": "Central",
+      "slug": "javier-ablanque",
+      "ta": 3,
+      "tr": 0
+     },
+     {
+      "dorsal": 14,
+      "edad": 20,
+      "goles": 0,
+      "min": 163,
+      "nombre": "Adri Cruz",
+      "pj": 3,
+      "puesto": "Defensa",
+      "slug": "adri-cruz",
+      "ta": 2,
+      "tr": 0
+     },
+     {
+      "dorsal": 6,
+      "edad": 40,
+      "goles": 0,
+      "min": 1592,
+      "nombre": "Babin",
+      "pj": 19,
+      "puesto": "Central",
+      "slug": "babin",
+      "ta": 2,
+      "tr": 0
+     },
+     {
+      "dorsal": 2,
+      "edad": 21,
+      "goles": 0,
+      "min": 333,
+      "nombre": "Nacho Mayo",
+      "pj": 6,
+      "puesto": "Lateral derecho",
+      "slug": "nacho-mayo",
+      "ta": 0,
+      "tr": 0
+     },
+     {
+      "dorsal": 25,
+      "edad": 23,
+      "goles": 0,
+      "min": 890,
+      "nombre": "Pedro Fernández",
+      "pj": 12,
+      "puesto": "Central",
+      "slug": "pedro-fernandez",
+      "ta": 3,
+      "tr": 0
+     },
+     {
+      "dorsal": 3,
+      "edad": 31,
+      "goles": 0,
+      "min": 591,
+      "nombre": "Sergi Segura",
+      "pj": 9,
+      "puesto": "Lateral izquierdo",
+      "slug": "sergi-segura",
+      "ta": 1,
+      "tr": 0
+     },
+     {
+      "dorsal": 18,
+      "edad": 27,
+      "goles": 0,
+      "min": 1416,
+      "nombre": "Víctor Eimil",
+      "pj": 17,
+      "puesto": "Lateral derecho",
+      "slug": "victor-eimil",
+      "ta": 5,
+      "tr": 1
+     }
+    ]
+   },
+   {
+    "grupo": "Centrocampistas",
+    "jugadores": [
+     {
+      "dorsal": null,
+      "edad": null,
+      "goles": 0,
+      "min": 0,
+      "nombre": "Ángel Blanco",
+      "pj": 0,
+      "puesto": "Centrocampista",
+      "slug": "angel-blanco",
+      "ta": 0,
+      "tr": 0
+     },
+     {
+      "dorsal": 7,
+      "edad": 21,
+      "goles": 0,
+      "min": 747,
+      "nombre": "Álvaro Batán",
+      "pj": 13,
+      "puesto": "Centrocampista",
+      "slug": "alvaro-batan",
+      "ta": 2,
+      "tr": 0
+     },
+     {
+      "dorsal": 8,
+      "edad": 29,
+      "goles": 3,
+      "min": 1423,
+      "nombre": "Marcos Bautista",
+      "pj": 19,
+      "puesto": "Medio centro",
+      "slug": "marcos-bautista",
+      "ta": 4,
+      "tr": 0
+     },
+     {
+      "dorsal": 20,
+      "edad": 23,
+      "goles": 2,
+      "min": 661,
+      "nombre": "Curro Bonilla",
+      "pj": 11,
+      "puesto": "Medio centro",
+      "slug": "curro-bonilla",
+      "ta": 4,
+      "tr": 0
+     },
+     {
+      "dorsal": 15,
+      "edad": 23,
+      "goles": 1,
+      "min": 145,
+      "nombre": "Diego Méndez",
+      "pj": 7,
+      "puesto": "Medio centro",
+      "slug": "diego-mendez",
+      "ta": 1,
+      "tr": 1
+     },
+     {
+      "dorsal": 23,
+      "edad": 26,
+      "goles": 0,
+      "min": 300,
+      "nombre": "Javi Robles",
+      "pj": 7,
+      "puesto": "Medio centro",
+      "slug": "javi-robles",
+      "ta": 0,
+      "tr": 0
+     },
+     {
+      "dorsal": 5,
+      "edad": 29,
+      "goles": 0,
+      "min": 1053,
+      "nombre": "Miki Muñoz",
+      "pj": 16,
+      "puesto": "Medio centro",
+      "slug": "miki-munoz",
+      "ta": 4,
+      "tr": 0
+     },
+     {
+      "dorsal": 14,
+      "edad": 22,
+      "goles": 0,
+      "min": 237,
+      "nombre": "Rubén Expósito",
+      "pj": 7,
+      "puesto": "Centrocampista",
+      "slug": "ruben-exposito",
+      "ta": 2,
+      "tr": 0
+     }
+    ]
+   },
+   {
+    "grupo": "Delanteros",
+    "jugadores": [
+     {
+      "dorsal": null,
+      "edad": 19,
+      "goles": 0,
+      "min": 47,
+      "nombre": "Alejandro Anes",
+      "pj": 3,
+      "puesto": "Delantero",
+      "slug": "alejandro-anes",
+      "ta": 0,
+      "tr": 0
+     },
+     {
+      "dorsal": 10,
+      "edad": 25,
+      "goles": 2,
+      "min": 675,
+      "nombre": "Boubakar Barry",
+      "pj": 16,
+      "puesto": "Extremo izquierdo",
+      "slug": "boubakar-barry",
+      "ta": 1,
+      "tr": 1
+     },
+     {
+      "dorsal": 7,
+      "edad": 21,
+      "goles": 0,
+      "min": 111,
+      "nombre": "César Gutiérrez",
+      "pj": 4,
+      "puesto": "Extremo izquierdo",
+      "slug": "cesar-gutierrez",
+      "ta": 0,
+      "tr": 0
+     },
+     {
+      "dorsal": 16,
+      "edad": 19,
+      "goles": 1,
+      "min": 161,
+      "nombre": "Dani Martínez",
+      "pj": 9,
+      "puesto": "Delantero",
+      "slug": "dani-martinez",
+      "ta": 1,
+      "tr": 0
+     },
+     {
+      "dorsal": 17,
+      "edad": 23,
+      "goles": 1,
+      "min": 1036,
+      "nombre": "Isaac González",
+      "pj": 16,
+      "puesto": "Delantero centro",
+      "slug": "isaac-gonzalez",
+      "ta": 4,
+      "tr": 0
+     },
+     {
+      "dorsal": 22,
+      "edad": 30,
+      "goles": 1,
+      "min": 726,
+      "nombre": "Juancho",
+      "pj": 16,
+      "puesto": "Delantero centro",
+      "slug": "juancho",
+      "ta": 2,
+      "tr": 0
+     },
+     {
+      "dorsal": 24,
+      "edad": 33,
+      "goles": 11,
+      "min": 1325,
+      "nombre": "Roni",
+      "pj": 16,
+      "puesto": "Delantero centro",
+      "slug": "roni",
+      "ta": 2,
+      "tr": 0
+     },
+     {
+      "dorsal": null,
+      "edad": 20,
+      "goles": 0,
+      "min": 57,
+      "nombre": "Samuel Rozas",
+      "pj": 2,
+      "puesto": "Delantero centro",
+      "slug": "samuel-rozas",
+      "ta": 0,
+      "tr": 0
+     },
+     {
+      "dorsal": 21,
+      "edad": 19,
+      "goles": 0,
+      "min": 65,
+      "nombre": "Edu San Miguel",
+      "pj": 5,
+      "puesto": "Delantero",
+      "slug": "edu-san-miguel",
+      "ta": 0,
+      "tr": 0
+     },
+     {
+      "dorsal": 19,
+      "edad": 24,
+      "goles": 7,
+      "min": 1031,
+      "nombre": "Santi Miguélez",
+      "pj": 15,
+      "puesto": "Delantero centro",
+      "slug": "santi-miguelez",
+      "ta": 1,
+      "tr": 0
+     },
+     {
+      "dorsal": 11,
+      "edad": 29,
+      "goles": 2,
+      "min": 1398,
+      "nombre": "Víctor Morillo",
+      "pj": 19,
+      "puesto": "Extremo izquierdo",
+      "slug": "victor-morillo",
+      "ta": 0,
+      "tr": 0
+     },
+     {
+      "dorsal": 9,
+      "edad": 22,
+      "goles": 2,
+      "min": 219,
+      "nombre": "Yago Paredes",
+      "pj": 8,
+      "puesto": "Delantero centro",
+      "slug": "yago-paredes",
+      "ta": 1,
+      "tr": 0
+     }
+    ]
+   }
+  ]
+ },
+ "schema": 1,
+ "versionDatos": 2
+}
