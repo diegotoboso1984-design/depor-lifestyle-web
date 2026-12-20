@@ -388,6 +388,23 @@ html.claro #popup{background:rgba(58,31,99,.45)}
 .tema-botones{display:flex;gap:10px}
 .tema-botones button{flex:1;padding:15px 6px;border-radius:14px;border:2px solid #d9cdf2;background:#f4efff;color:var(--morado);font-size:16px;font-weight:850;cursor:pointer;font-family:inherit}
 .tema-botones button.on{background:var(--morado);color:#fff;border-color:var(--oro)}
+/* v1.53 (Diego, con captura): interruptores de Ajustes estilo
+   pastilla — cada opción en su fila-tarjeta morado oscuro con icono
+   monocromático a la izquierda, etiqueta y pastilla a la derecha:
+   encendida en morado de la app con perilla dorada y ✓, apagada
+   atenuada con perilla atenuada y ✕, como la referencia que mandó. */
+.filas-interruptor{display:flex;flex-direction:column;gap:8px}
+.fila-interruptor{display:flex;align-items:center;gap:12px;width:100%;padding:12px 14px;border-radius:14px;border:1px solid rgba(201,162,39,.45);background:linear-gradient(135deg,#2a1550,#1a0d2e);color:#fff;font-family:inherit;text-align:left;cursor:pointer;box-shadow:0 3px 10px rgba(26,13,46,.25)}
+.fila-interruptor:active{transform:scale(.99)}
+.fila-interruptor .fi-icono{flex:none;width:26px;height:26px;display:flex;align-items:center;justify-content:center;color:#cfc0f2}
+.fila-interruptor .fi-icono svg{width:24px;height:24px}
+.fila-interruptor .fi-texto{flex:1;min-width:0}
+.fila-interruptor .fi-etiqueta{display:block;font-size:calc(15.5px*var(--letra));font-weight:800;line-height:1.25}
+.fila-interruptor .fi-sub{display:block;font-size:calc(12px*var(--letra));font-weight:650;color:#cfc0f2;margin-top:1px}
+.fila-interruptor .interruptor{flex:none;position:relative;width:54px;height:32px;border-radius:999px;background:rgba(255,255,255,.10);border:1.5px solid rgba(233,226,247,.45);transition:background .18s ease,border-color .18s ease}
+.fila-interruptor .perilla{position:absolute;top:50%;left:3px;transform:translateY(-50%);width:24px;height:24px;border-radius:50%;background:#9a8bb8;color:#241243;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:900;line-height:1;transition:left .18s ease,background .18s ease}
+.fila-interruptor.on .interruptor{background:linear-gradient(135deg,var(--morado2),var(--morado));border-color:var(--oro)}
+.fila-interruptor.on .perilla{left:24px;background:linear-gradient(180deg,#e6c95c,var(--oro))}
 /* Actualizaciones por GitHub (v1.23) */
 #aviso-actualizacion{position:fixed;inset:0;z-index:95;background:rgba(12,5,28,.66);display:none;align-items:center;justify-content:center;padding:20px}
 #aviso-actualizacion.visible{display:flex}
@@ -2486,27 +2503,47 @@ function alternarAvisoPartido(tipo){
   try{ if(window.AndroidNotif&&AndroidNotif.setAviso) AndroidNotif.setAviso(tipo,!e.avisos[tipo]); }catch(err){}
   setTimeout(()=>{ if(actual==="ajustes") mostrar("ajustes"); },400);
 }
+/* v1.53: iconos monocromáticos de las filas-interruptor de Ajustes
+   (trazo en currentColor, como los del menú lateral). */
+const ICONO_INTERRUPTOR={
+  bloqueo:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5" rx="2"/><path d="M8 10.5V7.8a4 4 0 0 1 8 0v2.7"/><circle cx="12" cy="15.3" r="1.5" fill="currentColor" stroke="none"/></svg>',
+  previo:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.3V12l3.1 2"/></svg>',
+  inicio:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 8.4l2.5 1.8-1 3h-3l-1-3z" fill="currentColor" stroke="none"/><path d="M12 3.5v4.9M19.2 8.3l-4.7 1.9M16.9 18.4l-3.4-5.2M7.1 18.4l3.4-5.2M4.8 8.3l4.7 1.9"/></svg>',
+  goles:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20.5v-14L12 3.8l8 2.7v14"/><path d="M4 10.4h16M4 15h16M8.3 5.4v15.1M15.7 5.4v15.1"/></svg>',
+  final:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 21.5v-18"/><path d="M6 4.2c2.2-1.2 3.8 1 6.2.3 1.6-.5 3-.4 4 .2v5.6c-1-.6-2.4-.7-4-.2-2.4.7-4-1.5-6.2-.3z"/></svg>',
+  altavozOn:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 9.2v5.6h3.8L12.6 19V5L7.3 9.2H3.5z" fill="currentColor" stroke="none"/><path d="M15.4 9.3a4 4 0 0 1 0 5.4M17.9 6.8a7.4 7.4 0 0 1 0 10.4"/></svg>',
+  altavozOff:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 9.2v5.6h3.8L12.6 19V5L7.3 9.2H3.5z" fill="currentColor" stroke="none"/><path d="M15.6 9.6l5 4.8M20.6 9.6l-5 4.8"/></svg>'
+};
+/* v1.53: fila-interruptor de Ajustes (captura de Diego): la fila
+   entera es el botón y alterna el estado; solo presentación, el
+   onclick sigue llamando a las funciones de siempre. */
+function filaInterruptor(clave,icono,etiqueta,sub,on,onclick){
+  return `<button type="button" class="fila-interruptor ${on?"on":""}" data-interruptor="${clave}" aria-pressed="${on?"true":"false"}" onclick="${onclick}">
+    <span class="fi-icono">${icono}</span>
+    <span class="fi-texto"><span class="fi-etiqueta">${etiqueta}</span>${sub?`<span class="fi-sub">${sub}</span>`:""}</span>
+    <span class="interruptor"><span class="perilla">${on?"✓":"✕"}</span></span>
+  </button>`;
+}
 function tarjetaNotifPartido(){
   const e=estadoNotifPartido();
   if(!e) return "";
   const enVivo=e.activada&&e.permiso;
-  const filaAviso=(tipo,etiqueta)=>{
+  const filaAviso=(tipo,icono,etiqueta,sub)=>{
     const on=e.permiso&&e.avisos&&e.avisos[tipo];
-    return `<div class="tema-botones" style="margin-top:8px">
-      <button class="${on?"on":""}" onclick="alternarAvisoPartido('${tipo}')">${etiqueta} · ${on?"Activado":"Desactivado"}</button>
-    </div>`;
+    return filaInterruptor(tipo,icono,etiqueta,sub,on,`alternarAvisoPartido('${tipo}')`);
   };
   return `<div class="card"><h3>🔔 Partido del Depor: pantalla de bloqueo y avisos</h3>
     <p class="nota" style="margin:0 0 12px">Mientras el C. D. Guadalajara esté jugando, su marcador se ve en la pantalla de bloqueo y en una pastilla arriba (se actualiza con los refrescos de la app y del widget y con la comprobación automática durante el partido). Al terminar se quita solo. Solo el partido del Depor, nunca otros.</p>
-    <div class="tema-botones">
-      <button class="${enVivo?"on":""}" onclick="activarNotifPartido(true)">En bloqueo · Activada</button>
-      <button class="${enVivo?"":"on"}" onclick="activarNotifPartido(false)">En bloqueo · Desactivada</button>
+    <div class="filas-interruptor">
+      ${filaInterruptor("bloqueo",ICONO_INTERRUPTOR.bloqueo,"En pantalla de bloqueo","El marcador del Depor, mientras juega",enVivo,`activarNotifPartido(${enVivo?"false":"true"})`)}
     </div>
-    <p class="nota" style="margin:14px 0 0">Avisos del partido (notificación en cada momento):</p>
-    ${filaAviso("previo","🔔 Aviso previo · 1 h antes")}
-    ${filaAviso("inicio","⚽ Inicio de partido")}
-    ${filaAviso("goles","🥅 Goles")}
-    ${filaAviso("final","🏁 Final del partido")}
+    <p class="nota" style="margin:14px 0 8px">Avisos del partido (notificación en cada momento):</p>
+    <div class="filas-interruptor">
+      ${filaAviso("previo",ICONO_INTERRUPTOR.previo,"Aviso previo","1 h antes del inicio")}
+      ${filaAviso("inicio",ICONO_INTERRUPTOR.inicio,"Inicio de partido","")}
+      ${filaAviso("goles",ICONO_INTERRUPTOR.goles,"Goles","")}
+      ${filaAviso("final",ICONO_INTERRUPTOR.final,"Final del partido","")}
+    </div>
     ${!e.permiso?`<p class="nota" style="margin:10px 0 0">Falta el permiso de notificaciones de Android: se pide al activar la opción o al empezar el primer partido con la app abierta. Si lo deniegas, estas opciones quedan desactivadas y no se vuelve a pedir.</p>`:""}
   </div>`;
 }
@@ -2528,9 +2565,8 @@ function secAjustes(){
       <button class="${letraActual()==="muy-grande"?"on":""}" onclick="aplicarLetra('muy-grande')">Muy grande</button>
     </div></div>
   <div class="card"><h3>Intro</h3>
-    <div class="tema-botones">
-      <button class="${sonidoIntro()?"on":""}" onclick="aplicarSonidoIntro(true)">🔊 Con sonido</button>
-      <button class="${sonidoIntro()?"":"on"}" onclick="aplicarSonidoIntro(false)">🔇 Silenciada</button>
+    <div class="filas-interruptor">
+      ${filaInterruptor("sonido-intro",sonidoIntro()?ICONO_INTERRUPTOR.altavozOn:ICONO_INTERRUPTOR.altavozOff,"Sonido de la intro","",sonidoIntro(),`aplicarSonidoIntro(${sonidoIntro()?"false":"true"})`)}
     </div>
     <a class="boton" href="#" onclick="event.preventDefault();repetirIntro()">▶ Ver la intro otra vez</a></div>
   ${tarjetaActualizaciones()}
