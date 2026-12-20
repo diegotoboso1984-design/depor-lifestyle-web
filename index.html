@@ -241,7 +241,6 @@ html:not(.claro) .creditos-cuerpo a{color:var(--oro)}
 .oficial-redes a:active .red-ico{background:var(--oro)}
 .oficial-redes svg{width:24px;height:24px;fill:#fff;display:block}
 .oficial-redes svg.trazo{fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.oficial-club .fuente{color:#e3dbf7;padding:12px 0 0}
 @media (max-width:370px){.oficial-redes .red-ico{width:42px;height:42px}.oficial-redes svg{width:22px;height:22px}.oficial-redes a{font-size:9.5px}}
 /* Escala de letra del contenido (v1.46). */
 .hero h2{font-size:calc(27px*var(--letra))}
@@ -439,7 +438,7 @@ html:not(.claro) .ficha.pizarra .ficha-cuerpo .nota{color:var(--suave)}
    primera carga. */
 (function(){
 "use strict";
-var VERSION_WEB="1.46 · web iPhone";
+var VERSION_WEB="1.47 · web iPhone";
 function lsGet(k){ try{ return localStorage.getItem(k); }catch(e){ return null; } }
 function lsSet(k,v){ try{ localStorage.setItem(k,v); }catch(e){} }
 function lsDel(k){ try{ localStorage.removeItem(k); }catch(e){} }
@@ -885,7 +884,7 @@ window.AndroidActualizacion={
   buscar:function(){
     if(window.__actualizacion)
       window.__actualizacion(JSON.stringify(
-        {estado:"actualizada",versionName:"1.46"}));
+        {estado:"actualizada",versionName:"1.47"}));
   },
   descargar:function(){ location.reload(); }
 };
@@ -1045,8 +1044,7 @@ function seccionOficialClub(){
     <a class="oficial-web" href="https://www.cdguadalajara.es/">www.cdguadalajara.es ↗</a>
     <p class="oficial-nota">Página oficial del C. D. Guadalajara y sus redes:</p>
     <div class="oficial-redes">${REDES_OFICIALES.map(([nombre,url,ico])=>
-      `<a href="${url}" aria-label="${nombre} oficial del C. D. Guadalajara"><span class="red-ico">${ico}</span>${nombre}</a>`).join("")}</div>
-    <p class="fuente">Datos actualizados el ${D.meta.fechaDatos}.<br>${D.meta.nota}</p></div>`;
+      `<a href="${url}" aria-label="${nombre} oficial del C. D. Guadalajara"><span class="red-ico">${ico}</span>${nombre}</a>`).join("")}</div></div>`;
 }
 function secInicio(){
   const e=D.equipo;
@@ -2348,6 +2346,7 @@ function abrirCreditos(){
         <li>RFEF: calendario oficial de la competición.</li>
         <li>Escudos de los rivales: Wikipedia/Wikimedia; fotos y trayectorias de jugadores: LaPreferente y, puntualmente, Transfermarkt.</li>
       </ul>
+      <p style="margin-top:10px"><strong>Datos actualizados el ${D.meta.fechaDatos}.</strong> ${D.meta.nota}</p>
       <p style="margin-top:10px">El escudo, el himno y las fotos del Pedro Escartín pertenecen a sus respectivos titulares.</p>
     </div></div>`;
   $("#popup").classList.add("abierto");
