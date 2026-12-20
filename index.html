@@ -55,8 +55,25 @@ section{display:none}section.activa{display:block}
 @keyframes pulso-vivo{0%{box-shadow:0 0 0 0 rgba(255,59,48,.55)}70%{box-shadow:0 0 0 9px rgba(255,59,48,0)}100%{box-shadow:0 0 0 0 rgba(255,59,48,0)}}
 .boton-jornada-vivo .punto-ultima{background:var(--oro);box-shadow:none;animation:none}
 .fila-select-jornada{display:flex;align-items:center;gap:10px;margin:10px 2px 6px}
-.fila-select-jornada label{font-size:13px;font-weight:800;letter-spacing:.4px;color:var(--morado)}
-.select-jornada{flex:1;min-width:0;padding:9px 12px;border-radius:11px;border:1.5px solid var(--morado);background:#fff;color:var(--morado);font-family:inherit;font-size:14px;font-weight:800;cursor:pointer}
+/* v1.50 (Diego, con captura): selector de jornada PROPIO con los
+   colores de la app; nada del <select> nativo del sistema (lista
+   gris con radios). Pastilla morada «Jornada N ▾» que abre un
+   pop-up propio estilo .ficha.equipo (morado en oscuro, claro en
+   claro, borde dorado) con la lista J1…J34 desplazable. */
+.boton-jornada-sel{flex:1;min-width:0;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 16px;border-radius:999px;border:1.5px solid var(--oro);background:linear-gradient(135deg,var(--morado2),var(--morado));color:#fff;font-family:inherit;font-size:14.5px;font-weight:800;letter-spacing:.3px;cursor:pointer;box-shadow:0 3px 10px rgba(58,31,99,.28)}
+.boton-jornada-sel:active{transform:scale(.99)}
+.boton-jornada-sel .sel-flecha{flex:none;color:var(--oro);font-size:15px;line-height:1}
+.ficha.seljornada{max-width:380px;border:1.5px solid rgba(201,162,39,.7);display:flex;flex-direction:column;overflow:hidden}
+.ficha.seljornada .ficha-cab{flex:none;padding:14px 16px}
+.ficha.seljornada .ficha-cab h2{font-size:16px;text-transform:uppercase;letter-spacing:1.1px}
+.seljornada-lista{overflow-y:auto;-webkit-overflow-scrolling:touch;padding:12px 14px 14px;display:flex;flex-direction:column;gap:7px}
+.seljornada-lista button{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;text-align:left;padding:10px 13px;border-radius:12px;border:1.5px solid #e2d5f7;background:#f7f2ff;color:var(--morado);font-family:inherit;font-size:15px;font-weight:800;cursor:pointer}
+.seljornada-lista button .marca{flex:none;color:var(--oro);font-size:14px}
+.seljornada-lista button.on{background:linear-gradient(135deg,var(--morado2),var(--morado));color:#fff;border-color:rgba(201,162,39,.9)}
+.seljornada-lista button:active{transform:scale(.99)}
+html:not(.claro) .ficha.seljornada{background:linear-gradient(180deg,#2a1550,#1a0d2e);color:#fff}
+html:not(.claro) .seljornada-lista button{background:rgba(255,255,255,.07);border-color:rgba(201,162,39,.45);color:#fff}
+html:not(.claro) .seljornada-lista button.on{background:linear-gradient(135deg,var(--morado2),var(--morado));border-color:rgba(201,162,39,.9)}
 @media (prefers-reduced-motion:reduce){.boton-jornada-vivo .punto-vivo{animation:none}}
 .card{background:rgba(255,255,255,.96);color:#241243;border-radius:16px;padding:16px;margin:14px 0;box-shadow:0 8px 24px rgba(0,0,0,.35)}
 .card.morada{background:linear-gradient(135deg,rgba(91,46,166,.94),rgba(42,21,80,.94));color:#fff;border:1px solid rgba(201,162,39,.55)}
@@ -210,13 +227,16 @@ tr.yo td{background:#f1eaff;font-weight:800;color:var(--morado)}
 .ficha.equipo .ficha-cab h2{font-size:19px;text-transform:uppercase;letter-spacing:1.2px}
 .ficha.equipo .ficha-cab p{color:var(--oro);font-weight:700}
 .equipo-opciones{display:flex;flex-direction:column;gap:8px;padding:14px}
-.equipo-opciones button{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:10px 12px;border-radius:13px;border:1.5px solid #e2d5f7;background:#f7f2ff;color:var(--morado);font-size:16px;font-weight:800;cursor:pointer;font-family:inherit}
-.equipo-opciones button .ico{width:34px;height:34px;flex:none;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:linear-gradient(135deg,var(--morado2),var(--morado));color:#fff;border:1.5px solid rgba(201,162,39,.65)}
+.equipo-opciones button,.equipo-opciones a{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:10px 12px;border-radius:13px;border:1.5px solid #e2d5f7;background:#f7f2ff;color:var(--morado);font-size:16px;font-weight:800;cursor:pointer;font-family:inherit;text-decoration:none;box-sizing:border-box}
+.equipo-opciones button .ico,.equipo-opciones a .ico{width:34px;height:34px;flex:none;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:linear-gradient(135deg,var(--morado2),var(--morado));color:#fff;border:1.5px solid rgba(201,162,39,.65)}
 .equipo-opciones .ico svg{width:20px;height:20px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.equipo-opciones .ico.red svg{fill:#fff;stroke:none}
+.equipo-opciones .ico.red svg.trazo{fill:none;stroke:#fff;stroke-width:2}
+.equipo-opciones .ext{margin-left:auto;flex:none;color:var(--oro);font-size:15px;font-weight:900}
 .equipo-opciones button.on{background:linear-gradient(135deg,var(--morado2),var(--morado));color:#fff;border-color:rgba(201,162,39,.8)}
-.equipo-opciones button:active{transform:scale(.99)}
+.equipo-opciones button:active,.equipo-opciones a:active{transform:scale(.99)}
 html:not(.claro) .ficha.equipo{background:linear-gradient(180deg,#2a1550,#1a0d2e);color:#fff}
-html:not(.claro) .equipo-opciones button{background:rgba(255,255,255,.07);border-color:rgba(201,162,39,.45);color:#fff}
+html:not(.claro) .equipo-opciones button,html:not(.claro) .equipo-opciones a{background:rgba(255,255,255,.07);border-color:rgba(201,162,39,.45);color:#fff}
 html:not(.claro) .equipo-opciones button.on{background:linear-gradient(135deg,var(--morado2),var(--morado));border-color:rgba(201,162,39,.85)}
 .ficha.creditos{max-width:380px;border:1.5px solid rgba(201,162,39,.7)}
 .creditos-cuerpo{padding:14px 18px 18px;font-size:14px;line-height:1.55}
@@ -1833,11 +1853,29 @@ function cambiarJornadaSel(eq,v){
   jornadaSel[eq]=parseInt(v,10);
   mostrar(eq==="cantera"?"cantera-jornada":"jornada",true);
 }
+/* v1.50: el control es una pastilla propia «Jornada N ▾» y el
+   selector un pop-up de la app (ver CSS .ficha.seljornada); se
+   acabó el <select> nativo con la lista gris del sistema. */
 function desplegableJornadas(eq,sel,maxJ){
-  const opciones=Array.from({length:maxJ},(_,i)=>i+1)
-    .map(n=>`<option value="${n}"${n===sel?" selected":""}>Jornada ${n}</option>`).join("");
-  return `<div class="fila-select-jornada"><label for="sel-jornada-${eq}">Ver jornada</label>
-    <select id="sel-jornada-${eq}" class="select-jornada" onchange="cambiarJornadaSel('${eq}',this.value)">${opciones}</select></div>`;
+  return `<div class="fila-select-jornada"><button type="button" class="boton-jornada-sel" aria-haspopup="dialog" aria-label="Ver otra jornada" onclick="abrirSelectorJornada('${eq}',${sel},${maxJ})"><span>Jornada ${sel}</span><span class="sel-flecha">▾</span></button></div>`;
+}
+function abrirSelectorJornada(eq,sel,maxJ){
+  const items=Array.from({length:maxJ},(_,i)=>i+1)
+    .map(n=>`<button type="button" class="${n===sel?"on":""}" data-jornada="${n}" onclick="elegirJornadaSel('${eq}',${n})"><span>Jornada ${n}</span>${n===sel?'<span class="marca">✓</span>':""}</button>`).join("");
+  const pp=$("#popup");
+  pp.classList.remove("envivo");
+  pp.innerHTML=`<div class="ficha seljornada" role="dialog" aria-label="Elige jornada">
+    <div class="ficha-cab"><h2>Elige jornada</h2>
+    <button class="cerrar" aria-label="Cerrar" onclick="cerrarFicha()">✕</button></div>
+    <div class="seljornada-lista">${items}</div>
+  </div>`;
+  pp.classList.add("abierto");
+  const on=pp.querySelector(".seljornada-lista button.on");
+  if(on&&on.scrollIntoView) on.scrollIntoView({block:"center"});
+}
+function elegirJornadaSel(eq,n){
+  cerrarFicha();
+  cambiarJornadaSel(eq,n);
 }
 function secJornada(eq){ eq=eq||"primer"; const X=datos(eq);
   const numV=parseInt(numeroJornadaVigente(eq),10);
@@ -2472,6 +2510,7 @@ calendario:'<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx
 jornada:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7l3.2 2.3-1.2 3.7h-4L8.8 9.3z"/><path d="M12 3v4M20.5 9l-5.3.3M17.5 19l-3.5-3M6.5 19L10 16M3.5 9l5.3.3"/></svg>',
 pizarra:'<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M10.2 8.2l4.6 2.3-4.6 2.3z"/><path d="M8 21l4-4 4 4"/></svg>',
 tienda:'<svg viewBox="0 0 24 24"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg>',
+oficial:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.7 2.6 4 5.6 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.6-4-9s1.3-6.4 4-9z"/></svg>',
 ajustes:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.8v3M12 18.2v3M2.8 12h3M18.2 12h3M5.5 5.5l2.1 2.1M16.4 16.4l2.1 2.1M18.5 5.5l-2.1 2.1M7.6 16.4l-2.1 2.1"/></svg>'};
 const SECCIONES=[
   ["inicio",ICONOS.inicio,"Inicio",secInicio],
@@ -2503,7 +2542,10 @@ function pintarMenu(){
     bloque("primer","Primer equipo")+
     bloque("cantera","Cantera · Promesas")+
     botonMenu("pizarra",ICONOS.pizarra,"La Pizarra Morada")+
-    `<a href="https://tienda.cdguadalajara.es/"><span class="ico">${ICONOS.tienda}</span>Tienda del club ↗</a>`+
+    /* v1.50 (Diego): fuera la fila «Tienda del club»; en su sitio,
+       «Oficial del club» abre un pop-up con web, tienda y redes
+       (los mismos destinos de la tarjeta de Inicio, que se queda). */
+    `<button type="button" data-accion="oficial" aria-haspopup="dialog" onclick="abrirOficial()"><span class="ico">${ICONOS.oficial}</span>Oficial del club</button>`+
     botonMenu("ajustes",ICONOS.ajustes,"Ajustes")+
     `<button type="button" class="d-creditos" aria-haspopup="dialog" onclick="abrirCreditos()">Créditos</button>
     <div class="d-pie">Datos del ${D.meta.fechaDatos}</div>`;
@@ -2521,6 +2563,24 @@ function abrirEquipo(grupo){
     SECCIONES.filter(([k])=>claves.includes(k)).map(([k,ico,t])=>
       `<button type="button" data-seccion="${k}" class="${k===actual?"on":""}" onclick="irA('${k}')"><span class="ico">${ico}</span>${t}</button>`).join("")+
     `</div></div>`;
+  $("#popup").classList.add("abierto");
+}
+/* v1.50: pop-up «Oficial del club» desde el menú (sustituye a la
+   fila de la tienda): web oficial, tienda y las 5 redes, con las
+   URLs verificadas de REDES_OFICIALES (las mismas de la tarjeta
+   de Inicio). Cada destino abre el navegador (en la app lo hace
+   el WebViewClient) y cierra pop-up y menú. */
+function abrirOficial(){
+  const fijos=[["Web oficial","https://www.cdguadalajara.es/",ICONOS.oficial],
+    ["Tienda del club","https://tienda.cdguadalajara.es/",ICONOS.tienda]];
+  const opciones=fijos.map(([t,url,ico])=>
+    `<a href="${url}" onclick="cerrarFicha();cerrarMenu()"><span class="ico">${ico}</span>${t}<span class="ext" aria-hidden="true">↗</span></a>`).join("")
+    +REDES_OFICIALES.map(([nombre,url,ico])=>
+    `<a href="${url}" aria-label="${nombre} oficial del C. D. Guadalajara" onclick="cerrarFicha();cerrarMenu()"><span class="ico red">${ico}</span>${nombre}<span class="ext" aria-hidden="true">↗</span></a>`).join("");
+  $("#popup").innerHTML=`<div class="ficha equipo" role="dialog" aria-label="Oficial del club">
+    <div class="ficha-cab"><div><h2>Oficial del club</h2><p>Web, tienda y redes del club</p></div>
+      <button class="cerrar" aria-label="Cerrar" onclick="cerrarFicha()">✕</button></div>
+    <div class="equipo-opciones">${opciones}</div></div>`;
   $("#popup").classList.add("abierto");
 }
 function abrirCreditos(){
