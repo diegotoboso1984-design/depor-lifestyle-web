@@ -1,7 +1,7 @@
 {
   "name": "Depor Lifestyle · Somos el Depor",
   "short_name": "Depor Lifestyle",
-  "description": "App de aficionado no oficial del C. D. Guadalajara: primer equipo y cantera, resultados y clasificación en vivo.",
+  "description": "App de aficionado no oficial del C. D. Guadalajara: primer equipo y cantera, resultados y clasificación en vivo, y la comunidad de la afición.",
   "lang": "es",
   "start_url": "./index.html",
   "scope": "./",

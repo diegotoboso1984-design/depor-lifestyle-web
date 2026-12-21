@@ -1,7 +1,7 @@
 /* Depor Lifestyle · web iPhone: offline tras la primera carga.
    Al publicar una versión nueva, subir CACHE y la app se actualiza
    sola en la siguiente apertura con conexión. */
-const CACHE = "depor-lifestyle-web-v1.58-1";
+const CACHE = "depor-lifestyle-web-v1.60-1";
 const ARCHIVOS = ["./", "index.html", "manifest.webmanifest",
   "intro.mp4", "intro.mp3", "ambiente.mp3",
   "icon-180.png", "icon-192.png", "icon-512.png",
@@ -21,6 +21,11 @@ self.addEventListener("fetch", (e) => {
   const url = new URL(e.request.url);
   // datos.json siempre a red: la app guarda su copia offline.
   if (url.pathname.endsWith("/datos.json")) return;
+  // La Comunidad (Firebase: gstatic, auth y Firestore) siempre a red:
+  // el service worker nunca cachea sus respuestas.
+  if (url.hostname.endsWith("gstatic.com")
+      || url.hostname.endsWith("googleapis.com")
+      || url.hostname.endsWith("firebaseapp.com")) return;
   // Solo la propia app va a caché; futbolme/decapi/etc. siempre a red.
   if (e.request.method !== "GET" || url.origin !== self.location.origin)
     return;
