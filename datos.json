@@ -138,8 +138,8 @@
    },
    {
     "fecha": "2026-12-20",
-    "golesLocal": null,
-    "golesVisitante": null,
+    "golesLocal": 2,
+    "golesVisitante": 1,
     "hora": "16:00",
     "jornada": 16,
     "local": "Guadalajara Promesas",
@@ -310,6 +310,17 @@
   ],
   "clasificacion": [
    {
+    "e": 1,
+    "equipo": "Manchego Ciudad Real",
+    "g": 12,
+    "gc": 11,
+    "gf": 28,
+    "p": 3,
+    "pj": 16,
+    "pos": 1,
+    "pts": 37
+   },
+   {
     "e": 4,
     "equipo": "Toledo",
     "g": 10,
@@ -317,17 +328,6 @@
     "gf": 34,
     "p": 2,
     "pj": 16,
-    "pos": 1,
-    "pts": 34
-   },
-   {
-    "e": 1,
-    "equipo": "Manchego Ciudad Real",
-    "g": 11,
-    "gc": 11,
-    "gf": 27,
-    "p": 3,
-    "pj": 15,
     "pos": 2,
     "pts": 34
    },
@@ -368,10 +368,10 @@
     "e": 5,
     "equipo": "Villarrubia",
     "g": 6,
-    "gc": 18,
+    "gc": 19,
     "gf": 22,
-    "p": 4,
-    "pj": 15,
+    "p": 5,
+    "pj": 16,
     "pos": 6,
     "pts": 23
    },
@@ -387,13 +387,13 @@
     "pts": 22
    },
    {
-    "e": 4,
-    "equipo": "San Clemente",
-    "g": 6,
-    "gc": 22,
-    "gf": 22,
-    "p": 5,
-    "pj": 15,
+    "e": 7,
+    "equipo": "Socuéllamos",
+    "g": 5,
+    "gc": 12,
+    "gf": 16,
+    "p": 4,
+    "pj": 16,
     "pos": 8,
     "pts": 22
    },
@@ -409,14 +409,25 @@
     "pts": 22
    },
    {
+    "e": 4,
+    "equipo": "San Clemente",
+    "g": 6,
+    "gc": 26,
+    "gf": 22,
+    "p": 6,
+    "pj": 16,
+    "pos": 10,
+    "pts": 22
+   },
+   {
     "e": 8,
     "equipo": "Villarrobledo",
     "g": 4,
-    "gc": 13,
-    "gf": 16,
-    "p": 3,
-    "pj": 15,
-    "pos": 10,
+    "gc": 15,
+    "gf": 17,
+    "p": 4,
+    "pj": 16,
+    "pos": 11,
     "pts": 20
    },
    {
@@ -427,19 +438,8 @@
     "gf": 27,
     "p": 6,
     "pj": 16,
-    "pos": 11,
-    "pts": 20
-   },
-   {
-    "e": 7,
-    "equipo": "Socuéllamos",
-    "g": 4,
-    "gc": 12,
-    "gf": 12,
-    "p": 4,
-    "pj": 15,
     "pos": 12,
-    "pts": 19
+    "pts": 20
    },
    {
     "e": 4,
@@ -453,6 +453,17 @@
     "pts": 19
    },
    {
+    "e": 6,
+    "equipo": "Almansa",
+    "g": 4,
+    "gc": 23,
+    "gf": 23,
+    "p": 6,
+    "pj": 16,
+    "pos": 14,
+    "pts": 18
+   },
+   {
     "e": 3,
     "equipo": "Huracán de Balazote",
     "g": 5,
@@ -460,30 +471,19 @@
     "gf": 21,
     "p": 8,
     "pj": 16,
-    "pos": 14,
+    "pos": 15,
     "pts": 18
    },
    {
     "e": 5,
-    "equipo": "Almansa",
-    "g": 4,
-    "gc": 21,
-    "gf": 21,
-    "p": 6,
-    "pj": 15,
-    "pos": 15,
-    "pts": 17
-   },
-   {
-    "e": 4,
     "equipo": "Quintanar del Rey",
     "g": 4,
-    "gc": 27,
-    "gf": 20,
+    "gc": 29,
+    "gf": 22,
     "p": 7,
-    "pj": 15,
+    "pj": 16,
     "pos": 16,
-    "pts": 16
+    "pts": 17
    },
    {
     "e": 1,
@@ -499,13 +499,13 @@
    {
     "e": 3,
     "equipo": "Guadalajara Promesas",
-    "g": 1,
-    "gc": 36,
-    "gf": 14,
+    "g": 2,
+    "gc": 37,
+    "gf": 16,
     "p": 11,
-    "pj": 15,
+    "pj": 16,
     "pos": 18,
-    "pts": 6
+    "pts": 9
    }
   ],
   "equipo": {
@@ -513,14 +513,14 @@
    "competicion": "Tercera Federación · Grupo XVIII",
    "e": 3,
    "estadio": "Fuente de la Niña",
-   "g": 1,
-   "gc": 36,
-   "gf": 14,
+   "g": 2,
+   "gc": 37,
+   "gf": 16,
    "nombre": "Guadalajara Promesas",
    "p": 11,
-   "pj": 15,
+   "pj": 16,
    "posicion": 18,
-   "puntos": 6,
+   "puntos": 9,
    "temporada": "2026/27"
   },
   "fichas": {
@@ -706,7 +706,7 @@
    }
   },
   "jornadaEmbebida": {
-   "actualizado": "datos embebidos · 20 dic 2026",
+   "actualizado": "datos embebidos · 21 dic 2026",
    "partidos": [
     {
      "centro": "1 - 1",
@@ -739,34 +739,34 @@
      "visitante": "Torrijos"
     },
     {
-     "centro": "12:00",
+     "centro": "4 - 0",
      "local": "Socuéllamos",
-     "meta": "dom 20 dic · 12:00",
+     "meta": "dom 20 dic · 12:00 · final",
      "visitante": "San Clemente"
     },
     {
-     "centro": "16:00",
+     "centro": "2 - 1",
      "local": "Guadalajara Promesas",
-     "meta": "dom 20 dic · 16:00",
+     "meta": "dom 20 dic · 16:00 · final",
      "visitante": "Villarrobledo"
     },
     {
-     "centro": "16:30",
+     "centro": "2 - 2",
      "local": "Quintanar del Rey",
-     "meta": "dom 20 dic · 16:30",
+     "meta": "dom 20 dic · 16:30 · final",
      "visitante": "Almansa"
     },
     {
-     "centro": "17:00",
+     "centro": "0 - 1",
      "local": "Villarrubia",
-     "meta": "dom 20 dic · 17:00",
+     "meta": "dom 20 dic · 17:00 · final",
      "visitante": "Manchego Ciudad Real"
     }
    ],
    "titulo": "Jornada 16"
   },
   "meta": {
-   "fechaDatos": "20 de diciembre de 2026",
+   "fechaDatos": "21 de diciembre de 2026",
    "fuentes": [
     {
      "nombre": "BeSoccer · Guadalajara Promesas",
@@ -788,7 +788,7 @@
    "grupo": "Grupo XVIII",
    "jornada": 16,
    "nombrePartidos": "Guadalajara Promesas",
-   "nota": "Clasificación provisional de la jornada 16: el sábado 19 se jugaron 5 partidos y el resto se completa hoy domingo 20 (Guadalajara Promesas–Villarrobledo, 16:00).",
+   "nota": "Clasificación de la jornada 16 ya completa: el Guadalajara Promesas ganó 2-1 al Villarrobledo el domingo 20 y cierra la jornada 18º con 9 puntos.",
    "notaPlantilla": "Plantilla de LaPreferente (30 jugadores); partidos, minutos y tarjetas hasta la jornada 14, goles actualizados a la 15. Sin fotos ni dorsales con fuente fiable: se muestran las iniciales.",
    "notaStats": "Goles del Promesas actualizados a la jornada 15 (Petricevic 6, Manu Román 3, Samuel Rozas 3, Ángel Blanco 1, más un gol en propia meta rival); minutos y tarjetas hasta la 14. Casa/fuera, solo liga.",
    "urlClasificacion": "https://www.lapreferente.com/C26760-7/tercera-federacion-grupo-18/calendario.html",
@@ -1209,7 +1209,7 @@
  },
  "fechaCorta": "21 dic 2026",
  "fechaDatos": "21 de diciembre de 2026",
- "generadoEl": "2026-12-21T20:57:53+00:00",
+ "generadoEl": "2026-12-21T21:32:00+00:00",
  "primer": {
   "calendario": [
    {
@@ -4851,5 +4851,5 @@
   ]
  },
  "schema": 1,
- "versionDatos": 4
+ "versionDatos": 5
 }
