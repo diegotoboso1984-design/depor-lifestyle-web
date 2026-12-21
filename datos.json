@@ -1207,9 +1207,9 @@
    }
   ]
  },
- "fechaCorta": "20 dic 2026",
- "fechaDatos": "20 de diciembre de 2026",
- "generadoEl": "2026-12-21T15:34:42+00:00",
+ "fechaCorta": "21 dic 2026",
+ "fechaDatos": "21 de diciembre de 2026",
+ "generadoEl": "2026-12-21T20:57:53+00:00",
  "primer": {
   "calendario": [
    {
@@ -1524,12 +1524,23 @@
     "e": 5,
     "equipo": "Numancia",
     "g": 9,
-    "gc": 9,
-    "gf": 25,
-    "p": 1,
-    "pj": 15,
+    "gc": 11,
+    "gf": 26,
+    "p": 2,
+    "pj": 16,
     "pos": 1,
     "pts": 32
+   },
+   {
+    "e": 4,
+    "equipo": "Real Valladolid Promesas",
+    "g": 8,
+    "gc": 23,
+    "gf": 32,
+    "p": 4,
+    "pj": 16,
+    "pos": 2,
+    "pts": 28
    },
    {
     "e": 4,
@@ -1539,18 +1550,29 @@
     "gf": 28,
     "p": 4,
     "pj": 16,
-    "pos": 2,
+    "pos": 3,
     "pts": 28
    },
    {
     "e": 4,
-    "equipo": "Real Valladolid Promesas",
-    "g": 7,
-    "gc": 22,
-    "gf": 30,
+    "equipo": "CF Talavera",
+    "g": 8,
+    "gc": 18,
+    "gf": 21,
     "p": 4,
-    "pj": 15,
-    "pos": 3,
+    "pj": 16,
+    "pos": 4,
+    "pts": 28
+   },
+   {
+    "e": 4,
+    "equipo": "Salamanca UDS",
+    "g": 7,
+    "gc": 20,
+    "gf": 25,
+    "p": 5,
+    "pj": 16,
+    "pos": 5,
     "pts": 25
    },
    {
@@ -1561,19 +1583,19 @@
     "gf": 21,
     "p": 5,
     "pj": 16,
-    "pos": 4,
+    "pos": 6,
     "pts": 25
    },
    {
-    "e": 4,
-    "equipo": "CF Talavera",
-    "g": 7,
-    "gc": 18,
-    "gf": 19,
+    "e": 6,
+    "equipo": "Gimnástica Segoviana",
+    "g": 6,
+    "gc": 22,
+    "gf": 27,
     "p": 4,
-    "pj": 15,
-    "pos": 5,
-    "pts": 25
+    "pj": 16,
+    "pos": 7,
+    "pts": 24
    },
    {
     "e": 7,
@@ -1583,62 +1605,51 @@
     "gf": 32,
     "p": 4,
     "pj": 16,
-    "pos": 6,
+    "pos": 8,
+    "pts": 22
+   },
+   {
+    "e": 7,
+    "equipo": "CDA Navalcarnero",
+    "g": 5,
+    "gc": 25,
+    "gf": 28,
+    "p": 4,
+    "pj": 16,
+    "pos": 9,
     "pts": 22
    },
    {
     "e": 4,
     "equipo": "Atlético C",
     "g": 6,
-    "gc": 22,
+    "gc": 25,
     "gf": 24,
-    "p": 5,
-    "pj": 15,
-    "pos": 7,
-    "pts": 22
-   },
-   {
-    "e": 4,
-    "equipo": "Salamanca UDS",
-    "g": 6,
-    "gc": 20,
-    "gf": 22,
-    "p": 5,
-    "pj": 15,
-    "pos": 8,
-    "pts": 22
-   },
-   {
-    "e": 6,
-    "equipo": "Gimnástica Segoviana",
-    "g": 5,
-    "gc": 21,
-    "gf": 25,
-    "p": 4,
-    "pj": 15,
-    "pos": 9,
-    "pts": 21
-   },
-   {
-    "e": 6,
-    "equipo": "CDA Navalcarnero",
-    "g": 5,
-    "gc": 23,
-    "gf": 26,
-    "p": 4,
-    "pj": 15,
+    "p": 6,
+    "pj": 16,
     "pos": 10,
-    "pts": 21
+    "pts": 22
    },
    {
     "e": 4,
     "equipo": "RSD Alcalá",
     "g": 5,
-    "gc": 23,
-    "gf": 24,
-    "p": 6,
-    "pj": 15,
+    "gc": 25,
+    "gf": 25,
+    "p": 7,
+    "pj": 16,
     "pos": 11,
+    "pts": 19
+   },
+   {
+    "e": 7,
+    "equipo": "CD Atlético Paso",
+    "g": 4,
+    "gc": 24,
+    "gf": 24,
+    "p": 5,
+    "pj": 16,
+    "pos": 12,
     "pts": 19
    },
    {
@@ -1649,7 +1660,18 @@
     "gf": 15,
     "p": 5,
     "pj": 16,
-    "pos": 12,
+    "pos": 13,
+    "pts": 17
+   },
+   {
+    "e": 5,
+    "equipo": "Atlético Albacete",
+    "g": 4,
+    "gc": 36,
+    "gf": 19,
+    "p": 7,
+    "pj": 16,
+    "pos": 14,
     "pts": 17
    },
    {
@@ -1660,18 +1682,7 @@
     "gf": 23,
     "p": 8,
     "pj": 16,
-    "pos": 13,
-    "pts": 16
-   },
-   {
-    "e": 7,
-    "equipo": "CD Atlético Paso",
-    "g": 3,
-    "gc": 22,
-    "gf": 20,
-    "p": 5,
-    "pj": 15,
-    "pos": 14,
+    "pos": 15,
     "pts": 16
    },
    {
@@ -1682,17 +1693,6 @@
     "gf": 19,
     "p": 8,
     "pj": 16,
-    "pos": 15,
-    "pts": 16
-   },
-   {
-    "e": 4,
-    "equipo": "Atlético Albacete",
-    "g": 4,
-    "gc": 34,
-    "gf": 17,
-    "p": 7,
-    "pj": 15,
     "pos": 16,
     "pts": 16
    },
@@ -1700,10 +1700,10 @@
     "e": 2,
     "equipo": "Real Ávila",
     "g": 4,
-    "gc": 26,
+    "gc": 28,
     "gf": 14,
-    "p": 9,
-    "pj": 15,
+    "p": 10,
+    "pj": 16,
     "pos": 17,
     "pts": 14
    },
@@ -1711,10 +1711,10 @@
     "e": 7,
     "equipo": "Getafe B",
     "g": 2,
-    "gc": 25,
-    "gf": 19,
-    "p": 6,
-    "pj": 15,
+    "gc": 29,
+    "gf": 21,
+    "p": 7,
+    "pj": 16,
     "pos": 18,
     "pts": 13
    }
@@ -1731,7 +1731,7 @@
    "nombre": "C. D. Guadalajara",
    "p": 4,
    "pj": 16,
-   "posicion": 6,
+   "posicion": 8,
    "puntos": 22,
    "temporada": "2026/27"
   },
@@ -4345,38 +4345,38 @@
       "v": "Atlético Tordesillas"
      },
      {
-      "gl": null,
-      "gv": null,
+      "gl": 2,
+      "gv": 2,
       "l": "CDA Navalcarnero",
       "v": "Atlético Albacete"
      },
      {
-      "gl": null,
-      "gv": null,
+      "gl": 1,
+      "gv": 2,
       "l": "RSD Alcalá",
       "v": "Real Valladolid Promesas"
      },
      {
-      "gl": null,
-      "gv": null,
+      "gl": 4,
+      "gv": 2,
       "l": "CD Atlético Paso",
       "v": "Getafe B"
      },
      {
-      "gl": null,
-      "gv": null,
+      "gl": 0,
+      "gv": 2,
       "l": "Real Ávila",
       "v": "CF Talavera"
      },
      {
-      "gl": null,
-      "gv": null,
+      "gl": 2,
+      "gv": 1,
       "l": "Gimnástica Segoviana",
       "v": "Numancia"
      },
      {
-      "gl": null,
-      "gv": null,
+      "gl": 0,
+      "gv": 3,
       "l": "Atlético C",
       "v": "Salamanca UDS"
      }
@@ -4384,7 +4384,7 @@
    }
   ],
   "jornadaEmbebida": {
-   "actualizado": "datos embebidos · 19 dic 2026",
+   "actualizado": "datos embebidos · 21 dic 2026",
    "partidos": [
     {
      "centro": "1 - 2",
@@ -4405,46 +4405,46 @@
      "visitante": "Atlético Tordesillas"
     },
     {
-     "centro": "12:00",
+     "centro": "2 - 2",
      "local": "CDA Navalcarnero",
-     "meta": "dom 20 dic · 12:00",
+     "meta": "dom 20 dic · 12:00 · final",
      "visitante": "Atlético Albacete"
     },
     {
-     "centro": "12:00",
+     "centro": "1 - 2",
      "local": "RSD Alcalá",
-     "meta": "dom 20 dic · 12:00",
+     "meta": "dom 20 dic · 12:00 · final",
      "visitante": "Real Valladolid Promesas"
     },
     {
-     "centro": "13:00",
+     "centro": "4 - 2",
      "local": "CD Atlético Paso",
-     "meta": "dom 20 dic · 13:00",
+     "meta": "dom 20 dic · 13:00 · final",
      "visitante": "Getafe B"
     },
     {
-     "centro": "17:00",
+     "centro": "0 - 2",
      "local": "Real Ávila",
-     "meta": "dom 20 dic · 17:00",
+     "meta": "dom 20 dic · 17:00 · final",
      "visitante": "CF Talavera"
     },
     {
-     "centro": "17:00",
+     "centro": "2 - 1",
      "local": "Gimnástica Segoviana",
-     "meta": "dom 20 dic · 17:00",
+     "meta": "dom 20 dic · 17:00 · final",
      "visitante": "Numancia"
     },
     {
-     "centro": "18:00",
+     "centro": "0 - 3",
      "local": "Atlético C",
-     "meta": "dom 20 dic · 18:00",
+     "meta": "dom 20 dic · 18:00 · final",
      "visitante": "Salamanca UDS"
     }
    ],
    "titulo": "Jornada 16"
   },
   "meta": {
-   "fechaDatos": "19 de diciembre de 2026",
+   "fechaDatos": "21 de diciembre de 2026",
    "fuentes": [
     {
      "nombre": "BeSoccer · C. D. Guadalajara",
@@ -4462,7 +4462,7 @@
    "grupo": "Grupo V",
    "jornada": 16,
    "nombrePartidos": "CD Guadalajara",
-   "nota": "Clasificación provisional de la jornada 16: el Guadalajara ya ha jugado su partido (victoria en San Sebastián de los Reyes) y el resto de la jornada se completa el domingo 20.",
+   "nota": "Clasificación de la jornada 16 ya completa: el Guadalajara ganó 1-2 en San Sebastián de los Reyes el sábado 19 y, cerrada la jornada el domingo 20, queda 8º con 22 puntos.",
    "urlClasificacion": "https://es.besoccer.com/competicion/clasificacion/segunda_division_rfef/grupo5",
    "urlJornada": "https://futbolme.com/resultados-directo/torneo/segunda-federacion-grupo-5/3061/",
    "versionDatos": 1
@@ -4851,5 +4851,5 @@
   ]
  },
  "schema": 1,
- "versionDatos": 3
+ "versionDatos": 4
 }
