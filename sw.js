@@ -1,7 +1,7 @@
 /* Depor Lifestyle · web iPhone: offline tras la primera carga.
    Al publicar una versión nueva, subir CACHE y la app se actualiza
    sola en la siguiente apertura con conexión. */
-const CACHE = "depor-lifestyle-web-v1.61-1";
+const CACHE = "depor-lifestyle-web-v1.62-1";
 const ARCHIVOS = ["./", "index.html", "manifest.webmanifest",
   "intro.mp4", "intro.mp3", "ambiente.mp3",
   "icon-180.png", "icon-192.png", "icon-512.png",

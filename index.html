@@ -542,8 +542,19 @@ html:not(.claro) .ficha.pizarra .ficha-cuerpo .nota{color:var(--suave)}
 .com-post-cab .com-ava .cara{font-size:16px}
 .com-post-cab .com-pena-logo{width:21px;height:21px;font-size:8.5px}
 .com-post-txt{font-size:15px;line-height:1.45;margin-top:9px;color:var(--card-texto);white-space:pre-wrap;word-break:break-word}
-.com-acciones{display:flex;gap:10px;margin-top:9px}
-.com-acciones button{font-size:12.5px;font-weight:800;color:var(--morado2);background:none;border:1.5px solid rgba(91,46,166,.35);border-radius:999px;padding:6px 12px;font-family:inherit;cursor:pointer}
+/* v1.62 (desde TESTEO-13): flex-wrap SIEMPRE: con perfil
+   dueño/admin un post ajeno lleva CINCO botones (Responder,
+   Mensaje directo, Denunciar, Borrar, Bloquear) que en una sola
+   fila no caben ni a 390 px (medido: 455 px de fila en 315 de
+   contenedor; la sección entera se iba a 471 px y la vista se
+   desplazaba, con Bloquear cortado en el borde — captura de
+   Diego en la oficial v1.61, 2026-12-21 23:50). Ahora la fila
+   salta a dos líneas y ningún botón se corta ni empuja la
+   página; con tres botones (usuario normal y moderador) queda
+   en una línea como antes. Vale igual para las filas de
+   Denuncias del panel. */
+.com-acciones{display:flex;flex-wrap:wrap;gap:8px;margin-top:9px}
+.com-acciones button{font-size:12.5px;font-weight:800;color:var(--morado2);background:none;border:1.5px solid rgba(91,46,166,.35);border-radius:999px;padding:6px 12px;font-family:inherit;cursor:pointer;white-space:nowrap}
 .com-acciones button.peligro{color:#a33;border-color:rgba(170,51,51,.4)}
 .com-tuit{margin-top:10px;background:#15202b;border-radius:14px;padding:12px 13px;color:#e7e9ea}
 .com-tuit .x-cab{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:800;color:#8b98a5;text-transform:uppercase;letter-spacing:.8px}
@@ -736,7 +747,7 @@ html:not(.claro) .ficha.pizarra .ficha-cuerpo .nota{color:var(--suave)}
    primera carga. */
 (function(){
 "use strict";
-var VERSION_WEB="1.61 · web iPhone";
+var VERSION_WEB="1.62 · web iPhone";
 function lsGet(k){ try{ return localStorage.getItem(k); }catch(e){ return null; } }
 function lsSet(k,v){ try{ localStorage.setItem(k,v); }catch(e){} }
 function lsDel(k){ try{ localStorage.removeItem(k); }catch(e){} }
@@ -1182,7 +1193,7 @@ window.AndroidActualizacion={
   buscar:function(){
     if(window.__actualizacion)
       window.__actualizacion(JSON.stringify(
-        {estado:"actualizada",versionName:"1.61"}));
+        {estado:"actualizada",versionName:"1.62"}));
   },
   descargar:function(){ location.reload(); }
 };
@@ -2799,6 +2810,16 @@ function alternarAvisoPartido(tipo){
   pintarInterruptor(tipo,!!(e.permiso&&!e.avisos[tipo]));
   setTimeout(()=>{ if(actual==="ajustes") repintarInterruptoresNotif(); },400);
 }
+/* v1.62 (desde TESTEO-13): interruptor del aviso de directo de
+   La Pizarra Morada como notificación de Android fuera de la
+   app. Va por el mismo puente (AndroidNotif.setAviso con tipo
+   «pizarra») y se repinta en el sitio como los demás. */
+function alternarAvisoPizarra(){
+  const e=estadoNotifPartido(); if(!e) return;
+  try{ if(window.AndroidNotif&&AndroidNotif.setAviso) AndroidNotif.setAviso("pizarra",!e.pizarraDirecto); }catch(err){}
+  pintarInterruptor("pizarra",!!(e.permiso&&!e.pizarraDirecto));
+  setTimeout(()=>{ if(actual==="ajustes") repintarInterruptoresNotif(); },400);
+}
 /* v1.53: iconos monocromáticos de las filas-interruptor de Ajustes
    (trazo en currentColor, como los del menú lateral). */
 const ICONO_INTERRUPTOR={
@@ -2807,6 +2828,7 @@ const ICONO_INTERRUPTOR={
   inicio:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 8.4l2.5 1.8-1 3h-3l-1-3z" fill="currentColor" stroke="none"/><path d="M12 3.5v4.9M19.2 8.3l-4.7 1.9M16.9 18.4l-3.4-5.2M7.1 18.4l3.4-5.2M4.8 8.3l4.7 1.9"/></svg>',
   goles:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20.5v-14L12 3.8l8 2.7v14"/><path d="M4 10.4h16M4 15h16M8.3 5.4v15.1M15.7 5.4v15.1"/></svg>',
   final:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 21.5v-18"/><path d="M6 4.2c2.2-1.2 3.8 1 6.2.3 1.6-.5 3-.4 4 .2v5.6c-1-.6-2.4-.7-4-.2-2.4.7-4-1.5-6.2-.3z"/></svg>',
+  pizarra:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="1.9" fill="currentColor" stroke="none"/><path d="M8.9 8.9a4.4 4.4 0 0 0 0 6.2M15.1 8.9a4.4 4.4 0 0 1 0 6.2M6.3 6.3a8.1 8.1 0 0 0 0 11.4M17.7 6.3a8.1 8.1 0 0 1 0 11.4"/></svg>',
   altavozOn:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 9.2v5.6h3.8L12.6 19V5L7.3 9.2H3.5z" fill="currentColor" stroke="none"/><path d="M15.4 9.3a4 4 0 0 1 0 5.4M17.9 6.8a7.4 7.4 0 0 1 0 10.4"/></svg>',
   altavozOff:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 9.2v5.6h3.8L12.6 19V5L7.3 9.2H3.5z" fill="currentColor" stroke="none"/><path d="M15.6 9.6l5 4.8M20.6 9.6l-5 4.8"/></svg>'
 };
@@ -2850,6 +2872,7 @@ function repintarInterruptoresNotif(){
   pintarInterruptor("bloqueo",!!(e.activada&&e.permiso));
   ["previo","inicio","goles","final"].forEach(t=>
     pintarInterruptor(t,!!(e.permiso&&e.avisos&&e.avisos[t])));
+  pintarInterruptor("pizarra",!!(e.permiso&&e.pizarraDirecto));
   if(e.permiso){ const n=document.getElementById("nota-permiso-notif");
     if(n) n.style.display="none"; }
 }
@@ -2873,6 +2896,11 @@ function tarjetaNotifPartido(){
       ${filaAviso("goles",ICONO_INTERRUPTOR.goles,"Goles","")}
       ${filaAviso("final",ICONO_INTERRUPTOR.final,"Final del partido","")}
     </div>
+    <p class="nota" style="margin:14px 0 8px">La Pizarra Morada en directo (también fuera de la app):</p>
+    <div class="filas-interruptor">
+      ${filaInterruptor("pizarra",ICONO_INTERRUPTOR.pizarra,"Aviso de directo de La Pizarra","Notificación los lunes por la noche si emiten en Twitch",e.permiso&&e.pizarraDirecto,`alternarAvisoPizarra()`)}
+    </div>
+    <p class="nota" style="margin:10px 0 0">Los lunes hacia las 22:00 la app comprueba sola si La Pizarra Morada está en directo y te avisa con una notificación, una sola vez por directo (si el aviso ya saltó dentro de la app, no se repite fuera, ni al revés). Android puede retrasar unos minutos la comprobación en segundo plano por el ahorro de batería.</p>
     ${!e.permiso?`<p class="nota" id="nota-permiso-notif" style="margin:10px 0 0">Falta el permiso de notificaciones de Android: se pide al activar la opción o al empezar el primer partido con la app abierta. Si lo deniegas, estas opciones quedan desactivadas y no se vuelve a pedir.</p>`:""}
   </div>`;
 }
@@ -2902,7 +2930,7 @@ const AYUDA_COMUN=[
   ["Inicio","La portada: último y próximo partido del Depor y lo que viene. Si hoy juega el Depor, su tarjeta sube arriba del todo con la previa (modo día de partido). Junto al rival, el botón ℹ️ enseña su posición, sus puntos y el resultado de la ida si el partido es la vuelta."],
   ["● En vivo / Última jornada","Mientras se juega la jornada: resultados y clasificación provisional en directo, con refresco automático cada minuto. El resto del tiempo: el resumen de la última jornada jugada."],
   ["Primer equipo y Cantera","En el menú, cada equipo abre sus cinco opciones: Plantilla (con la ficha ℹ️ de cada jugador), Stats, Clasificación (con la gráfica de la temporada del primer equipo), Calendario (con su póster descargable) y Jornada, con selector para ver cualquier jornada de la temporada."],
-  ["La Pizarra Morada","El programa de la afición: su último episodio en YouTube y, cuando emiten en directo en Twitch (los lunes a las 22:00), un aviso dentro de la app para verlo."],
+  ["La Pizarra Morada","El programa de la afición: su último episodio en YouTube y, cuando emiten en directo en Twitch (los lunes a las 22:00), un aviso dentro de la app para verlo; en Android, también una notificación fuera de la app si activas «Aviso de directo de La Pizarra» en los ajustes de notificaciones."],
   ["CMM Play","En el próximo partido del primer equipo: «Ver en CMM Play» abre la emisión si ese día la hay; si no consta, la app te dice «SIN EMISIÓN» sin inventarla. Y «Ver resumen» abre el resumen oficial del último partido cuando existe."],
   ["Comunidad","La sección de la afición, solo para registrados: crea tu perfil con tu nick y tu peña y participa en el Muro (mensajes y tuits de X; lo publicado se borra solo a los 30 días), Viajes (marca «VIAJO» en los partidos de fuera y contacta por mensaje privado) y la Porra (un resultado por partido, editable hasta 1 h antes, con ranking de puntos). También tienes mensajes privados y las normas de la comunidad dentro de la sección."],
   ["Oficial del club","La web oficial del C. D. Guadalajara, su tienda y sus redes, en un solo sitio."],
@@ -3034,12 +3062,27 @@ function identidadDirecto(){
   return dia+"|"+(pizarraDirecto.titulo||"");
 }
 function directoYaAvisado(){
-  try{ return localStorage.getItem(DIRECTO_AVISADO_CLAVE)===identidadDirecto(); }
-  catch(e){ return avisoDirectoMostrado; }
+  const id=identidadDirecto();
+  try{ if(localStorage.getItem(DIRECTO_AVISADO_CLAVE)===id) return true; }
+  catch(e){ if(avisoDirectoMostrado) return true; }
+  /* v1.62 (desde TESTEO-13): la identidad también vive en el
+     nativo, compartida con la notificación de Android del
+     directo (AvisoPizarra vía AndroidPizarra.directoAvisado):
+     si la notificación ya avisó de este directo fuera de la
+     app, el pop-up no se repite. */
+  try{ if(window.AndroidPizarra&&AndroidPizarra.directoAvisado
+      &&AndroidPizarra.directoAvisado()===id) return true; }catch(e){}
+  return false;
 }
 function guardarDirectoAvisado(){
-  try{ localStorage.setItem(DIRECTO_AVISADO_CLAVE,identidadDirecto()); }
+  const id=identidadDirecto();
+  try{ localStorage.setItem(DIRECTO_AVISADO_CLAVE,id); }
   catch(e){}
+  /* v1.62 (desde TESTEO-13): y en el nativo, para que la
+     comprobación en segundo plano sepa que este directo ya se
+     avisó dentro de la app y no lo notifique otra vez fuera. */
+  try{ if(window.AndroidPizarra&&AndroidPizarra.directoAvisadoGuardar)
+    AndroidPizarra.directoAvisadoGuardar(id); }catch(e){}
 }
 let directoUltimaComprobacion=0,directoComprobando=false;
 function comprobarDirectoPizarra(forzar){
@@ -5523,7 +5566,11 @@ function comComunicarHtml() {
       <p class="nota" style="margin:0 0 8px">Un mensaje privado tuyo a cada usuario registrado (${nDest} ahora mismo). Les llegará a su bandeja como conversación contigo.</p>
       <textarea id="com-difusion-texto" maxlength="500" rows="3" placeholder="Mensaje para todos los registrados…"></textarea>
       <button class="com-boton" onclick="comPedirDifusion()">Enviar mensaje a todos</button>
-    </div>`;
+    </div>
+    ${comEsDueno() ? `<div class="com-campo" style="margin-top:22px"><label>Vaciar el Muro (solo el dueño)</label>
+      <p class="nota" style="margin:0 0 8px">Borra TODAS las publicaciones del Muro —textos y tuits compartidos— y lo deja limpio, solo con el anuncio fijado. Pensado para el lanzamiento al público. No se toca nada más: el anuncio, los usuarios, los viajes, las porras, los mensajes y las denuncias se quedan. <b>No se puede deshacer.</b></p>
+      <button class="com-boton peligro" onclick="comPedirVaciarMuro()">Vaciar el Muro</button>
+    </div>` : ""}`;
 }
 async function comFijarAnuncio() {
   if (!comEsAdminPleno()) return;
@@ -5582,6 +5629,69 @@ async function comDifundir() {
       }
     }
     comAvisoAdmin("Mensaje enviado a " + dest.length + " usuarios");
+    comRepintarAdmin();
+  } catch (e) { comFalloRed(); }
+}
+/* Vaciar el Muro (v1.62, desde TESTEO-13; herramienta pedida por
+   Diego para el lanzamiento público de la v1.62): SOLO el dueño
+   —ni los admins nombrados ven el botón—, con doble confirmación
+   como el borrado de cuenta. Borra en lotes TODOS los documentos
+   de la colección «muro» y nada más: el anuncio (config/anuncio)
+   se queda, y también usuarios, viajes, porras, mensajes y
+   denuncias. Los ids salen de lo cargado en la app (muroTodos)
+   unido a una consulta directa a la colección, por si hubiera
+   publicaciones no cargadas. El vaciado real se hará al lanzar
+   la v1.62; aquí queda la herramienta probada. */
+function comPedirVaciarMuro() {
+  if (!comEsDueno()) return;
+  const n = Object.keys(comUi.muroTodos).length;
+  $("#popup").innerHTML = `<div class="ficha">
+    <div class="ficha-cab"><div><h2>Vaciar el Muro</h2><p>Administración · Comunidad</p></div>
+      <button class="cerrar" aria-label="Cerrar" onclick="cerrarFicha()">&#10005;</button></div>
+    <div class="ficha-cuerpo">
+      <p class="nota" style="margin:0">Vas a borrar <b>TODAS las publicaciones del Muro</b> (${n} ahora mismo): los textos y tuits compartidos por todos los usuarios. El Muro quedará limpio, solo con el anuncio fijado. No se toca nada más: el anuncio, los usuarios, los viajes, las porras, los mensajes y las denuncias se quedan.</p>
+      <a class="boton" href="#" onclick="comPedirVaciarMuro2();return false">Continuar</a>
+      <button class="com-cambiar" onclick="cerrarFicha()">Cancelar</button>
+    </div></div>`;
+  $("#popup").classList.add("abierto");
+}
+function comPedirVaciarMuro2() {
+  if (!comEsDueno()) return;
+  $("#popup").innerHTML = `<div class="ficha">
+    <div class="ficha-cab"><div><h2>Confirmar vaciado</h2><p>Administración · Comunidad</p></div>
+      <button class="cerrar" aria-label="Cerrar" onclick="cerrarFicha()">&#10005;</button></div>
+    <div class="ficha-cuerpo">
+      <p class="nota" style="margin:0">Vas a vaciar <b>DEFINITIVAMENTE</b> el Muro. Es irreversible: <b>no se puede deshacer</b>.</p>
+      <a class="boton" href="#" onclick="comVaciarMuro();return false">Vaciar el Muro definitivamente</a>
+      <button class="com-cambiar" onclick="cerrarFicha()">Cancelar</button>
+    </div></div>`;
+  $("#popup").classList.add("abierto");
+}
+async function comVaciarMuro() {
+  cerrarFicha();
+  if (!comEsDueno()) { comAvisoAdmin("Solo el dueño puede vaciar el Muro."); return; }
+  const fb = await comInitFb(); if (!fb) { comFalloRed(); return; }
+  try {
+    const ids = new Set(Object.values(comUi.muroTodos).map(p => p.id));
+    try {
+      const snap = await fb.fs.getDocs(fb.fs.collection(fb.db, "muro"));
+      snap.forEach(d => ids.add(d.id));
+    } catch (e) { /* sin consulta directa: se borra lo cargado */ }
+    const lista = [...ids].filter(Boolean);
+    for (let i = 0; i < lista.length; i += 450) {
+      const trozo = lista.slice(i, i + 450);
+      if (typeof fb.fs.writeBatch === "function") {
+        const lote = fb.fs.writeBatch(fb.db);
+        trozo.forEach(id => lote.delete(fb.fs.doc(fb.db, "muro", id)));
+        await lote.commit();
+      } else {
+        await Promise.all(trozo.map(id =>
+          fb.fs.deleteDoc(fb.fs.doc(fb.db, "muro", id))));
+      }
+    }
+    comAvisoAdmin(lista.length
+      ? `Muro vaciado: ${lista.length} publicaciones borradas. El anuncio se queda.`
+      : "El Muro ya estaba vacío.");
     comRepintarAdmin();
   } catch (e) { comFalloRed(); }
 }
