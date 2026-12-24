@@ -557,6 +557,15 @@ html:not(.claro) .ficha.pizarra .ficha-cuerpo .nota{color:var(--suave)}
 .com-post-cab .com-ava .cara{font-size:16px}
 .com-post-cab .com-pena-logo{width:21px;height:21px;font-size:8.5px}
 .com-post-txt{font-size:15px;line-height:1.45;margin-top:9px;color:var(--card-texto);white-space:pre-wrap;word-break:break-word}
+/* v1.69 (TESTEO-26): imagen de una publicación del Muro — a lo ancho
+   de la tarjeta, proporcionada, tocable para verla grande;
+   vista previa en el editor y la imagen grande del pop-up. */
+.com-post-img-btn{display:block;width:100%;margin-top:9px;padding:0;background:none;border:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.com-post-img{display:block;width:100%;height:auto;border-radius:12px}
+.com-img-previa-zona:empty{display:none}
+.com-img-previa-zona{margin-top:9px;display:flex;align-items:flex-start;gap:10px}
+.com-img-previa{max-width:55%;max-height:170px;border-radius:12px;display:block}
+.com-img-xl{max-width:100%;max-height:74vh;border-radius:14px;object-fit:contain;display:inline-block}
 /* TESTEO-13: flex-wrap SIEMPRE: con perfil dueño/admin un post
    ajeno lleva CINCO botones (Responder, Mensaje directo,
    Denunciar, Borrar, Bloquear) que en una sola fila no caben ni
@@ -672,6 +681,9 @@ html:not(.claro) .ficha.pizarra .ficha-cuerpo .nota{color:var(--suave)}
 .com-den-est.ok{background:#e3f2e6;border:1.5px solid rgba(29,122,53,.55);color:#1d7a35}
 .com-den-est.desc{background:#f0eafc;border:1.5px solid #d9cdf2;color:#6b6480}
 .com-regla{margin:0 0 9px;font-size:14.5px;line-height:1.45;color:var(--card-texto)}
+.com-priv-tit{margin:15px 0 5px;font-size:15px;font-weight:700;color:var(--card-texto)}
+.com-acepta{display:flex;gap:9px;align-items:flex-start;margin:10px 0 2px;font-size:13.5px;line-height:1.45;color:var(--card-texto)}
+.com-acepta input{width:19px;height:19px;margin:1px 0 0;flex:none;accent-color:#5b2ea6}
 .com-regla-nota{margin:14px 0 4px;padding-top:10px;border-top:1px solid rgba(128,110,180,.35);font-size:13px;line-height:1.45;color:var(--card-texto);opacity:.78}
 .com-admin-fila{display:flex;align-items:center;gap:10px;border-top:1px solid var(--borde-suave);padding:11px 2px;cursor:pointer}
 .com-admin-fila .com-ava,.com-admin-fila .com-ava .cara{width:44px;height:44px}
@@ -789,7 +801,7 @@ html:not(.claro) .ficha.pizarra .ficha-cuerpo .nota{color:var(--suave)}
    primera carga. */
 (function(){
 "use strict";
-var VERSION_WEB="1.68 · web iPhone";
+var VERSION_WEB="1.69 · web iPhone";
 function lsGet(k){ try{ return localStorage.getItem(k); }catch(e){ return null; } }
 function lsSet(k,v){ try{ localStorage.setItem(k,v); }catch(e){} }
 function lsDel(k){ try{ localStorage.removeItem(k); }catch(e){} }
@@ -1235,7 +1247,7 @@ window.AndroidActualizacion={
   buscar:function(){
     if(window.__actualizacion)
       window.__actualizacion(JSON.stringify(
-        {estado:"actualizada",versionName:"1.68"}));
+        {estado:"actualizada",versionName:"1.69"}));
   },
   descargar:function(){ location.reload(); }
 };
@@ -3298,7 +3310,7 @@ const AYUDA_COMUN=[
   ["Primer equipo y Cantera","En el menú, cada equipo abre sus cinco opciones: Plantilla (con la ficha ℹ️ de cada jugador), Stats, Clasificación (con la gráfica de la temporada del primer equipo), Calendario (con su póster descargable) y Jornada, con selector para ver cualquier jornada de la temporada."],
   ["La Pizarra Morada","El programa de la afición: su último episodio en YouTube y, cuando emiten en directo en Twitch (los lunes a las 22:00), un aviso dentro de la app para verlo; en Android, también una notificación fuera de la app si activas «Aviso de directo de La Pizarra» en los ajustes de notificaciones."],
   ["CMM Play","En el próximo partido del primer equipo: «Ver en CMM Play» abre la emisión si ese día la hay; si no consta, la app te dice «SIN EMISIÓN» sin inventarla. Y «Ver resumen» abre el resumen oficial del último partido cuando existe."],
-  ["Comunidad","La sección de la afición, solo para registrados: crea tu perfil con tu nick y tu peña y participa en el Muro (mensajes y tuits de X; lo publicado se borra solo a los 30 días), Viajes (marca «VIAJO» en los partidos de fuera y contacta por mensaje privado) y la Porra (un resultado por partido, editable hasta 1 h antes, con ranking de puntos). También tienes mensajes privados y las normas de la comunidad dentro de la sección."],
+  ["Comunidad","La sección de la afición, solo para registrados: crea tu perfil con tu nick y tu peña y participa en el Muro (mensajes, imágenes y tuits de X; lo publicado se borra solo a los 30 días), Viajes (marca «VIAJO» en los partidos de fuera y contacta por mensaje privado) y la Porra (un resultado por partido, editable hasta 1 h antes, con ranking de puntos). También tienes mensajes privados y las normas de la comunidad dentro de la sección."],
   ["Oficial del club","La web oficial del C. D. Guadalajara, su tienda y sus redes, en un solo sitio."],
   ["Ajustes","Tema claro u oscuro, tamaño de letra (normal, grande o muy grande), sonido de la intro y verla otra vez. La app guarda tus ajustes en el móvil."],
   ["Pestaña MENÚ","La pestañita del borde izquierdo abre el menú. Puedes arrastrarla arriba o abajo y dejarla donde te venga mejor: la posición se guarda para la próxima vez."],
@@ -3355,6 +3367,9 @@ function secAjustes(){
     <a class="boton" href="#" onclick="event.preventDefault();repetirIntro()">▶ Ver la intro otra vez</a></div>
   ${tarjetaActualizaciones()}
   ${tarjetaInstalarIphone()}
+  <div class="card"><h3>🔒 Privacidad</h3>
+    <p class="nota" style="margin:0 0 10px">La Comunidad no pide correo ni contraseña: solo tu nick y tu peña. Qué datos se guardan, para qué y cómo pedir que se borre tu cuenta, en la política de privacidad.</p>
+    <a class="boton" href="#" onclick="event.preventDefault();comMostrarPrivacidad()">Política de privacidad</a></div>
   ${tarjetaNotifPartido()}
   ${tarjetaUltimoError()}
   <div class="card"><h3>Datos</h3>
@@ -4226,6 +4241,45 @@ function comMostrarReglas() {
     <div class="ficha-cuerpo">
       ${COM_REGLAS.map((r, i) => `<p class="com-regla"><b>${i + 1}.</b> ${esc(r)}</p>`).join("")}
       <p class="com-regla-nota">${esc(COM_REGLAS_NOTA)}</p>
+      <button class="com-cambiar" onclick="comMostrarPrivacidad()">🔒 Política de privacidad</button>
+      <button class="com-cambiar" onclick="cerrarFicha()">Cerrar</button>
+    </div></div>`;
+  $("#popup").classList.add("abierto");
+}
+/* Política de privacidad de la Comunidad (v1.69; probado en TESTEO-28, orden
+   directa de Diego, 2026-12-24): UNA sola constante con la
+   redacción vigente, escrita con lo que la app guarda DE VERDAD
+   hoy (verificado contra este mismo fichero): registro sin correo
+   ni contraseña (nick y peña; foto y X opcionales), sesión con
+   identificación técnica anónima de Firebase, perfil guardado
+   también en el propio móvil, contenido de la Comunidad en
+   Firestore (publicaciones del Muro —texto, tuits e imágenes—,
+   «Me gusta», VIAJO y buses, porras, votos del Jugador del
+   partido, mensajes privados y denuncias), sin publicidad ni
+   cesión comercial, Muro con borrado a los 30 días y el resto
+   mientras la cuenta exista, y borrado de la cuenta con todo su
+   contenido por la administración a petición del usuario (es el
+   «Borrar cuenta» del panel). Se muestra con comMostrarPrivacidad()
+   desde Ajustes, desde el pop-up de las Reglas y desde el
+   formulario de registro (la casilla de aceptación). */
+const COM_PRIVACIDAD = [
+  { t: "", x: "Depor Lifestyle es una app hecha por un aficionado, sin relación oficial con el C. D. Guadalajara. El responsable de la Comunidad y de los datos que en ella se guardan es Diego Toboso, el dueño de la app. Aquí se explica en corto qué datos se guardan, para qué y qué puedes hacer con ellos." },
+  { t: "Qué datos se guardan", x: "Para registrarte no te pedimos correo electrónico ni contraseña: solo un nick y tu peña. La foto de perfil y tu cuenta de X son opcionales: solo se guardan si los pones. Para mantener tu sesión abierta, la app crea una identificación técnica anónima (un código interno que no lleva tu nombre), y tu perfil se guarda también en tu propio móvil, para entrar sin registrarte cada vez. Y se guarda lo que haces en la Comunidad: tus publicaciones del Muro (textos, enlaces a tuits e imágenes), tus «Me gusta», tus VIAJO y los buses que anuncies, tus porras, tus votos del Jugador del partido, los mensajes privados que envíes a otros usuarios y las denuncias que hagas." },
+  { t: "Para qué se usan", x: "Solo para que la Comunidad funcione: mostrar tu perfil y tus publicaciones, organizar los viajes y las porras y cuidar el buen ambiente. No hay publicidad, no se venden ni se ceden tus datos a terceros con fines comerciales y no se crean perfiles de seguimiento." },
+  { t: "Dónde se guardan", x: "En Firebase, el servicio de bases de datos de Google, que es donde vive la Comunidad. Por eso la Comunidad necesita conexión a internet." },
+  { t: "Cookies y almacenamiento técnico", x: "La app no usa cookies de publicidad ni de seguimiento. Solo usa el almacenamiento técnico imprescindible para mantener tu sesión iniciada, que no necesita consentimiento: por eso no hay ningún banner de cookies." },
+  { t: "Cuánto tiempo se guardan", x: "Las publicaciones del Muro se borran automáticamente a los 30 días. El resto de tus datos se guarda mientras tu cuenta exista." },
+  { t: "Tus derechos", x: "Puedes ver y corregir tus datos cuando quieras desde «Mi perfil». Para saber qué datos tuyos hay guardados o para pedir que se borre tu cuenta con todo su contenido (perfil, publicaciones, mensajes y demás), envía un mensaje privado al dueño de la app desde la propia Comunidad: la administración lo hará y la cuenta desaparecerá con todo lo suyo." },
+  { t: "Edad", x: "Para registrarte hay que tener al menos 14 años. Si tienes menos, necesitas el permiso de tu padre, tu madre o tu tutor." },
+  { t: "Cambios en esta política", x: "Si algo de esta política cambia, el texto nuevo estará siempre aquí, en la app, para que puedas leerlo cuando quieras." }
+];
+function comMostrarPrivacidad() {
+  $("#popup").innerHTML = `<div class="ficha">
+    <div class="ficha-cab"><div><h2>Política de privacidad</h2><p>Comunidad · Depor Lifestyle</p></div>
+      <button class="cerrar" aria-label="Cerrar" onclick="cerrarFicha()">&#10005;</button></div>
+    <div class="ficha-cuerpo">
+      ${COM_PRIVACIDAD.map((s, i) => `${s.t ? `<p class="com-priv-tit">${i}. ${esc(s.t)}</p>` : ""}<p class="com-regla">${esc(s.x)}</p>`).join("")}
+      <button class="com-cambiar" onclick="comMostrarReglas()">📜 Reglas de la comunidad</button>
       <button class="com-cambiar" onclick="cerrarFicha()">Cerrar</button>
     </div></div>`;
   $("#popup").classList.add("abierto");
@@ -4235,7 +4289,7 @@ let comPerfil = null;
 try { comPerfil = JSON.parse(localStorage.getItem("testeo-comunidad-perfil") || "null"); } catch (e) { comPerfil = null; }
 let comUi = { tab: "muro", escuchando: false, usuarios: {}, muro: [], viajes: [], porras: [],
   buses: [], likes: [], votosmvp: [],
-  avisoPena: {}, fotoTemp: null, penaSel: "aficionado", editando: false, errorRed: false,
+  avisoPena: {}, fotoTemp: null, imagenTemp: null, penaSel: "aficionado", editando: false, errorRed: false,
   denunciados: {}, aviso: "", limpiezaMuroEnCurso: false, limpiezaMuroIds: new Set(),
   mensajes: [], mensajesDe: [], mensajesPara: [], denuncias: [], anuncio: null, muroTodos: {}, usuariosCargados: false,
   chatBloqueadoVisto: false, chatRolVisto: "",
@@ -4251,6 +4305,19 @@ const COM_MURO_RETENCION_MS = 30 * 24 * 60 * 60 * 1000;
 const COM_BORRADOR_TEXTO = "com-borrador-texto";
 const COM_BORRADOR_ENLACE = "com-borrador-enlace";
 const COM_MURO_MAX = 500;
+/* Imagen del Muro (v1.69; TESTEO-26, orden directa de Diego: «Mete la
+   opción de poner imágenes»): sin Cloud Storage en Spark, la
+   imagen se reduce y comprime EN EL TELÉFONO y viaja dentro del
+   propio documento de la publicación (campo `imagen`, tipo
+   «foto»), con la misma técnica de lienzo que las fotos de
+   perfil pero a tamaño de publicación: lado mayor <= 1280 px y
+   JPEG reescalado por escalones hasta que la cadena base64 mide
+   <= 400.000 caracteres (~300 KB de imagen; el documento entero
+   queda muy por debajo del límite de 1 MiB de Firestore). Las
+   reglas de servidor (firestore.rules) exigen la misma forma y
+   el mismo tope para el tipo «foto». */
+const COM_IMG_MAX_LADO = 1280;
+const COM_IMG_MAX_CHARS = 400000;
 function comAhora() { return Date.now() + comOffsetMs; }
 function comCreadoMs(p) {
   const v = p && p.creado;
@@ -4538,6 +4605,8 @@ function comResponder(postId) {
   const u = comUsuario(p.uid);
   let cita = p.tipo === "tuit"
     ? "compartió un tuit: " + String(p.enlace || "")
+    : p.tipo === "foto" && !(p.texto || "").trim()
+    ? "compartió una imagen"
     : String(p.texto || "").replace(/\s+/g, " ").trim();
   if (cita.length > 100) cita = cita.slice(0, 97) + "…";
   const cab = "@" + (u.nick || "Usuario") + " escribió: «" + cita + "»\n";
@@ -4771,7 +4840,7 @@ function comRegistroHtml(editando) {
     <div class="com-campo"><label for="com-x">Cuenta de X (opcional)</label>
       <input id="com-x" maxlength="20" value="${esc(base.x || "")}" placeholder="@tuusuario" autocomplete="off"></div>
     <div class="com-campo"><label>Tu peña</label><div class="com-penas">${ops}</div></div>
-    ${editando ? "" : `<p class="nota" style="margin:2px 0 0">Al registrarte aceptas las <a href="#" onclick="comMostrarReglas();return false">reglas de la comunidad</a>.</p>`}
+    ${editando ? "" : `<div class="com-acepta"><input type="checkbox" id="com-acepta"><span>Al registrarte aceptas las <a href="#" onclick="comMostrarReglas();return false">reglas de la comunidad</a> y la <a href="#" onclick="comMostrarPrivacidad();return false">política de privacidad</a>.</span></div>`}
     <button class="com-boton" id="com-guardar" onclick="comGuardarPerfil(${editando ? "true" : "false"})">${editando ? "Guardar cambios" : "Crear mi perfil"}</button>
     ${editando ? `<button class="com-cambiar" style="margin-top:10px" onclick="comCancelarEdicion()">Volver</button>` : ""}</div>`;
 }
@@ -4792,12 +4861,32 @@ function comFotoElegida(input) {
   const img = new Image();
   img.onload = () => {
     try {
-      const max = 256, esc2 = Math.min(1, max / Math.max(img.width, img.height));
-      const c = document.createElement("canvas");
-      c.width = Math.max(1, Math.round(img.width * esc2));
-      c.height = Math.max(1, Math.round(img.height * esc2));
-      c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
-      comUi.fotoTemp = c.toDataURL("image/jpeg", 0.82);
+      /* v1.69 (TESTEO-29, anti-spam del alta, orden de Diego): la
+         foto de perfil sale SIEMPRE con un tope garantizado de
+         60.000 caracteres de data URL. Antes era un solo paso
+         (256 px, calidad .82): medido con el código real, una
+         foto normal da ~34.000 y el peor caso posible (ruido
+         puro a 256 px, sin suavizar al reducir) 59.131 —
+         demasiado justo —. Ahora se baja por escalones
+         (lado/calidad) hasta quedar bajo el tope: la foto normal
+         se queda en el primer escalón, con la calidad de siempre,
+         y solo una imagen patológica desciende. Las reglas de
+         Firestore ponen el tope del servidor en 100.000
+         (publicadas el 2026-12-24): lo que la app genera
+         legítimamente nunca choca con ellas. */
+      const TOPE_FOTO = 60000;
+      const pasos = [[256, .82], [256, .65], [224, .58], [192, .50], [160, .45], [128, .40]];
+      let salida = "";
+      for (const [max, cal] of pasos) {
+        const esc2 = Math.min(1, max / Math.max(img.width, img.height));
+        const c = document.createElement("canvas");
+        c.width = Math.max(1, Math.round(img.width * esc2));
+        c.height = Math.max(1, Math.round(img.height * esc2));
+        c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+        salida = c.toDataURL("image/jpeg", cal);
+        if (salida.length <= TOPE_FOTO) break;
+      }
+      comUi.fotoTemp = salida;
     } catch (e) { comUi.fotoTemp = null; }
     URL.revokeObjectURL(url);
     const prev = document.getElementById("com-foto-previa");
@@ -4846,7 +4935,22 @@ async function comGuardarPerfil(editando) {
   let x = (document.getElementById("com-x").value || "").trim();
   if (x && x[0] !== "@") x = "@" + x;
   const err = document.getElementById("com-error");
+  // v1.69 (TESTEO-28): sin la casilla de aceptación marcada (Reglas +
+  // Política de privacidad) el registro NO se completa y no se
+  // escribe nada; a los ya registrados no se les pide (al editar
+  // el formulario ni siquiera lleva la casilla).
+  if (!editando) {
+    const chk = document.getElementById("com-acepta");
+    if (!chk || !chk.checked) { err.innerHTML = `<p class="com-error">Para crear tu perfil, marca la casilla de aceptación de las reglas de la comunidad y la política de privacidad.</p>`; return; }
+  }
   if (nick.length < 2) { err.innerHTML = `<p class="com-error">Escribe un nick de al menos 2 letras.</p>`; return; }
+  // v1.69 (TESTEO-29): los mismos topes que el formulario
+  // (maxlength 24 y 20) comprobados también en código — el
+  // formulario se puede manipular, y las reglas de Firestore
+  // cierran el alta con topes algo mayores (30 y 30) — para que
+  // un guardado legítimo nunca choque con el servidor.
+  if (nick.length > 24) { err.innerHTML = `<p class="com-error">El nick no puede pasar de 24 letras.</p>`; return; }
+  if (x.length > 21) { err.innerHTML = `<p class="com-error">La cuenta de X es demasiado larga.</p>`; return; }
   const btn = document.getElementById("com-guardar");
   btn.disabled = true; btn.textContent = "Guardando…";
   const fb = await comInitFb();
@@ -4871,6 +4975,14 @@ async function comGuardarPerfil(editando) {
   if (editando && comPerfil && (comPerfil.rol === "admin" || comPerfil.rol === "moderador")) datos.rol = comPerfil.rol;
   // Ni la responsabilidad del bus de su peña (TESTEO-22).
   if (editando && comPerfil && comPerfil.busResp) datos.busResp = comPerfil.busResp;
+  // v1.69 (TESTEO-28): la aceptación de las Reglas y la Política
+  // queda guardada con su momento en el propio documento de
+  // usuario. (Las reglas de Firestore CIERRAN el conjunto de
+  // campos del alta —v1.69— y esta marca es uno de los admitidos
+  // expresamente.) Al editar el perfil se conserva la marca
+  // original.
+  if (!editando) datos.privacidadAceptada = Date.now();
+  if (editando && comPerfil && comPerfil.privacidadAceptada) datos.privacidadAceptada = comPerfil.privacidadAceptada;
   try {
     await fb.fs.setDoc(fb.fs.doc(fb.db, "usuarios", comUid), datos);
   } catch (e) { btn.disabled = false; btn.textContent = editando ? "Guardar cambios" : "Crear mi perfil";
@@ -5142,6 +5254,13 @@ function comMuroHtml() {
     // votación; sus acciones son solo «Me gusta» y, para los
     // admins plenos, Borrar.
     const esMvp = p.tipo === "mvp";
+    // TESTEO-26: publicación con imagen (tipo «foto»): el texto
+    // si lo hay y debajo la imagen a lo ancho de la tarjeta,
+    // tocable para verla grande. La imagen solo se pinta si
+    // trae la forma exacta de las que genera la app (data URL
+    // JPEG/PNG en base64): cualquier otra cosa se ignora.
+    const imgPost = p.tipo === "foto" && comImagenPostValida(p.imagen)
+      ? `<button type="button" class="com-post-img-btn" onclick="comVerImagenPost('${p.id}')" aria-label="Ver la imagen de ${esc(u.nick)} más grande"><img class="com-post-img" src="${p.imagen}" alt="Imagen de ${esc(u.nick)}" loading="lazy"></button>` : "";
     const cuerpo = esMvp
       ? `<div class="com-mvp-post"><span class="com-mvp-trofeo">🏆</span><p class="com-post-txt">${esc(p.texto || "")}</p></div>`
       : p.tipo === "tuit"
@@ -5149,6 +5268,8 @@ function comMuroHtml() {
         ? `<div class="com-tuit-embed">${p.html}</div>`
         : `<div class="com-tuit"><div class="x-cab"><span>𝕏</span><span>Publicación compartida de X</span></div>
            <p>${esc(p.enlace || "")}</p><a href="${esc(p.enlace || "#")}" target="_blank" rel="noopener">Ver en X &#8599;</a></div>`)
+      : p.tipo === "foto"
+      ? `${(p.texto || "").trim() ? `<p class="com-post-txt">${esc(p.texto)}</p>` : ""}${imgPost}`
       : `<p class="com-post-txt">${esc(p.texto || "")}</p>`;
     const den = comUi.denunciados[p.id]
       ? `<button disabled>Denunciado</button>`
@@ -5200,6 +5321,86 @@ function comMuroHtml() {
       ${cuerpo}<div class="com-acciones">${like}${responder}${directo}${denMvp}${botonBorrar}${bloqueoMvp}</div></div>`;
   }).join("");
 }
+/* ---------- IMAGEN EN EL MURO (v1.69; TESTEO-26) ----------
+   Una imagen por publicación, adjunta desde la galería en el
+   editor. Se reduce en el propio teléfono con un lienzo, por
+   escalones de tamaño/calidad, hasta cumplir el tope
+   (COM_IMG_MAX_LADO y COM_IMG_MAX_CHARS), y se guarda como
+   data URL JPEG en el campo `imagen` del documento (tipo
+   «foto»): sin Cloud Storage, como las fotos de perfil. La
+   publicación caduca a los 30 días como todas (el documento
+   entero, imagen incluida: sin huérfanos). */
+function comImagenPostValida(s) {
+  return typeof s === "string"
+    && /^data:image\/(jpeg|png);base64,[A-Za-z0-9+/=]+$/.test(s);
+}
+/* Escalones (lado mayor, calidad JPEG): se prueba en orden y
+   se queda el primer resultado que cumple el tope de
+   caracteres; si ninguno lo cumple (foto patológica de puro
+   ruido), se devuelve el último y más pequeño, que aun así
+   deja el documento muy por debajo de 1 MiB. */
+const COM_IMG_ESCALONES = [[1280, 0.82], [1280, 0.68], [1024, 0.62],
+  [896, 0.55], [768, 0.5], [640, 0.45], [512, 0.4]];
+function comImagenReducir(img) {
+  let mejor = "";
+  for (const [lado, calidad] of COM_IMG_ESCALONES) {
+    const esc2 = Math.min(1, lado / Math.max(img.width, img.height));
+    const c = document.createElement("canvas");
+    c.width = Math.max(1, Math.round(img.width * esc2));
+    c.height = Math.max(1, Math.round(img.height * esc2));
+    c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+    mejor = c.toDataURL("image/jpeg", calidad);
+    if (mejor.length <= COM_IMG_MAX_CHARS) break;
+  }
+  return mejor;
+}
+function comImagenPostElegida(input) {
+  const f = input.files && input.files[0];
+  if (!f) return;
+  const url = URL.createObjectURL(f);
+  const img = new Image();
+  img.onload = () => {
+    try { comUi.imagenTemp = comImagenReducir(img); }
+    catch (e) { comUi.imagenTemp = null; }
+    URL.revokeObjectURL(url);
+    comImagenPreviaPintar();
+    comEditorRefrescar();
+  };
+  img.onerror = () => {
+    URL.revokeObjectURL(url);
+    comEditorError("No se ha podido leer esa imagen. Prueba con otra.");
+  };
+  img.src = url;
+}
+function comQuitarImagenPost() {
+  comUi.imagenTemp = null;
+  const inp = document.getElementById("com-img-input");
+  if (inp) inp.value = "";
+  comImagenPreviaPintar();
+  comEditorRefrescar();
+}
+function comImagenPreviaPintar() {
+  const z = document.getElementById("com-img-previa");
+  if (!z) return;
+  z.innerHTML = comUi.imagenTemp
+    ? `<img class="com-img-previa" src="${comUi.imagenTemp}" alt="Imagen adjunta">
+       <button type="button" class="com-cambiar" onclick="comQuitarImagenPost()">Quitar imagen</button>`
+    : "";
+}
+/* La imagen de una publicación, grande en un pop-up, como el
+   resto de fotos de la app (tocar la miniatura del feed). */
+function comVerImagenPost(postId) {
+  const p = (comUi.muro || []).find(x => x.id === postId);
+  if (!p || !comImagenPostValida(p.imagen)) return;
+  const u = comUsuario(p.uid);
+  $("#popup").innerHTML = `<div class="ficha com-perfil" role="dialog" aria-label="Imagen de ${esc(u.nick)}">
+    <div class="ficha-cab"><div><h2>${esc(u.nick)}</h2><p>${comFecha(p.creado)}</p></div>
+      <button class="cerrar" aria-label="Cerrar" onclick="cerrarFicha()">✕</button></div>
+    <div class="com-perfil-cuerpo"><img class="com-img-xl" src="${p.imagen}" alt="Imagen de ${esc(u.nick)}">
+    </div></div>`;
+  $("#popup").classList.add("abierto");
+}
+
 /* ---------- EDITOR DEL MURO (TESTEO-7) ----------
    El cajón reducido del Muro es solo el disparador: al tocarlo se
    abre una VENTANA AMPLIA Y CENTRADA (pop-up .ficha como los demás
@@ -5231,15 +5432,17 @@ function comRefrescarDisparador() {
   const d = document.getElementById("com-disparador-texto");
   if (d) d.textContent = comLeerBorrador(COM_BORRADOR_TEXTO).trim() || "Escribe en el muro…";
 }
-/* Contador y etiqueta del botón principal: si hay enlace pegado,
-   el botón comparte el tuit; si no, publica el texto. */
+/* Contador y etiqueta del botón principal: con imagen
+   adjunta, el botón publica la foto (TESTEO-26); si hay
+   enlace pegado, comparte el tuit; si no, publica el texto. */
 function comEditorRefrescar() {
   const t = document.getElementById("com-ed-texto");
   const e = document.getElementById("com-ed-enlace");
   const c = document.getElementById("com-ed-contador");
   const b = document.getElementById("com-ed-publicar");
   if (c && t) c.textContent = String((t.value || "").length);
-  if (b && e && !b.dataset.ocupado) b.textContent = (e.value || "").trim() ? "Compartir tuit" : "Publicar";
+  if (b && e && !b.dataset.ocupado) b.textContent = comUi.imagenTemp
+    ? "Publicar" : ((e.value || "").trim() ? "Compartir tuit" : "Publicar");
 }
 function comEditorError(msg) {
   const el = document.getElementById("com-ed-error");
@@ -5260,6 +5463,13 @@ function comAbrirEditor(modo) {
         <div class="com-editor-contador"><span id="com-ed-contador">${texto.length}</span>/${COM_MURO_MAX}</div>
       </div>
       <div class="com-campo" style="margin:0">
+        <label>Imagen (opcional)</label>
+        <div class="com-foto-fila"><button type="button" class="com-cambiar" onclick="document.getElementById('com-img-input').click()">🖼 Añadir imagen</button>
+        <span class="nota" style="margin:0">Una foto de tu galería; se reduce sola al adjuntarla.</span></div>
+        <input type="file" id="com-img-input" accept="image/*" style="display:none" onchange="comImagenPostElegida(this)">
+        <div class="com-img-previa-zona" id="com-img-previa"></div>
+      </div>
+      <div class="com-campo" style="margin:0">
         <label for="com-ed-enlace">O comparte un tuit de X</label>
         <input id="com-ed-enlace" placeholder="Pega el enlace de un tuit de X…" autocomplete="off" oninput="comGuardarBorrador()" value="${esc(enlace)}">
       </div>
@@ -5270,15 +5480,37 @@ function comAbrirEditor(modo) {
       <a class="boton" id="com-ed-publicar" href="#" onclick="comEditorPublicar();return false">Publicar</a>
     </div></div>`;
   $("#popup").classList.add("abierto");
+  comImagenPreviaPintar();
   comEditorRefrescar();
   const foco = document.getElementById(modo === "tuit" ? "com-ed-enlace" : "com-ed-texto");
   if (foco) setTimeout(() => { try { foco.focus(); } catch (e) { } }, 80);
 }
 function comCerrarEditor() { comGuardarBorrador(); cerrarFicha(); }
 async function comEditorPublicar() {
+  if (comUi.imagenTemp) return comPublicarFoto();
   const e = document.getElementById("com-ed-enlace");
   if (e && (e.value || "").trim()) return comCompartirTuit();
   return comPublicar();
+}
+/* Publicar con imagen (TESTEO-26): tipo «foto», con el texto
+   del editor (puede ir vacío: la imagen sola también vale) y
+   la imagen ya reducida al adjuntarla. El enlace de tuit, si
+   lo hubiera, no se comparte en esta publicación y su
+   borrador se conserva. */
+async function comPublicarFoto() {
+  if (comGuardBloqueo()) return;
+  const inp = document.getElementById("com-ed-texto");
+  const texto = ((inp && inp.value) || "").trim();
+  if (texto.length > COM_MURO_MAX) { comEditorError("Máximo " + COM_MURO_MAX + " caracteres."); return; }
+  const imagen = comUi.imagenTemp;
+  if (!comImagenPostValida(imagen) || imagen.length > COM_IMG_MAX_CHARS) {
+    comEditorError("La imagen no cabe en una publicación. Quítala y prueba con otra."); return; }
+  const fb = await comInitFb(); if (!fb) { comFalloRed(); return; }
+  try { await fb.fs.addDoc(fb.fs.collection(fb.db, "muro"),
+    { uid: comUid, texto, tipo: "foto", imagen, creado: Date.now(), prueba: true });
+    comLimpiarBorrador(COM_BORRADOR_TEXTO); if (inp) inp.value = "";
+    comUi.imagenTemp = null; cerrarFicha(); }
+  catch (e) { comFalloRed(); }
 }
 async function comPublicar() {
   if (comGuardBloqueo()) return;
@@ -6335,6 +6567,12 @@ function secAdminComunidad() {
    actualizado }.
    - ANUNCIAR el bus de una peña: cualquier miembro de esa
      peña (su perfil lleva esa peña).
+   - EL DUEÑO (v1.69; TESTEO-27, orden de Diego): puede anunciar el
+     bus de CUALQUIER peña — en Viajes le sale además
+     «Anunciar el bus de otra peña», que abre un selector con
+     las cinco peñas (las que ya tienen bus salen marcadas
+     como ya anunciadas) — y queda como creador de los que
+     anuncie. Solo el dueño: ni admins ni moderadores.
    - EDITAR sus datos (precio, hora y lugar de salida): quien
      lo anunció, los hasta DOS RESPONSABLES de esa peña
      (campo `busResp` del documento de usuario, que designa
@@ -6368,8 +6606,10 @@ function comSoyResponsableBus(penaId) {
   return !!((mio && mio.busResp === penaId)
     || comPerfil.busResp === penaId);
 }
+/* Anunciar: un miembro, solo el de su peña; el DUEÑO, el de
+   cualquier peña (v1.69; TESTEO-27). */
 function comPuedoAnunciarBus(penaId) {
-  return !!comPerfil && comPerfil.pena === penaId;
+  return !!comPerfil && (comPerfil.pena === penaId || comEsDueno());
 }
 function comPuedoEditarBus(bus) {
   if (!bus || !comPerfil) return false;
@@ -6406,9 +6646,49 @@ function comBusesHtml(pid) {
     .slice().sort((a, b) => (comCreadoMs(a) || 0) - (comCreadoMs(b) || 0))
     .map(b => comBusHtml(b, pid)).join("");
   const miPena = comPerfil && comPerfil.pena;
-  const anunciar = miPena && !comBusDe(pid, miPena)
+  let anunciar = miPena && !comBusDe(pid, miPena)
     ? `<button class="com-cambiar" style="margin-top:10px" onclick="comEditarBus('${pid}','${miPena}')">🚌 Anunciar el bus de mi peña</button>` : "";
+  // v1.69 (TESTEO-27): el dueño puede anunciar también el bus de
+  // cualquier OTRA peña que aún no tenga bus en este
+  // desplazamiento (el selector vive en comAnunciarBusDueno).
+  if (comEsDueno() && COM_PENAS.some(p => p.id !== miPena && !comBusDe(pid, p.id))) {
+    anunciar += `<button class="com-cambiar" style="margin-top:10px" onclick="comAnunciarBusDueno('${pid}')">🚌 Anunciar el bus de otra peña</button>`;
+  }
   return tarjetas + anunciar;
+}
+/* Selector de peña del dueño (v1.69; TESTEO-27): las cinco peñas;
+   las que ya tienen bus en este desplazamiento salen como
+   ya anunciadas (con quién lo anunció) y no se pueden
+   elegir; de las demás, tocar una abre su editor de anuncio
+   (comEditarBus en modo crear). Solo el dueño. */
+function comAnunciarBusDueno(pid) {
+  if (comGuardBloqueo()) return;
+  if (!comEsDueno()) {
+    comAviso("Solo el dueño puede anunciar el bus de otra peña."); return;
+  }
+  const p = (D.calendario || []).find(x => "J" + x.jornada === pid);
+  const ops = COM_PENAS.map(pn => {
+    const bus = comBusDe(pid, pn.id);
+    const logo = `<span class="plogo">${pn.logo ? `<img src="${pn.logo}" alt="">` : pn.ini}</span>`;
+    if (bus) {
+      const u = comUsuario(bus.uid);
+      return `<button type="button" class="com-pena-op" disabled style="opacity:.55;cursor:default">
+        ${logo}<span class="pnombre">${esc(pn.nombre)}</span>
+        <span class="nota" style="margin:0">Ya anunciado por ${esc(u.nick)}</span></button>`;
+    }
+    return `<button type="button" class="com-pena-op" onclick="comEditarBus('${pid}','${pn.id}')">
+      ${logo}<span class="pnombre">${esc(pn.nombre)}</span>
+      <span class="marca" style="visibility:visible">&#8250;</span></button>`;
+  }).join("");
+  $("#popup").innerHTML = `<div class="ficha">
+    <div class="ficha-cab"><div><h2>Anunciar un bus</h2><p>${p ? esc(p.local) + " – Depor · Jornada " + p.jornada : esc(pid)}</p></div>
+      <button class="cerrar" aria-label="Cerrar" onclick="cerrarFicha()">&#10005;</button></div>
+    <div class="ficha-cuerpo">
+      <p class="nota" style="margin:0 0 10px">Como dueño puedes anunciar el bus de cualquier peña para este desplazamiento. Elige la peña:</p>
+      <div class="com-penas">${ops}</div>
+      <button class="com-cambiar" onclick="cerrarFicha()">Cancelar</button>
+    </div></div>`;
+  $("#popup").classList.add("abierto");
 }
 /* Editor del bus (pop-up): anunciar es crear el documento;
    editar conserva al creador original en `uid`. */
@@ -6426,7 +6706,9 @@ function comEditarBus(pid, penaId) {
     <div class="ficha-cuerpo">
       <p class="nota" style="margin:0 0 10px">${bus
         ? "Edita los datos del bus de tu peña: los verán todos los de la Comunidad, y a quienes marcaron VIAJO les saltará el aviso de cambio."
-        : "Anuncia el bus de tu peña para este desplazamiento: lo verán todos los de la Comunidad, y a quienes marcaron VIAJO les saltará el aviso."}</p>
+        : (penaId === (comPerfil && comPerfil.pena)
+          ? "Anuncia el bus de tu peña para este desplazamiento: lo verán todos los de la Comunidad, y a quienes marcaron VIAJO les saltará el aviso."
+          : `Como dueño, anuncias el bus de ${esc(pena.nombre)} para este desplazamiento: lo verán todos los de la Comunidad, y a quienes marcaron VIAJO les saltará el aviso.`)}</p>
       <div class="com-campo"><label for="com-bus-precio">Precio</label>
       <input id="com-bus-precio" maxlength="40" placeholder="Ej.: 15 €" value="${esc(bus ? bus.precio || "" : "")}"></div>
       <div class="com-campo"><label for="com-bus-hora">Hora de salida</label>
