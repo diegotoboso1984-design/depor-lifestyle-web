@@ -1207,9 +1207,9 @@
    }
   ]
  },
- "fechaCorta": "21 dic 2026",
- "fechaDatos": "21 de diciembre de 2026",
- "generadoEl": "2026-12-24T16:27:29+00:00",
+ "fechaCorta": "25 dic 2026",
+ "fechaDatos": "25 de diciembre de 2026",
+ "generadoEl": "2026-12-25T18:59:40+00:00",
  "primer": {
   "calendario": [
    {
@@ -2044,48 +2044,6 @@
      }
     ]
    },
-   "cesar-gutierrez": {
-    "fechaNacimiento": "13/05/2005",
-    "foto": null,
-    "fotoUrl": "https://www.lapreferente.com/imagenes/jugadores/20262027/410528.jpg",
-    "fuenteFicha": "https://www.lapreferente.com/J410528C26714/cd-guadalajara/cesar.html",
-    "fuenteFoto": "https://www.lapreferente.com/J410528C26714/cd-guadalajara/cesar.html",
-    "fuentesExtra": [
-     "https://www.transfermarkt.mx/cesar-gutierrez/profil/spieler/1277899"
-    ],
-    "nacionalidad": "España",
-    "nombreCompleto": "César Gutiérrez Varas",
-    "trayectoria": [
-     {
-      "club": "C. D. Guadalajara",
-      "temporada": "2026/2027"
-     },
-     {
-      "club": "Palencia Cristo Atlético",
-      "temporada": "2025/2026"
-     },
-     {
-      "club": "Palencia Cristo Atlético",
-      "temporada": "2024/2025"
-     },
-     {
-      "club": "A. D. Alcorcón Juvenil",
-      "temporada": "2023/2024"
-     },
-     {
-      "club": "C. D. Becerril",
-      "temporada": "2022/2023"
-     },
-     {
-      "club": "Cultural Leonesa B Juvenil",
-      "temporada": "2021/2022"
-     },
-     {
-      "club": "Cultural Leonesa Juvenil",
-      "temporada": "2021/2022"
-     }
-    ]
-   },
    "curro-bonilla": {
     "altura": "173 cm",
     "fechaNacimiento": "13/10/2003",
@@ -2274,45 +2232,6 @@
      },
      {
       "club": "C. D. Leganés C Juvenil",
-      "temporada": "2022/2023"
-     }
-    ]
-   },
-   "edu-san-miguel": {
-    "fechaNacimiento": "11/04/2007",
-    "foto": null,
-    "fotoUrl": "https://www.lapreferente.com/imagenes/jugadores/20242025/472109.png",
-    "fuenteFicha": "https://www.lapreferente.com/J472109C26714/cd-guadalajara/san-miguel.html",
-    "fuenteFoto": "https://www.lapreferente.com/J472109C26714/cd-guadalajara/san-miguel.html",
-    "fuentesExtra": [
-     "https://www.transfermarkt.mx/eduardo-san-miguel/profil/spieler/1540911"
-    ],
-    "lugarNacimiento": "Pamplona",
-    "nacionalidad": "España",
-    "nombreCompleto": "Eduardo San Miguel Mina",
-    "trayectoria": [
-     {
-      "club": "C. D. Guadalajara",
-      "temporada": "2026/2027"
-     },
-     {
-      "club": "C. D. Subiza",
-      "temporada": "2025/2026"
-     },
-     {
-      "club": "C. A. Osasuna Juvenil",
-      "temporada": "2024/2025"
-     },
-     {
-      "club": "C. A. Osasuna B Juvenil",
-      "temporada": "2023/2024"
-     },
-     {
-      "club": "C. A. Osasuna Juvenil",
-      "temporada": "2023/2024"
-     },
-     {
-      "club": "C. A. Osasuna B Juvenil",
       "temporada": "2022/2023"
      }
     ]
@@ -2525,84 +2444,6 @@
      {
       "club": "C. D. Guadalajara B",
       "temporada": "2013/2014"
-     }
-    ]
-   },
-   "juancho": {
-    "altura": "167 cm",
-    "fechaNacimiento": "24/01/1996",
-    "foto": null,
-    "fotoUrl": "https://www.lapreferente.com/imagenes/jugadores/20262027/157849.jpg",
-    "fuenteFicha": "https://www.lapreferente.com/J157849C26714/cd-guadalajara/juancho.html",
-    "fuenteFoto": "https://www.lapreferente.com/J157849C26714/cd-guadalajara/juancho.html",
-    "fuentesExtra": [
-     "https://www.transfermarkt.mx/juancho-victoria/profil/spieler/368635"
-    ],
-    "lugarNacimiento": "Palmira (Colombia)",
-    "nacionalidad": "Colombia / España",
-    "nombreCompleto": "Juan David Victoria López",
-    "peso": "66 kg",
-    "pie": "Derecho",
-    "trayectoria": [
-     {
-      "club": "C. D. Guadalajara",
-      "temporada": "2026/2027"
-     },
-     {
-      "club": "C. D. Numancia",
-      "temporada": "2025/2026"
-     },
-     {
-      "club": "Salamanca UDS",
-      "temporada": "2024/2025"
-     },
-     {
-      "club": "San Sebastián Reyes",
-      "temporada": "2023/2024"
-     },
-     {
-      "club": "Polideportivo El Ejido 1969",
-      "temporada": "2022/2023"
-     },
-     {
-      "club": "Salamanca UDS",
-      "temporada": "2021/2022"
-     },
-     {
-      "club": "Salamanca UDS",
-      "temporada": "2020/2021"
-     },
-     {
-      "club": "Peña Deportiva",
-      "temporada": "2020/2021"
-     },
-     {
-      "club": "Las Rozas C. F.",
-      "temporada": "2019/2020"
-     },
-     {
-      "club": "Recreativo Granada",
-      "temporada": "2018/2019"
-     },
-     {
-      "club": "Granada C. F.",
-      "temporada": "2018/2019"
-     },
-     {
-      "club": "Granada C. F. B",
-      "temporada": "2017/2018"
-     },
-     {
-      "club": "Rayo Vallecano B",
-      "temporada": "2016/2017"
-     },
-     {
-      "club": "Rayo Vallecano B",
-      "temporada": "2015/2016"
-     },
-     {
-      "club": "Rayo Vallecano B",
-      "temporada": "2014/2015"
      }
     ]
    },
@@ -4444,7 +4285,7 @@
    "titulo": "Jornada 16"
   },
   "meta": {
-   "fechaDatos": "21 de diciembre de 2026",
+   "fechaDatos": "25 de diciembre de 2026",
    "fuentes": [
     {
      "nombre": "BeSoccer · C. D. Guadalajara",
@@ -4727,18 +4568,6 @@
       "tr": 1
      },
      {
-      "dorsal": 7,
-      "edad": 21,
-      "goles": 0,
-      "min": 111,
-      "nombre": "César Gutiérrez",
-      "pj": 4,
-      "puesto": "Extremo izquierdo",
-      "slug": "cesar-gutierrez",
-      "ta": 0,
-      "tr": 0
-     },
-     {
       "dorsal": 16,
       "edad": 19,
       "goles": 1,
@@ -4763,18 +4592,6 @@
       "tr": 0
      },
      {
-      "dorsal": 22,
-      "edad": 30,
-      "goles": 1,
-      "min": 726,
-      "nombre": "Juancho",
-      "pj": 16,
-      "puesto": "Delantero centro",
-      "slug": "juancho",
-      "ta": 2,
-      "tr": 0
-     },
-     {
       "dorsal": 24,
       "edad": 33,
       "goles": 11,
@@ -4795,18 +4612,6 @@
       "pj": 2,
       "puesto": "Delantero centro",
       "slug": "samuel-rozas",
-      "ta": 0,
-      "tr": 0
-     },
-     {
-      "dorsal": 21,
-      "edad": 19,
-      "goles": 0,
-      "min": 65,
-      "nombre": "Edu San Miguel",
-      "pj": 5,
-      "puesto": "Delantero",
-      "slug": "edu-san-miguel",
       "ta": 0,
       "tr": 0
      },
@@ -4851,5 +4656,5 @@
   ]
  },
  "schema": 1,
- "versionDatos": 5
+ "versionDatos": 6
 }
