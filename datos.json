@@ -1207,9 +1207,9 @@
    }
   ]
  },
- "fechaCorta": "25 dic 2026",
- "fechaDatos": "25 de diciembre de 2026",
- "generadoEl": "2026-12-25T18:59:40+00:00",
+ "fechaCorta": "26 dic 2026",
+ "fechaDatos": "26 de diciembre de 2026",
+ "generadoEl": "2026-12-25T23:07:56+00:00",
  "primer": {
   "calendario": [
    {
@@ -1357,10 +1357,10 @@
     "visitante": "CD Guadalajara"
    },
    {
-    "fecha": "2027-01-10",
+    "fecha": "2027-01-09",
     "golesLocal": null,
     "golesVisitante": null,
-    "hora": null,
+    "hora": "16:30",
     "jornada": 17,
     "local": "CD Guadalajara",
     "visitante": "Atlético C"
@@ -4656,5 +4656,5 @@
   ]
  },
  "schema": 1,
- "versionDatos": 6
+ "versionDatos": 7
 }
